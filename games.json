@@ -1,0 +1,7454 @@
+[
+ {
+  "id": 1,
+  "name": "Wordle",
+  "source": "New York Times",
+  "category": "Words",
+  "url": "https://www.nytimes.com/games/wordle/index.html",
+  "tier": 1,
+  "look": {
+   "font": "'Arvo', Georgia, serif",
+   "weight": 700,
+   "color": "#121212"
+  },
+  "pick": 0,
+  "icon": "https://www.nytimes.com/games-assets/v2/metadata/wordle-apple-touch-icon.png"
+ },
+ {
+  "id": 2,
+  "name": "Connections",
+  "source": "New York Times",
+  "category": "Words",
+  "url": "https://www.nytimes.com/games/connections",
+  "tier": 1,
+  "look": {
+   "font": "'Arvo', Georgia, serif",
+   "weight": 700,
+   "color": "#121212",
+   "bg": "#B3A7FE"
+  },
+  "pick": 1,
+  "icon": "https://www.nytimes.com/games-assets/v2/metadata/connections-apple-touch-icon.png"
+ },
+ {
+  "id": 3,
+  "name": "Strands",
+  "source": "New York Times",
+  "category": "Words",
+  "url": "https://www.nytimes.com/games/strands",
+  "tier": 1,
+  "look": {
+   "font": "'Arvo', Georgia, serif",
+   "weight": 700,
+   "color": "#121212",
+   "bg": "#C0DDD9"
+  },
+  "pick": 2,
+  "icon": "https://www.nytimes.com/games-assets/v2/metadata/strands-apple-touch-icon.png"
+ },
+ {
+  "id": 4,
+  "name": "The Mini",
+  "source": "New York Times",
+  "category": "Words",
+  "url": "https://www.nytimes.com/crosswords/game/mini",
+  "tier": 1,
+  "look": {
+   "font": "'Arvo', Georgia, serif",
+   "weight": 700,
+   "color": "#121212"
+  },
+  "pick": 3,
+  "icon": "https://www.nytimes.com/games-assets/v2/assets/icons/mini.svg"
+ },
+ {
+  "id": 5,
+  "name": "MapTap",
+  "source": "",
+  "category": "Geography",
+  "url": "https://maptap.gg",
+  "tier": 1,
+  "look": {
+   "font": "Arial, sans-serif",
+   "weight": 800,
+   "color": "#44F8FB",
+   "bg": "#0A121C"
+  },
+  "pick": 4
+ },
+ {
+  "id": 6,
+  "name": "Krillion",
+  "source": "krillion.io",
+  "category": "Trivia",
+  "url": "https://krillion.io",
+  "tier": 1,
+  "look": {
+   "font": "'VT323', monospace",
+   "weight": 400,
+   "color": "#E8F1FF",
+   "bg": "#050A14",
+   "upper": true,
+   "tracking": "0.06em",
+   "size": 1.25
+  },
+  "pick": 5,
+  "icon": "https://krillion.io/apple-icon.png"
+ },
+ {
+  "id": 7,
+  "name": "1 to 100",
+  "source": "play1to100.com",
+  "category": "Trivia",
+  "url": "https://www.play1to100.com",
+  "tier": 1,
+  "look": {
+   "font": "'Bricolage Grotesque', sans-serif",
+   "weight": 800,
+   "color": "#F5F5F8",
+   "bg": "#0C0D13",
+   "tracking": "-0.02em"
+  },
+  "pick": 6
+ },
+ {
+  "id": 8,
+  "name": "Spelling Bee",
+  "source": "New York Times",
+  "category": "Words",
+  "url": "https://www.nytimes.com/puzzles/spelling-bee",
+  "tier": 1,
+  "look": {
+   "font": "'Arvo', Georgia, serif",
+   "weight": 700,
+   "color": "#121212"
+  },
+  "pick": 7,
+  "icon": "https://www.nytimes.com/games-assets/v2/metadata/sb-apple-touch-icon.png"
+ },
+ {
+  "id": 9,
+  "name": "Worldle",
+  "source": "",
+  "category": "Geography",
+  "url": "https://worldle.teuteuf.fr",
+  "tier": 1,
+  "look": {
+   "font": "'Montserrat', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#131A2E",
+   "upper": true,
+   "tracking": "0.06em",
+   "accent": {
+    "start": 3,
+    "end": 4,
+    "color": "#5DB043"
+   }
+  },
+  "pick": 8,
+  "icon": "https://worldle.teuteuf.fr/img/favicon.144x144.png"
+ },
+ {
+  "id": 10,
+  "name": "Globle",
+  "source": "",
+  "category": "Geography",
+  "url": "https://globle-game.com/game",
+  "tier": 1,
+  "look": {
+   "font": "'Montserrat', sans-serif",
+   "weight": 500,
+   "color": "#000000",
+   "upper": true,
+   "tracking": "0.04em"
+  },
+  "pick": 9,
+  "icon": "https://globle-game.com/apple-touch-icon.png"
+ },
+ {
+  "id": 11,
+  "name": "Pips",
+  "source": "New York Times",
+  "category": "Logic",
+  "url": "https://www.nytimes.com/games/pips",
+  "tier": 1,
+  "look": {
+   "font": "'Arvo', Georgia, serif",
+   "weight": 700,
+   "color": "#121212"
+  },
+  "pick": 10,
+  "icon": "https://www.nytimes.com/games-assets/v2/metadata/pips-apple-touch-icon.png"
+ },
+ {
+  "id": 12,
+  "name": "Queens",
+  "source": "LinkedIn",
+  "category": "Logic",
+  "url": "https://www.linkedin.com/games/queens",
+  "tier": 1,
+  "look": {
+   "font": "'Libre Franklin', sans-serif",
+   "weight": 600,
+   "color": "#191919"
+  },
+  "pick": 11,
+  "icon": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAXFhGzJFw95ITjinYedBDoFwGw.png"
+ },
+ {
+  "id": 13,
+  "name": "Tango",
+  "source": "LinkedIn",
+  "category": "Logic",
+  "url": "https://www.linkedin.com/games/tango",
+  "tier": 1,
+  "look": {
+   "font": "'Libre Franklin', sans-serif",
+   "weight": 600,
+   "color": "#191919"
+  },
+  "pick": 12,
+  "icon": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAZuevA5NyJPkTqiJT3IkqwhWUw.png"
+ },
+ {
+  "id": 14,
+  "name": "Zip",
+  "source": "LinkedIn",
+  "category": "Shapes",
+  "url": "https://www.linkedin.com/games/zip",
+  "tier": 1,
+  "look": {
+   "font": "'Libre Franklin', sans-serif",
+   "weight": 600,
+   "color": "#191919"
+  },
+  "pick": 13,
+  "icon": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAaCtO6n0mx9cTF2taus9rt8BLg.png"
+ },
+ {
+  "id": 15,
+  "name": "The Crossword",
+  "source": "New York Times",
+  "category": "Words",
+  "url": "https://www.nytimes.com/crosswords/game/daily",
+  "tier": 1,
+  "look": {
+   "font": "'Arvo', Georgia, serif",
+   "weight": 700,
+   "color": "#121212"
+  },
+  "pick": 14,
+  "icon": "https://www.nytimes.com/games-assets/v2/assets/icons/daily.svg"
+ },
+ {
+  "id": 16,
+  "name": "Letter Boxed",
+  "source": "New York Times",
+  "category": "Words",
+  "url": "https://www.nytimes.com/puzzles/letter-boxed",
+  "tier": 1,
+  "look": {
+   "font": "'Arvo', Georgia, serif",
+   "weight": 700,
+   "color": "#121212"
+  },
+  "pick": 15,
+  "icon": "https://www.nytimes.com/games-assets/v2/metadata/lb-apple-touch-icon.png"
+ },
+ {
+  "id": 17,
+  "name": "TimeGuessr",
+  "source": "",
+  "category": "Geography",
+  "url": "https://timeguessr.com",
+  "tier": 1,
+  "look": {
+   "font": "'Big Shoulders Stencil Display', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#0D0D0D",
+   "upper": true,
+   "tracking": "0.04em"
+  },
+  "pick": 16,
+  "icon": "https://timeguessr.com/apple-touch-icon.png"
+ },
+ {
+  "id": 18,
+  "name": "Clues By Sam",
+  "source": "",
+  "category": "Logic",
+  "url": "https://cluesbysam.com",
+  "tier": 1,
+  "look": {
+   "font": "'Comic Neue', cursive",
+   "weight": 700,
+   "color": "#F3F3F3",
+   "bg": "#242830"
+  },
+  "pick": 17,
+  "icon": "https://cluesbysam.com/images/favicon-180x180.png"
+ },
+ {
+  "id": 19,
+  "name": "Catfishing",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://catfishing.net",
+  "tier": 1,
+  "look": {
+   "font": "'Alegreya', serif",
+   "weight": 500,
+   "italic": true,
+   "color": "#FBBF24",
+   "bg": "#022C22",
+   "display": "CATfishing"
+  },
+  "pick": 18,
+  "icon": "https://catfishing.net/apple-touch-icon.png"
+ },
+ {
+  "id": 20,
+  "name": "Waffle",
+  "source": "",
+  "category": "Words",
+  "url": "https://wafflegame.net/daily",
+  "tier": 1,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 900,
+   "color": "#1A1A1B",
+   "upper": true,
+   "tracking": "0.12em"
+  },
+  "pick": 19,
+  "icon": "https://wafflegame.net/apple-touch-icon.5835c1c5.png"
+ },
+ {
+  "id": 21,
+  "name": "Quordle",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.merriam-webster.com/games/quordle/#/",
+  "tier": 1,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 500,
+   "color": "#FFFFFF",
+   "bg": "#111827"
+  },
+  "pick": 20,
+  "icon": "https://www.merriam-webster.com/games/quordle/favicon-128.png"
+ },
+ {
+  "id": 22,
+  "name": "Octordle",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.britannica.com/games/octordle",
+  "tier": 1,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 500,
+   "color": "#E5E5E5",
+   "bg": "#171717"
+  },
+  "pick": 21
+ },
+ {
+  "id": 23,
+  "name": "Tiles",
+  "source": "New York Times",
+  "category": "Shapes",
+  "url": "https://www.nytimes.com/puzzles/tiles",
+  "tier": 1,
+  "look": {
+   "font": "'Arvo', Georgia, serif",
+   "weight": 700,
+   "color": "#121212",
+   "bg": "#B5E352"
+  },
+  "pick": 22,
+  "icon": "https://www.nytimes.com/games-assets/v2/metadata/tls-apple-touch-icon.png"
+ },
+ {
+  "id": 24,
+  "name": "Sudoku",
+  "source": "New York Times",
+  "category": "Logic",
+  "url": "https://www.nytimes.com/puzzles/sudoku",
+  "tier": 1,
+  "look": {
+   "font": "'Arvo', Georgia, serif",
+   "weight": 700,
+   "color": "#121212",
+   "bg": "#FB9B00"
+  },
+  "pick": 23,
+  "icon": "https://www.nytimes.com/games-assets/v2/metadata/sudoku-apple-touch-icon.png"
+ },
+ {
+  "id": 25,
+  "name": "Bracket City",
+  "source": "The Atlantic",
+  "category": "Words",
+  "url": "https://www.theatlantic.com/games/bracket-city/",
+  "tier": 1,
+  "look": {
+   "font": "'Courier Prime', monospace",
+   "weight": 700,
+   "color": "#1A1A1A",
+   "display": "[Bracket City]"
+  },
+  "pick": 24,
+  "icon": "https://cdn.theatlantic.com/_next/static/images/apple-touch-icon-152x152-aafde20dd981a38fcd549b29b2b3b785.png"
+ },
+ {
+  "id": 26,
+  "name": "Contexto",
+  "source": "",
+  "category": "Words",
+  "url": "https://contexto.me",
+  "tier": 1,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#0F172A",
+   "upper": true
+  },
+  "pick": 25,
+  "icon": "https://contexto.me/logo192.png"
+ },
+ {
+  "id": 27,
+  "name": "Semantle",
+  "source": "",
+  "category": "Words",
+  "url": "https://semantle.com",
+  "tier": 1,
+  "look": {
+   "font": "'Kanit', sans-serif",
+   "weight": 600,
+   "color": "#FFFFFF",
+   "bg": "#171717",
+   "upper": true
+  },
+  "pick": 26
+ },
+ {
+  "id": 28,
+  "name": "Nerdle",
+  "source": "",
+  "category": "Logic",
+  "url": "https://nerdlegame.com",
+  "tier": 1,
+  "look": {
+   "font": "'Quicksand', sans-serif",
+   "weight": 600,
+   "color": "#820458",
+   "lower": true
+  },
+  "pick": 27,
+  "icon": "https://nerdlegame.com/logo192.png"
+ },
+ {
+  "id": 29,
+  "name": "Framed",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://framed.wtf",
+  "tier": 1,
+  "look": {
+   "font": "'Oswald', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#D92B2B"
+  },
+  "pick": 28,
+  "icon": "https://framed.wtf/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 30,
+  "name": "Bandle",
+  "source": "",
+  "category": "Music",
+  "url": "https://bandle.app",
+  "tier": 1,
+  "look": {
+   "font": "Verdana, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1F8AD6"
+  },
+  "pick": 29,
+  "icon": "https://bandle.app/logo192.png"
+ },
+ {
+  "id": 31,
+  "name": "Tradle",
+  "source": "OEC",
+  "category": "Geography",
+  "url": "https://oec.world/en/games/tradle",
+  "tier": 1,
+  "look": {
+   "font": "'Montserrat', sans-serif",
+   "weight": 800,
+   "color": "#1F2937",
+   "upper": true,
+   "tracking": "0.14em",
+   "accent": {
+    "start": 0,
+    "end": 4,
+    "color": "#F5A623"
+   }
+  },
+  "pick": 30
+ },
+ {
+  "id": 32,
+  "name": "Travle",
+  "source": "",
+  "category": "Geography",
+  "url": "https://travle.earth",
+  "tier": 1,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 500,
+   "color": "#DDC7A1",
+   "bg": "#32302F",
+   "lower": true
+  },
+  "pick": 31,
+  "icon": "https://travle.earth/icons/apple-touch-icon-180x180.png"
+ },
+ {
+  "id": 33,
+  "name": "Pinpoint",
+  "source": "LinkedIn",
+  "category": "Trivia",
+  "url": "https://www.linkedin.com/games/pinpoint",
+  "tier": 1,
+  "look": {
+   "font": "'Libre Franklin', sans-serif",
+   "weight": 600,
+   "color": "#191919"
+  },
+  "pick": 32,
+  "icon": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAX4AMjKOIu43RcatCqni2e9axg.png"
+ },
+ {
+  "id": 34,
+  "name": "Crossclimb",
+  "source": "LinkedIn",
+  "category": "Words",
+  "url": "https://www.linkedin.com/games/crossclimb",
+  "tier": 1,
+  "look": {
+   "font": "'Libre Franklin', sans-serif",
+   "weight": 600,
+   "color": "#191919"
+  },
+  "pick": 33,
+  "icon": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAZ51EC396xVWRgmn9j1-AX_V0Q.png"
+ },
+ {
+  "id": 35,
+  "name": "Mini Sudoku",
+  "source": "LinkedIn",
+  "category": "Logic",
+  "url": "https://www.linkedin.com/games/mini-sudoku/",
+  "tier": 1,
+  "look": {
+   "font": "'Libre Franklin', sans-serif",
+   "weight": 600,
+   "color": "#FFFFFF",
+   "bg": "#3A9666"
+  },
+  "pick": 34,
+  "icon": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAGDzmwRf6R4WRMugOku3KVZ6EA.png"
+ },
+ {
+  "id": 36,
+  "name": "Box Office Game",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://boxofficega.me",
+  "tier": 1,
+  "look": {
+   "font": "'Bungee', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#111111",
+   "upper": true
+  },
+  "pick": 35,
+  "icon": "https://boxofficega.me/apple-touch-icon.png"
+ },
+ {
+  "id": 37,
+  "name": "Actorle",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://actorle.com",
+  "tier": 1,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 500,
+   "color": "#DDDDDD",
+   "bg": "#2D2A2A"
+  },
+  "pick": 36,
+  "icon": "https://actorle.com/apple-touch-icon-76x76.png"
+ },
+ {
+  "id": 38,
+  "name": "Guess The Game",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://guessthe.game",
+  "tier": 1,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#EEEEEE",
+   "bg": "#0F172A",
+   "display": "Guess The.Game"
+  },
+  "pick": 37,
+  "icon": "https://guessthe.game/gtglogo192.png"
+ },
+ {
+  "id": 39,
+  "name": "Poeltl",
+  "source": "",
+  "category": "Sports",
+  "url": "https://poeltl.nbpa.com",
+  "tier": 1,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#1A1A1A",
+   "bg": "#F5ECDF",
+   "shadow": "#E0A526",
+   "size": 1.1
+  },
+  "pick": 38,
+  "icon": "https://poeltl.nbpa.com/public/assets/favicon.ico"
+ },
+ {
+  "id": 40,
+  "name": "Immaculate Grid Baseball",
+  "source": "Sports Reference",
+  "category": "Sports",
+  "url": "https://www.sports-reference.com/immaculate-grid/",
+  "tier": 1,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#111827",
+   "upper": true,
+   "tracking": "0.02em"
+  },
+  "pick": 39
+ },
+ {
+  "id": 41,
+  "name": "WhenTaken",
+  "source": "",
+  "category": "Geography",
+  "url": "https://whentaken.com",
+  "tier": 1,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#1E0B3F",
+   "accent": {
+    "start": 0,
+    "end": 4,
+    "color": "#A78BFA"
+   }
+  },
+  "pick": 40,
+  "icon": "https://whentaken.com/apple-touch-icon-whentaken.png"
+ },
+ {
+  "id": 42,
+  "name": "Murdle",
+  "source": "",
+  "category": "Logic",
+  "url": "https://murdle.com",
+  "tier": 1,
+  "look": {
+   "font": "'Anton', sans-serif",
+   "weight": 400,
+   "color": "#A30B37",
+   "upper": true,
+   "tracking": "0.03em"
+  },
+  "pick": 41
+ },
+ {
+  "id": 43,
+  "name": "Daily Akari",
+  "source": "",
+  "category": "Logic",
+  "url": "https://dailyakari.com",
+  "tier": 1,
+  "look": {
+   "font": "'Jost', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#000000"
+  },
+  "pick": 42
+ },
+ {
+  "id": 44,
+  "name": "Squaredle",
+  "source": "",
+  "category": "Words",
+  "url": "https://squaredle.app",
+  "tier": 1,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#C62828"
+  },
+  "pick": 43,
+  "icon": "https://cdn.squaredle.com/assets/favicons/favicon-180.8e6cf0f3.png"
+ },
+ {
+  "id": 45,
+  "name": "Wordiply",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.wordiply.com",
+  "tier": 1,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "upper": true,
+   "tiles": [
+    "#3F3D8F"
+   ]
+  },
+  "pick": 44
+ },
+ {
+  "id": 46,
+  "name": "Weaver",
+  "source": "",
+  "category": "Words",
+  "url": "https://weavergame.org",
+  "tier": 1,
+  "look": {
+   "font": "'Fredoka', sans-serif",
+   "weight": 600,
+   "color": "#EEF0F4",
+   "bg": "#252833"
+  },
+  "pick": 45,
+  "icon": "https://weavergame.org/apple-touch-icon.png"
+ },
+ {
+  "id": 47,
+  "name": "Blossom",
+  "source": "Merriam-Webster",
+  "category": "Words",
+  "url": "https://www.merriam-webster.com/games/blossom-word-game",
+  "tier": 1,
+  "pick": 77,
+  "look": {
+   "font": "'Playfair Display', serif",
+   "weight": 700,
+   "color": "#0F3850"
+  },
+  "icon": "https://www.merriam-webster.com/manifests/blossom-144x144.png"
+ },
+ {
+  "id": 48,
+  "name": "Tightrope",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://www.britannica.com/quiz/tightrope",
+  "tier": 1,
+  "pick": 78
+ },
+ {
+  "id": 49,
+  "name": "Thrice",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://thrice.geekswhodrink.com",
+  "tier": 1,
+  "look": {
+   "font": "'Libre Franklin', sans-serif",
+   "weight": 800,
+   "color": "#2B2B2B",
+   "bg": "#F2C14E",
+   "upper": true
+  },
+  "pick": 76,
+  "icon": "https://thrice.geekswhodrink.com/assets/dice_three_padded_40-8b99afc4c7c7db345cefcefc130a91a7d8264fd10a5a071b52dc37d16c8611ec.png"
+ },
+ {
+  "id": 50,
+  "name": "Costcodle",
+  "source": "",
+  "category": "Estimation",
+  "url": "https://costcodle.com",
+  "tier": 1,
+  "look": {
+   "font": "'VT323', monospace",
+   "weight": 400,
+   "color": "#005DAA",
+   "upper": true,
+   "size": 1.25,
+   "accent": {
+    "start": 0,
+    "end": 6,
+    "color": "#E31837"
+   }
+  },
+  "pick": 46,
+  "icon": "https://costcodle.com/public/apple-touch-icon.png"
+ },
+ {
+  "id": 51,
+  "name": "Metazooa",
+  "source": "",
+  "category": "Nature",
+  "url": "https://metazooa.com",
+  "tier": 1,
+  "look": {
+   "font": "'Gluten', cursive",
+   "weight": 500,
+   "color": "#111111"
+  },
+  "pick": 47,
+  "icon": "https://metazooa.com/favicon/Metazooa/apple-touch-icon.png"
+ },
+ {
+  "id": 52,
+  "name": "Daily SET Puzzle",
+  "source": "SET",
+  "category": "Shapes",
+  "url": "https://www.setgame.com/set/puzzle",
+  "tier": 1,
+  "pick": 79
+ },
+ {
+  "id": 53,
+  "name": "Absurdle",
+  "source": "",
+  "category": "Words",
+  "url": "https://qntm.org/files/absurdle/absurdle.html",
+  "tier": 1,
+  "look": {
+   "font": "'IBM Plex Sans Condensed', sans-serif",
+   "weight": 700,
+   "color": "#161616",
+   "upper": true
+  },
+  "pick": 48,
+  "icon": "https://qntm.org/files/absurdle/assets/apple-touch-icon-72x72.png"
+ },
+ {
+  "id": 54,
+  "name": "Dordle",
+  "source": "",
+  "category": "Words",
+  "url": "https://zaratustra.itch.io/dordle",
+  "tier": 1,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 800,
+   "color": "#111111",
+   "upper": true,
+   "tiles": [
+    "#1FC07F",
+    "#F7C52B"
+   ]
+  },
+  "pick": 49
+ },
+ {
+  "id": 55,
+  "name": "Mathler",
+  "source": "",
+  "category": "Logic",
+  "url": "https://www.mathler.com",
+  "tier": 1,
+  "look": {
+   "font": "'Nunito Sans', sans-serif",
+   "weight": 900,
+   "color": "#FFFFFF",
+   "bg": "#262F39",
+   "display": "Mathler."
+  },
+  "pick": 50,
+  "icon": "https://www.mathler.com/mathler-icon-512x512.png"
+ },
+ {
+  "id": 56,
+  "name": "Redactle",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://redactle.net",
+  "tier": 1,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#111519",
+   "upper": true,
+   "tracking": "0.04em"
+  },
+  "pick": 51,
+  "icon": "https://redactle.net/apple-touch-icon.png"
+ },
+ {
+  "id": 57,
+  "name": "Quick Crossword",
+  "source": "The Guardian",
+  "category": "Words",
+  "url": "https://www.theguardian.com/crosswords/series/quick",
+  "tier": 1,
+  "look": {
+   "font": "'Source Serif 4', serif",
+   "weight": 800,
+   "color": "#052962"
+  },
+  "pick": 52,
+  "icon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon-360.png"
+ },
+ {
+  "id": 58,
+  "name": "Cryptic Crossword",
+  "source": "The Guardian",
+  "category": "Words",
+  "url": "https://www.theguardian.com/crosswords/series/cryptic",
+  "tier": 2,
+  "look": {
+   "font": "'Source Serif 4', serif",
+   "weight": 800,
+   "color": "#052962"
+  },
+  "pick": 53,
+  "icon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon-360.png"
+ },
+ {
+  "id": 59,
+  "name": "Crossword",
+  "source": "The New Yorker",
+  "category": "Words",
+  "url": "https://www.newyorker.com/crossword-puzzles-and-games",
+  "tier": 2,
+  "look": {
+   "font": "'Libre Caslon Display', serif",
+   "weight": 400,
+   "color": "#111111",
+   "upper": true,
+   "tracking": "0.05em"
+  },
+  "pick": 54,
+  "icon": "https://www.newyorker.com/verso/static/thenewyorker-us/assets/favicon.ico"
+ },
+ {
+  "id": 60,
+  "name": "GeoGuessr",
+  "source": "geoguessr.com",
+  "category": "Geography",
+  "url": "https://www.geoguessr.com",
+  "tier": 2,
+  "look": {
+   "font": "'Montserrat', sans-serif",
+   "weight": 900,
+   "italic": true,
+   "color": "#FFFFFF",
+   "bg": "#3B1E7B",
+   "upper": true
+  },
+  "pick": 55,
+  "icon": "https://www.geoguessr.com/apple-touch-icon.png"
+ },
+ {
+  "id": 61,
+  "name": "PuzzGrid",
+  "source": "puzzgrid.com",
+  "category": "Words",
+  "url": "https://puzzgrid.com",
+  "tier": 2,
+  "look": {
+   "font": "'Didact Gothic', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1E3A8A",
+   "lower": true
+  },
+  "pick": 56,
+  "icon": "https://puzzgrid.com/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 62,
+  "name": "Codenames Daily",
+  "source": "",
+  "category": "Words",
+  "url": "https://codenames.game/daily/en",
+  "tier": 2,
+  "look": {
+   "font": "'Oswald', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#0F5257",
+   "upper": true
+  },
+  "pick": 57,
+  "icon": "https://cdn2.codenames.game/cno-daily/main-35cff865fdd9/cn_app_favicon/apple-touch-icon.png"
+ },
+ {
+  "id": 63,
+  "name": "Conexo",
+  "source": "",
+  "category": "Words",
+  "url": "https://conexo.ws/en",
+  "tier": 2,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#0F172A",
+   "upper": true
+  },
+  "pick": 58,
+  "icon": "https://conexo.ws/logo192.png"
+ },
+ {
+  "id": 65,
+  "name": "Hello Wordl",
+  "source": "",
+  "category": "Words",
+  "url": "https://hellowordl.net/?today",
+  "tier": 2,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#404040",
+   "lower": true
+  },
+  "pick": 59,
+  "icon": "https://hellowordl.net/logo192.png"
+ },
+ {
+  "id": 66,
+  "name": "Keyword",
+  "source": "Washington Post",
+  "category": "Words",
+  "url": "https://www.washingtonpost.com/games/keyword",
+  "tier": 2,
+  "look": {
+   "font": "'Playfair Display', serif",
+   "weight": 800,
+   "color": "#1A1A1A",
+   "bg": "#8EA9E0"
+  },
+  "pick": 60,
+  "icon": "https://www.washingtonpost.com/touch-icon-ipad.png"
+ },
+ {
+  "id": 67,
+  "name": "Crossword",
+  "source": "LA Times",
+  "category": "Words",
+  "url": "https://www.latimes.com/games/daily-crossword",
+  "tier": 2,
+  "look": {
+   "font": "'Libre Caslon Text', serif",
+   "weight": 700,
+   "color": "#111111",
+   "underline": "#7CC4F2"
+  },
+  "pick": 61,
+  "icon": "https://www.latimes.com/apple-touch-icon.png"
+ },
+ {
+  "id": 68,
+  "name": "Mini Crossword",
+  "source": "LA Times",
+  "category": "Words",
+  "url": "https://www.latimes.com/games/mini-crossword",
+  "tier": 2,
+  "look": {
+   "font": "'Libre Caslon Text', serif",
+   "weight": 700,
+   "color": "#111111",
+   "underline": "#F2876B"
+  },
+  "pick": 62,
+  "icon": "https://www.latimes.com/apple-touch-icon.png"
+ },
+ {
+  "id": 69,
+  "name": "Wordflower",
+  "source": "LA Times",
+  "category": "Words",
+  "url": "https://www.latimes.com/games/wordflower",
+  "tier": 2,
+  "look": {
+   "font": "'Libre Caslon Text', serif",
+   "weight": 700,
+   "color": "#111111",
+   "underline": "#F4A6D7"
+  },
+  "pick": 63,
+  "icon": "https://www.latimes.com/apple-touch-icon.png"
+ },
+ {
+  "id": 70,
+  "name": "Mini Crossword",
+  "source": "Lex.Games",
+  "category": "Words",
+  "url": "https://lex.games/mini/",
+  "tier": 2,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#4B2A7B"
+  },
+  "pick": 64,
+  "icon": "https://lex.games/apple-touch-icon.png"
+ },
+ {
+  "id": 71,
+  "name": "Minute Cryptic",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.minutecryptic.com",
+  "tier": 2,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 800,
+   "color": "#1B2A4A",
+   "bg": "#C9E0F8",
+   "lower": true
+  },
+  "pick": 65,
+  "icon": "https://www.minutecryptic.com/apple-icon.png"
+ },
+ {
+  "id": 72,
+  "name": "PlusWord",
+  "source": "",
+  "category": "Words",
+  "url": "https://puzzles-prod.telegraph.co.uk/plusword",
+  "tier": 2,
+  "pick": 81
+ },
+ {
+  "id": 73,
+  "name": "Pimantle",
+  "source": "",
+  "category": "Words",
+  "url": "https://semantle.pimanrul.es",
+  "tier": 2,
+  "pick": 82
+ },
+ {
+  "id": 74,
+  "name": "Bongo",
+  "source": "Puzzmo",
+  "category": "Words",
+  "url": "https://www.puzzmo.com/game/bongo",
+  "tier": 2,
+  "pick": 83,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1B1D29"
+  },
+  "icon": "https://www.puzzmo.com/favicon-32.png"
+ },
+ {
+  "id": 75,
+  "name": "Crossword",
+  "source": "Puzzmo",
+  "category": "Words",
+  "url": "https://www.puzzmo.com/play/crossword",
+  "tier": 2,
+  "pick": 84,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1B1D29"
+  },
+  "icon": "https://www.puzzmo.com/favicon-32.png"
+ },
+ {
+  "id": 76,
+  "name": "Spelltower",
+  "source": "Puzzmo",
+  "category": "Words",
+  "url": "https://www.puzzmo.com/play/spelltower",
+  "tier": 2,
+  "pick": 85,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1B1D29"
+  },
+  "icon": "https://www.puzzmo.com/favicon-32.png"
+ },
+ {
+  "id": 77,
+  "name": "Typeshift",
+  "source": "Puzzmo",
+  "category": "Words",
+  "url": "https://www.puzzmo.com/play/typeshift",
+  "tier": 2,
+  "pick": 86,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1B1D29"
+  },
+  "icon": "https://www.puzzmo.com/favicon-32.png"
+ },
+ {
+  "id": 78,
+  "name": "Raddle",
+  "source": "",
+  "category": "Words",
+  "url": "https://raddle.quest",
+  "tier": 2,
+  "pick": 87,
+  "look": {
+   "font": "'Chivo', sans-serif",
+   "weight": 900,
+   "color": "#9CA3AF",
+   "bg": "#111827",
+   "upper": true,
+   "accent": {
+    "start": 1,
+    "end": 2,
+    "color": "#C9A227"
+   }
+  },
+  "icon": "https://raddle.quest/favicon/apple-touch-icon.png"
+ },
+ {
+  "id": 80,
+  "name": "Crossword",
+  "source": "The Atlantic",
+  "category": "Words",
+  "url": "https://www.theatlantic.com/games/daily-crossword/",
+  "tier": 2,
+  "look": {
+   "font": "'Libre Caslon Text', serif",
+   "weight": 400,
+   "italic": true,
+   "color": "#111111"
+  },
+  "pick": 66,
+  "icon": "https://cdn.theatlantic.com/_next/static/images/apple-touch-icon-152x152-aafde20dd981a38fcd549b29b2b3b785.png"
+ },
+ {
+  "id": 81,
+  "name": "Wridges",
+  "source": "Washington Post",
+  "category": "Words",
+  "url": "https://www.washingtonpost.com/games/wridges/",
+  "tier": 2,
+  "look": {
+   "font": "'Playfair Display', serif",
+   "weight": 800,
+   "color": "#1A1A1A",
+   "bg": "#E9806E"
+  },
+  "pick": 67,
+  "icon": "https://www.washingtonpost.com/touch-icon-ipad.png"
+ },
+ {
+  "id": 82,
+  "name": "Jumble Daily",
+  "source": "",
+  "category": "Words",
+  "url": "https://fun.chicagotribune.com/game/tca-jumble-daily/",
+  "tier": 2,
+  "pick": 89,
+  "look": {
+   "font": "'Spectral', serif",
+   "weight": 400,
+   "color": "#121212"
+  },
+  "icon": "https://softgames-kirk-assets-sgweb.gamedistribution.com/assets/whitelabel-assets/tca-jumble-daily/chicago-tribune/small_icon.jpg"
+ },
+ {
+  "id": 83,
+  "name": "7 Little Words",
+  "source": "",
+  "category": "Words",
+  "url": "https://7littlewords.com/7lw",
+  "tier": 2,
+  "pick": 90,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#274663"
+  },
+  "icon": "https://7littlewords.com/icon.png"
+ },
+ {
+  "id": 84,
+  "name": "Word Ladder",
+  "source": "",
+  "category": "Words",
+  "url": "https://wordladder.com",
+  "tier": 2,
+  "pick": 91,
+  "look": {
+   "font": "'Libre Baskerville', serif",
+   "weight": 700,
+   "color": "#EFEFEF",
+   "bg": "#111111"
+  },
+  "icon": "https://wordladder.com/apple-touch-icon.png"
+ },
+ {
+  "id": 85,
+  "name": "Duotrigordle",
+  "source": "",
+  "category": "Words",
+  "url": "https://duotrigordle.com",
+  "tier": 2,
+  "pick": 92,
+  "look": {
+   "font": "'Rubik', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#17171C"
+  },
+  "icon": "https://duotrigordle.com/logo192.png"
+ },
+ {
+  "id": 86,
+  "name": "Daily Puzzle",
+  "source": "BrainBashers",
+  "category": "Logic",
+  "url": "https://www.brainbashers.com/dailypuzzle.asp",
+  "tier": 2,
+  "pick": 93,
+  "look": {
+   "font": "'Source Serif 4', serif",
+   "weight": 800,
+   "color": "#E2001A",
+   "stroke": "#F7D117"
+  },
+  "icon": "https://www.brainbashers.com/apple-touch-icon-72x72.png?v=103"
+ },
+ {
+  "id": 87,
+  "name": "Calcle",
+  "source": "",
+  "category": "Logic",
+  "url": "https://calclegame.com",
+  "tier": 2,
+  "pick": 94,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#292929"
+  },
+  "icon": "https://calclegame.com/favicon.png"
+ },
+ {
+  "id": 88,
+  "name": "Summle",
+  "source": "",
+  "category": "Logic",
+  "url": "https://summle.net",
+  "tier": 2,
+  "pick": 95,
+  "look": {
+   "font": "'Clear Sans', sans-serif",
+   "weight": 700,
+   "color": "#121212",
+   "tracking": "0.07em",
+   "upper": true
+  },
+  "icon": "https://summle.net/apple-touch-icon.png"
+ },
+ {
+  "id": 89,
+  "name": "Sumplete",
+  "source": "",
+  "category": "Logic",
+  "url": "https://sumplete.com/daily",
+  "tier": 2,
+  "pick": 96,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#150C09"
+  },
+  "icon": "https://sumplete.com/images/apple-touch-icon.png"
+ },
+ {
+  "id": 90,
+  "name": "Fields",
+  "source": "",
+  "category": "Logic",
+  "url": "https://inkwellgames.com/games/fields/tutorial",
+  "tier": 2,
+  "pick": 97,
+  "look": {
+   "font": "'Fraunces', serif",
+   "weight": 700,
+   "color": "#111111",
+   "bg": "#5EE9B5"
+  },
+  "icon": "https://inkwellgames.com/icons/apple-touch-icon_white.png"
+ },
+ {
+  "id": 91,
+  "name": "Stars",
+  "source": "",
+  "category": "Logic",
+  "url": "https://inkwellgames.com/games/stars/tutorial",
+  "tier": 2,
+  "pick": 98,
+  "look": {
+   "font": "'Fraunces', serif",
+   "weight": 700,
+   "color": "#111111",
+   "bg": "#FFD230"
+  },
+  "icon": "https://inkwellgames.com/icons/apple-touch-icon_white.png"
+ },
+ {
+  "id": 92,
+  "name": "Figure",
+  "source": "",
+  "category": "Logic",
+  "url": "https://figure.game",
+  "tier": 2,
+  "pick": 99,
+  "look": {
+   "font": "'Alegreya', serif",
+   "weight": 500,
+   "color": "#FFFFFF",
+   "bg": "#06066B",
+   "italic": true
+  },
+  "icon": "https://figure.game/apple-touch-icon.png"
+ },
+ {
+  "id": 93,
+  "name": "Sudoku",
+  "source": "LA Times",
+  "category": "Logic",
+  "url": "https://www.latimes.com/games/sudoku",
+  "tier": 2,
+  "look": {
+   "font": "'Libre Caslon Text', serif",
+   "weight": 700,
+   "color": "#111111",
+   "underline": "#F4B46A"
+  },
+  "pick": 68,
+  "icon": "https://www.latimes.com/apple-touch-icon.png"
+ },
+ {
+  "id": 94,
+  "name": "Zebra Puzzles",
+  "source": "",
+  "category": "Logic",
+  "url": "https://www.zebrapuzzles.com",
+  "tier": 2,
+  "pick": 100,
+  "look": {
+   "font": "'Oswald', sans-serif",
+   "weight": 700,
+   "color": "#2E2E3A",
+   "upper": true
+  },
+  "icon": "https://www.zebrapuzzles.com/icon.png?icon.77536b88.png"
+ },
+ {
+  "id": 95,
+  "name": "Equations",
+  "source": "",
+  "category": "Logic",
+  "url": "https://www.equations-game.com",
+  "tier": 2,
+  "pick": 101,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#3D3B30"
+  },
+  "icon": "https://www.equations-game.com/favicon.ico"
+ },
+ {
+  "id": 96,
+  "name": "Shikaku of the day",
+  "source": "",
+  "category": "Logic",
+  "url": "https://shikakuofthe.day",
+  "tier": 2,
+  "pick": 102,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 700,
+   "color": "#CBD5E1",
+   "bg": "#0F172A",
+   "display": "ShikakuOfThe.Day",
+   "accent": {
+    "start": 7,
+    "end": 12,
+    "color": "#3B82F6"
+   }
+  },
+  "icon": "https://shikakuofthe.day/favicon.png"
+ },
+ {
+  "id": 97,
+  "name": "Noggle",
+  "source": "",
+  "category": "Logic",
+  "url": "https://nibble.games/noggle/",
+  "tier": 2,
+  "pick": 103,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#FF6E5A"
+  },
+  "icon": "https://nibble.games/assets/noggle-icon-192.png"
+ },
+ {
+  "id": 98,
+  "name": "Padlock",
+  "source": "",
+  "category": "Logic",
+  "url": "https://www.padlockgame.net",
+  "tier": 2,
+  "pick": 104,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#2F6B2F",
+   "upper": true
+  },
+  "icon": "https://www.padlockgame.net/apple-touch-icon.png"
+ },
+ {
+  "id": 99,
+  "name": "Memoku",
+  "source": "Puzzmo",
+  "category": "Logic",
+  "url": "https://www.puzzmo.com/play/memoku",
+  "tier": 2,
+  "pick": 105,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1B1D29"
+  },
+  "icon": "https://www.puzzmo.com/favicon-32.png"
+ },
+ {
+  "id": 100,
+  "name": "Globle Capitals",
+  "source": "",
+  "category": "Geography",
+  "url": "https://globle-capitals.com",
+  "tier": 2,
+  "pick": 106,
+  "look": {
+   "font": "'Montserrat', sans-serif",
+   "weight": 500,
+   "color": "#111111",
+   "display": "Globle: Capitals",
+   "upper": true
+  },
+  "icon": "https://globle-capitals.com/apple-touch-icon.png"
+ },
+ {
+  "id": 101,
+  "name": "Countryle",
+  "source": "",
+  "category": "Geography",
+  "url": "https://www.countryle.com",
+  "tier": 2,
+  "pick": 107,
+  "look": {
+   "font": "'Montserrat', sans-serif",
+   "weight": 500,
+   "color": "#222222",
+   "upper": true
+  },
+  "icon": "https://countryle.com/favicon.ico"
+ },
+ {
+  "id": 102,
+  "name": "Flagle",
+  "source": "",
+  "category": "Geography",
+  "url": "https://www.flagle.io",
+  "tier": 2,
+  "pick": 108,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#0F172A",
+   "upper": true,
+   "accent": {
+    "start": 4,
+    "end": 6,
+    "color": "#1A76D2"
+   }
+  },
+  "icon": "https://www.flagle.io/logo192.png"
+ },
+ {
+  "id": 103,
+  "name": "GeoGrid",
+  "source": "",
+  "category": "Geography",
+  "url": "https://www.geogridgame.com",
+  "tier": 2,
+  "pick": 109,
+  "look": {
+   "font": "'Oxygen', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#2A2A3A"
+  },
+  "icon": "https://www.geogridgame.com/favicon.ico"
+ },
+ {
+  "id": 104,
+  "name": "Statele",
+  "source": "",
+  "category": "Geography",
+  "url": "https://statele.teuteuf.fr",
+  "tier": 2,
+  "pick": 110,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#F8FAFC",
+   "bg": "#0F172A",
+   "upper": true
+  },
+  "icon": "https://statele.teuteuf.fr/favicon/apple-touch-icon.png"
+ },
+ {
+  "id": 105,
+  "name": "WhereTaken",
+  "source": "",
+  "category": "Geography",
+  "url": "https://wheretaken.teuteuf.fr",
+  "tier": 2,
+  "pick": 111,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#0F172A",
+   "upper": true,
+   "accent": {
+    "start": 5,
+    "end": 10,
+    "color": "#93C5FD"
+   }
+  },
+  "icon": "https://wheretaken.teuteuf.fr/favicon.ico"
+ },
+ {
+  "id": 106,
+  "name": "WhereTaken USA",
+  "source": "",
+  "category": "Geography",
+  "url": "https://wheretakenusa.teuteuf.fr",
+  "tier": 2,
+  "pick": 112,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#0F172A",
+   "upper": true,
+   "accent": {
+    "start": 5,
+    "end": 10,
+    "color": "#93C5FD"
+   }
+  },
+  "icon": "https://wheretakenusa.teuteuf.fr/favicon.ico"
+ },
+ {
+  "id": 107,
+  "name": "Satle",
+  "source": "",
+  "category": "Geography",
+  "url": "https://satle.ca",
+  "tier": 2,
+  "pick": 113,
+  "look": {
+   "font": "'Trebuchet MS', sans-serif",
+   "weight": 500,
+   "color": "#FFFFFF",
+   "bg": "#212529"
+  },
+  "icon": "https://satle.ca/apple-touch-icon.png"
+ },
+ {
+  "id": 108,
+  "name": "Mapster",
+  "source": "",
+  "category": "Geography",
+  "url": "https://mapster.teuteuf.fr",
+  "tier": 2,
+  "pick": 114,
+  "look": {
+   "font": "'DM Sans', sans-serif",
+   "weight": 600,
+   "color": "#FFAE00"
+  },
+  "icon": "https://mapster.teuteuf.fr/logo192.png"
+ },
+ {
+  "id": 109,
+  "name": "Juxtastat",
+  "source": "",
+  "category": "Geography",
+  "url": "https://urbanstats.org/quiz.html",
+  "tier": 2,
+  "pick": 115,
+  "look": {
+   "font": "'Jost', sans-serif",
+   "weight": 500,
+   "color": "#111111"
+  },
+  "icon": "https://urbanstats.org/thumbnail.png"
+ },
+ {
+  "id": 110,
+  "name": "GeoConnections",
+  "source": "",
+  "category": "Geography",
+  "url": "https://geoconnections.net",
+  "tier": 2,
+  "pick": 116,
+  "look": {
+   "font": "'Afacad Flux', sans-serif",
+   "weight": 600,
+   "color": "#000000",
+   "bg": "#FFEDD5"
+  },
+  "icon": "https://geoconnections.net/favicon.ico"
+ },
+ {
+  "id": 111,
+  "name": "Flagdoku",
+  "source": "",
+  "category": "Geography",
+  "url": "https://flagdoku.com",
+  "tier": 2,
+  "pick": 117,
+  "look": {
+   "font": "'Fira Sans', sans-serif",
+   "weight": 600,
+   "color": "#FFFFFF",
+   "bg": "#21332E",
+   "tracking": "0.03em",
+   "upper": true
+  },
+  "icon": "https://flagdoku.com/flagdoku-apple-touch.png"
+ },
+ {
+  "id": 112,
+  "name": "Locatle",
+  "source": "",
+  "category": "Geography",
+  "url": "https://locatle.strct.net",
+  "tier": 2,
+  "pick": 118,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#000000"
+  },
+  "icon": "https://locatle.strct.net/favicon-32x32.png"
+ },
+ {
+  "id": 113,
+  "name": "Daily Dozen Trivia",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://dailydozentrivia.com",
+  "tier": 2,
+  "pick": 119,
+  "look": {
+   "font": "'Barlow Condensed', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#180135",
+   "shadow": "#E21BD8",
+   "upper": true
+  },
+  "icon": "https://dailydozentrivia.com/favicon.ico"
+ },
+ {
+  "id": 114,
+  "name": "Factle",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://frontofficesports.com/trivia/factle",
+  "tier": 2,
+  "pick": 120,
+  "look": {
+   "font": "'Source Serif 4', serif",
+   "weight": 800,
+   "color": "#131215"
+  },
+  "icon": "https://frontofficesports.com/wp-content/uploads/2020/08/cropped-FOS_Icon_Black-1.png"
+ },
+ {
+  "id": 115,
+  "name": "List Them All!",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://listthemall.com",
+  "tier": 2,
+  "pick": 121,
+  "look": {
+   "font": "'Gluten', cursive",
+   "weight": 500,
+   "color": "#FFFFFF",
+   "bg": "#393939"
+  },
+  "icon": "https://listthemall.com/apple-touch-icon.png"
+ },
+ {
+  "id": 116,
+  "name": "On the Record",
+  "source": "Washington Post",
+  "category": "Trivia",
+  "url": "https://www.washingtonpost.com/games/news-quiz/",
+  "tier": 2,
+  "look": {
+   "font": "'Playfair Display', serif",
+   "weight": 800,
+   "color": "#1A1A1A",
+   "bg": "#F4A271"
+  },
+  "pick": 69,
+  "icon": "https://www.washingtonpost.com/touch-icon-ipad.png"
+ },
+ {
+  "id": 117,
+  "name": "Top 5",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://topfivetrivia.com",
+  "tier": 2,
+  "pick": 122,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#28394C",
+   "display": "top 5"
+  },
+  "icon": "https://topfivetrivia.com/favicon.ico"
+ },
+ {
+  "id": 118,
+  "name": "The Wiki Game Daily",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://www.thewikigamedaily.com",
+  "tier": 2,
+  "pick": 123,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#150C09"
+  },
+  "icon": "https://www.thewikigamedaily.com/apple-touch-icon.png"
+ },
+ {
+  "id": 119,
+  "name": "Jeopardy 6",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://www.jeopardy.com/play/j6",
+  "tier": 2,
+  "pick": 124,
+  "look": {
+   "font": "'IBM Plex Sans Condensed', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#13007C",
+   "display": "J!6",
+   "upper": true
+  },
+  "icon": "https://www.jeopardy.com/sites/default/files/favicon.ico"
+ },
+ {
+  "id": 121,
+  "name": "Rankle",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://www.rankle.app",
+  "tier": 2,
+  "pick": 126,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#151619"
+  },
+  "icon": "https://www.rankle.app/apple-touch-icon.png"
+ },
+ {
+  "id": 122,
+  "name": "GuessTen",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://www.guessten.com/",
+  "tier": 2,
+  "pick": 127,
+  "look": {
+   "font": "'Libre Franklin', sans-serif",
+   "weight": 800,
+   "color": "#000000"
+  },
+  "icon": "https://www.guessten.com/favicon.ico"
+ },
+ {
+  "id": 123,
+  "name": "Daily Tens",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://dailytens.com",
+  "tier": 2,
+  "pick": 128,
+  "look": {
+   "font": "'Source Serif 4', serif",
+   "weight": 800,
+   "color": "#111111",
+   "bg": "#B5CDE2"
+  },
+  "icon": "https://dailytens.com/LogoEmbedWhite192.png"
+ },
+ {
+  "id": 124,
+  "name": "Daily Fact or Fiction",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://dailyfactorfiction.com",
+  "tier": 2,
+  "pick": 129,
+  "look": {
+   "font": "'Baloo 2', sans-serif",
+   "weight": 600,
+   "color": "#F660E4",
+   "bg": "#11001D"
+  },
+  "icon": "https://dailyfactorfiction.com/logo.png"
+ },
+ {
+  "id": 125,
+  "name": "Chronle",
+  "source": "",
+  "category": "History",
+  "url": "https://chronle.com",
+  "tier": 2,
+  "pick": 130,
+  "look": {
+   "font": "'Bevan', serif",
+   "weight": 400,
+   "color": "#FFD7BD",
+   "bg": "#1C1917"
+  },
+  "icon": "https://chronle.com/favicon/favicon-32x32.png"
+ },
+ {
+  "id": 126,
+  "name": "Chronophoto",
+  "source": "",
+  "category": "History",
+  "url": "https://www.chronophoto.app",
+  "tier": 2,
+  "pick": 131,
+  "look": {
+   "font": "'Bungee', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#111111",
+   "upper": true
+  },
+  "icon": "https://www.chronophoto.app/favicon-96x96.png"
+ },
+ {
+  "id": 127,
+  "name": "TimeLine Game",
+  "source": "",
+  "category": "History",
+  "url": "https://www.playtimelines.com",
+  "tier": 2,
+  "pick": 132,
+  "look": {
+   "font": "'Merriweather', serif",
+   "weight": 700,
+   "color": "#2C3E50",
+   "display": "TimeLine"
+  }
+ },
+ {
+  "id": 128,
+  "name": "Timdle",
+  "source": "",
+  "category": "History",
+  "url": "https://www.timdle.com",
+  "tier": 2,
+  "pick": 133,
+  "look": {
+   "font": "'Manrope', sans-serif",
+   "weight": 800,
+   "color": "#F1F5F9",
+   "bg": "#0E1525",
+   "tracking": "-0.02em",
+   "upper": true
+  },
+  "icon": "https://www.timdle.com/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 129,
+  "name": "Yeardle",
+  "source": "",
+  "category": "History",
+  "url": "https://histordle.com/yeardle/",
+  "tier": 2,
+  "pick": 134,
+  "look": {
+   "font": "'Open Sans', sans-serif",
+   "weight": 400,
+   "color": "#000000"
+  },
+  "icon": "https://histordle.com/icon.png"
+ },
+ {
+  "id": 130,
+  "name": "Daydle",
+  "source": "",
+  "category": "History",
+  "url": "https://daydle.com",
+  "tier": 2,
+  "pick": 135,
+  "look": {
+   "font": "'Rancho', cursive",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#531C00"
+  },
+  "icon": "https://daydle.com/logo192.png"
+ },
+ {
+  "id": 131,
+  "name": "CineNerdle",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://www.cinenerdle.app/",
+  "tier": 2,
+  "pick": 136,
+  "look": {
+   "font": "'Oswald', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#242424",
+   "upper": true
+  },
+  "icon": "https://www.cinenerdle.app/favicon-96x96.png"
+ },
+ {
+  "id": 132,
+  "name": "Cinematrix",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://www.vulture.com/article/daily-movie-grid-trivia-game-cinematrix.html",
+  "tier": 2,
+  "pick": 137,
+  "look": {
+   "font": "'Libre Caslon Text', serif",
+   "weight": 400,
+   "color": "#000000"
+  },
+  "icon": "https://assets.vulture.com/media/sites/vulture/icon.152x152.png"
+ },
+ {
+  "id": 133,
+  "name": "Flickle",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://flickle.app",
+  "tier": 2,
+  "pick": 138,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#F5F5F5",
+   "bg": "#202020",
+   "tracking": "0.1em",
+   "upper": true,
+   "italic": true
+  },
+  "icon": "https://flickle.app/apple-touch-icon.png"
+ },
+ {
+  "id": 134,
+  "name": "Moviedle",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://moviedle.xyz",
+  "tier": 2,
+  "pick": 139,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 400,
+   "color": "#EEEEEE",
+   "bg": "#282625"
+  },
+  "icon": "https://moviedle.xyz/favicon-32x32.png"
+ },
+ {
+  "id": 135,
+  "name": "Gaps",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://gaps.wtf",
+  "tier": 2,
+  "pick": 140,
+  "look": {
+   "font": "'Roboto Mono', monospace",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#171717",
+   "display": "g_ps",
+   "lower": true,
+   "accent": {
+    "start": 1,
+    "end": 2,
+    "color": "#D946EF"
+   }
+  },
+  "icon": "https://gaps.wtf/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 136,
+  "name": "Faces",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://faces.wtf",
+  "tier": 2,
+  "pick": 141,
+  "look": {
+   "font": "'VT323', monospace",
+   "weight": 400,
+   "color": "#FDF8E8",
+   "bg": "#0B0A09",
+   "upper": true,
+   "size": 1.25
+  },
+  "icon": "https://faces.wtf/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 137,
+  "name": "Movie Grid",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://moviegrid.io",
+  "tier": 2,
+  "pick": 142,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 300,
+   "color": "#013668",
+   "bg": "#F5F1C1",
+   "tracking": "-0.05em",
+   "display": "MovieGrid.io"
+  },
+  "icon": "https://moviegrid.io/favicon.ico"
+ },
+ {
+  "id": 138,
+  "name": "Movie to Movie",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://movietomovie.com",
+  "tier": 2,
+  "pick": 143,
+  "look": {
+   "font": "'Montserrat', sans-serif",
+   "weight": 500,
+   "color": "#FFFFFF",
+   "bg": "#212121"
+  },
+  "icon": "https://movietomovie.com/apple-touch-icon.png"
+ },
+ {
+  "id": 140,
+  "name": "Plotwords",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://plotwords.com/daily",
+  "tier": 2,
+  "pick": 145,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#171717",
+   "underline": "#EAB308",
+   "lower": true
+  },
+  "icon": "https://plotwords.com/favicon.ico"
+ },
+ {
+  "id": 141,
+  "name": "Quotesed",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://www.quotesed.com",
+  "tier": 2,
+  "pick": 146,
+  "look": {
+   "font": "Arial, Helvetica, sans-serif",
+   "weight": 600,
+   "color": "#7EA37F"
+  },
+  "icon": "https://www.quotesed.com/android-chrome-192x192.png"
+ },
+ {
+  "id": 142,
+  "name": "WhenTaken Movies",
+  "source": "",
+  "category": "Geography",
+  "url": "https://movies.whentaken.com",
+  "tier": 2,
+  "pick": 147,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 600,
+   "color": "#FFFFFF",
+   "bg": "#1C1C1C"
+  },
+  "icon": "https://movies.whentaken.com/apple-touch-icon-whentaken-movies.png"
+ },
+ {
+  "id": 143,
+  "name": "Spotle",
+  "source": "",
+  "category": "Music",
+  "url": "https://spotle.io",
+  "tier": 2,
+  "pick": 148,
+  "look": {
+   "font": "'Anton', sans-serif",
+   "weight": 400,
+   "color": "#F0F0F0",
+   "bg": "#121212",
+   "tracking": "0.03em",
+   "upper": true
+  },
+  "icon": "https://spotle.io/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 144,
+  "name": "Songless",
+  "source": "",
+  "category": "Music",
+  "url": "https://lessgames.com/songless",
+  "tier": 2,
+  "pick": 149,
+  "look": {
+   "font": "'Bricolage Grotesque', sans-serif",
+   "weight": 800,
+   "color": "#ECECEC",
+   "bg": "#161819",
+   "tracking": "-0.025em"
+  }
+ },
+ {
+  "id": 145,
+  "name": "Harmonies: Music Connections",
+  "source": "",
+  "category": "Music",
+  "url": "https://harmonies.io",
+  "tier": 2,
+  "pick": 150,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#BA81C2",
+   "bg": "#202020"
+  },
+  "icon": "https://harmonies.io/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 146,
+  "name": "Heardle Daily",
+  "source": "",
+  "category": "Music",
+  "url": "https://www.heardle.info/daily/",
+  "tier": 2,
+  "pick": 151,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 900,
+   "color": "#FFFFFF",
+   "bg": "#111827",
+   "tracking": "-0.05em",
+   "upper": true,
+   "italic": true
+  },
+  "icon": "https://www.heardle.info/images/apple-touch-icon.png"
+ },
+ {
+  "id": 148,
+  "name": "ReHeardle",
+  "source": "",
+  "category": "Music",
+  "url": "https://reheardle.com",
+  "tier": 2,
+  "pick": 153,
+  "look": {
+   "font": "'Noto Serif Display', serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#121212"
+  },
+  "icon": "https://reheardle.com/apple-touch-icon.png"
+ },
+ {
+  "id": 149,
+  "name": "Guess The Audio",
+  "source": "",
+  "category": "Music",
+  "url": "https://guesstheaudio.com",
+  "tier": 2,
+  "pick": 154,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#EEEEEE",
+   "bg": "#0F172A"
+  },
+  "icon": "https://guesstheaudio.com/gtalogo192.png"
+ },
+ {
+  "id": 150,
+  "name": "Immaculate Grid Pro Football",
+  "source": "Sports Reference",
+  "category": "Sports",
+  "url": "https://www.sports-reference.com/immaculate-grid/football",
+  "tier": 2,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#111827",
+   "upper": true,
+   "tracking": "0.02em"
+  },
+  "pick": 70
+ },
+ {
+  "id": 151,
+  "name": "Immaculate Grid Men's Basketball",
+  "source": "Sports Reference",
+  "category": "Sports",
+  "url": "https://www.sports-reference.com/immaculate-grid/basketball/mens",
+  "tier": 2,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#111827",
+   "upper": true,
+   "tracking": "0.02em"
+  },
+  "pick": 71
+ },
+ {
+  "id": 152,
+  "name": "Immaculate Grid Hockey",
+  "source": "Sports Reference",
+  "category": "Sports",
+  "url": "https://www.sports-reference.com/immaculate-grid/hockey",
+  "tier": 2,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#111827",
+   "upper": true,
+   "tracking": "0.02em"
+  },
+  "pick": 72
+ },
+ {
+  "id": 153,
+  "name": "Immaculate Footy",
+  "source": "",
+  "category": "Sports",
+  "url": "https://www.sports-reference.com/immaculate-footy/",
+  "tier": 2,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#111827",
+   "upper": true,
+   "tracking": "0.02em"
+  },
+  "pick": 73
+ },
+ {
+  "id": 154,
+  "name": "Weddle",
+  "source": "",
+  "category": "Sports",
+  "url": "https://www.weddlegame.com",
+  "tier": 2,
+  "pick": 155,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 800,
+   "color": "#CC0000",
+   "tracking": "-0.02em",
+   "upper": true
+  },
+  "icon": "https://www.weddlegame.com/icon.svg"
+ },
+ {
+  "id": 155,
+  "name": "Connections: Sports Edition",
+  "source": "New York Times",
+  "category": "Sports",
+  "url": "https://www.nytimes.com/athletic/connections-sports-edition/",
+  "tier": 2,
+  "look": {
+   "font": "'Arvo', Georgia, serif",
+   "weight": 700,
+   "color": "#F0F0EE",
+   "bg": "#121212"
+  },
+  "pick": 74,
+  "icon": "https://www.nytimes.com/athletic/connections-sports-edition/athletic.svg"
+ },
+ {
+  "id": 156,
+  "name": "Hoopgrids",
+  "source": "",
+  "category": "Sports",
+  "url": "https://www.hoopgrids.com",
+  "tier": 2,
+  "pick": 156,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#000000",
+   "tracking": "-0.025em",
+   "display": "HoopGrids.com"
+  },
+  "icon": "https://www.hoopgrids.com/favicon.ico"
+ },
+ {
+  "id": 157,
+  "name": "Factle Sports",
+  "source": "",
+  "category": "Sports",
+  "url": "https://frontofficesports.com/trivia/factle-sports",
+  "tier": 2,
+  "pick": 157,
+  "look": {
+   "font": "'Source Serif 4', serif",
+   "weight": 800,
+   "color": "#131215"
+  },
+  "icon": "https://frontofficesports.com/wp-content/uploads/2020/08/cropped-FOS_Icon_Black-1.png"
+ },
+ {
+  "id": 158,
+  "name": "Futbol 11",
+  "source": "",
+  "category": "Sports",
+  "url": "https://futbol11.com/",
+  "tier": 2,
+  "pick": 158,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#F2B705",
+   "bg": "#021520",
+   "display": "Futbol11",
+   "upper": true,
+   "italic": true,
+   "accent": {
+    "start": 6,
+    "end": 8,
+    "color": "#0DD0F7"
+   }
+  },
+  "icon": "https://futbol-11.com/favicon.ico"
+ },
+ {
+  "id": 160,
+  "name": "Gamedle",
+  "source": "Gamedle",
+  "category": "Video Games",
+  "url": "https://www.gamedle.wtf/classic",
+  "tier": 2,
+  "pick": 160,
+  "look": {
+   "font": "'Press Start 2P', monospace",
+   "weight": 400,
+   "color": "#FFB77B",
+   "bg": "#121212",
+   "upper": true,
+   "size": 0.8
+  },
+  "icon": "https://www.gamedle.wtf/favicon.ico"
+ },
+ {
+  "id": 161,
+  "name": "LoLdle",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://loldle.net",
+  "tier": 2,
+  "pick": 161,
+  "look": {
+   "font": "'Marcellus', serif",
+   "weight": 400,
+   "color": "#C8AA6E",
+   "bg": "#0A1428"
+  },
+  "icon": "https://loldle.net/img/Logo.f04e5476.webp"
+ },
+ {
+  "id": 162,
+  "name": "Pokédle",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://pokedle.net",
+  "tier": 2,
+  "pick": 162,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#FFCB05",
+   "stroke": "#2A5CAA"
+  },
+  "icon": "https://pokedle.net/favicon.ico"
+ },
+ {
+  "id": 163,
+  "name": "Pokedoku",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://pokedoku.com",
+  "tier": 2,
+  "pick": 163,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 900,
+   "color": "#FFFFFF",
+   "bg": "#1A202C",
+   "display": "PokeDoku",
+   "upper": true,
+   "italic": true
+  },
+  "icon": "https://pokedoku.com/icon.ico"
+ },
+ {
+  "id": 164,
+  "name": "Squirdle",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://squirdle.fireblend.com/daily.html",
+  "tier": 2,
+  "pick": 164,
+  "look": {
+   "font": "'Telex', sans-serif",
+   "weight": 400,
+   "color": "#FFE8E8",
+   "bg": "#3B0000"
+  }
+ },
+ {
+  "id": 165,
+  "name": "MinecraftDle",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://www.minecraftdle.net",
+  "tier": 2,
+  "pick": 165
+ },
+ {
+  "id": 166,
+  "name": "Dotadle",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://dotadle.net",
+  "tier": 2,
+  "pick": 166,
+  "look": {
+   "font": "'Marcellus', serif",
+   "weight": 400,
+   "color": "#E8DDBD",
+   "bg": "#03182B",
+   "tracking": "0.04em",
+   "upper": true
+  },
+  "icon": "https://dotadle.net/favicon.ico"
+ },
+ {
+  "id": 167,
+  "name": "Zeldadle",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://www.zeldadle.net",
+  "tier": 2,
+  "pick": 167,
+  "look": {
+   "font": "'Marcellus', serif",
+   "weight": 400,
+   "color": "#F2E6B8",
+   "bg": "#0B2A1C",
+   "upper": true
+  },
+  "icon": "https://www.zeldadle.net/favicon.ico"
+ },
+ {
+  "id": 168,
+  "name": "HowLongToBeat Daily Challenge",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://howlongtobeat.com/play",
+  "tier": 2,
+  "pick": 168,
+  "look": {
+   "font": "'Bungee', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#171717",
+   "size": 0.9
+  },
+  "icon": "https://howlongtobeat.com/img/icons/apple-touch-icon-72x72.png"
+ },
+ {
+  "id": 169,
+  "name": "Balatrodle",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://www.balatrodle.com",
+  "tier": 2,
+  "pick": 169,
+  "look": {
+   "font": "'VT323', monospace",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#172554",
+   "shadow": "#000000",
+   "size": 1.3
+  },
+  "icon": "https://www.balatrodle.com/apple-touch-icon.png"
+ },
+ {
+  "id": 170,
+  "name": "Stardewdle",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://www.stardewdle.com/game",
+  "tier": 2,
+  "pick": 170,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#E1B04F",
+   "bg": "#12213F",
+   "stroke": "#6B3E14",
+   "upper": true
+  },
+  "icon": "https://www.stardewdle.com/favicon.ico"
+ },
+ {
+  "id": 171,
+  "name": "Metaflora",
+  "source": "",
+  "category": "Nature",
+  "url": "https://flora.metazooa.com",
+  "tier": 2,
+  "look": {
+   "font": "'Gluten', cursive",
+   "weight": 500,
+   "color": "#111111"
+  },
+  "pick": 75,
+  "icon": "https://flora.metazooa.com/favicon/Metaflora/apple-touch-icon.png"
+ },
+ {
+  "id": 172,
+  "name": "Birdle",
+  "source": "",
+  "category": "Nature",
+  "url": "https://www.play-birdle.com/world/",
+  "tier": 2,
+  "pick": 171,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 400,
+   "color": "#000000"
+  },
+  "icon": "https://www.play-birdle.com/static/birdle/favicon.81d1a1839bdc.png"
+ },
+ {
+  "id": 173,
+  "name": "Chemdle",
+  "source": "",
+  "category": "Nature",
+  "url": "https://www.chemdle.com",
+  "tier": 2,
+  "pick": 172,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#E5E7EB",
+   "bg": "#1E293B"
+  },
+  "icon": "https://www.chemdle.com/img/favicons/favicon-48x48.png"
+ },
+ {
+  "id": 174,
+  "name": "Real Bird Fake Bird",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://realbirdfakebird.com",
+  "tier": 2,
+  "pick": 173,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#000000",
+   "bg": "#FE9F9F",
+   "upper": true
+  }
+ },
+ {
+  "id": 175,
+  "name": "Guess The House",
+  "source": "",
+  "category": "Estimation",
+  "url": "https://guessthe.house",
+  "tier": 2,
+  "pick": 174,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#EEEEEE",
+   "bg": "#0F172A"
+  },
+  "icon": "https://guessthe.house/gthlogo192.png"
+ },
+ {
+  "id": 176,
+  "name": "Housle",
+  "source": "",
+  "category": "Estimation",
+  "url": "https://housle.house",
+  "tier": 2,
+  "pick": 175,
+  "look": {
+   "font": "'Montserrat', sans-serif",
+   "weight": 500,
+   "color": "#F5EBDD",
+   "bg": "#16423F",
+   "tracking": "0.08em",
+   "display": "HOU$LE",
+   "upper": true,
+   "accent": {
+    "start": 0,
+    "end": 1,
+    "color": "#E8833A"
+   }
+  },
+  "icon": "https://housle.house/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 177,
+  "name": "Angle",
+  "source": "",
+  "category": "Estimation",
+  "url": "https://angle.wtf",
+  "tier": 2,
+  "pick": 176,
+  "look": {
+   "font": "'Jost', sans-serif",
+   "weight": 400,
+   "color": "#DF6247",
+   "bg": "#121212",
+   "upper": true
+  },
+  "icon": "https://angle.wtf/logo192.png"
+ },
+ {
+  "id": 178,
+  "name": "More/Less",
+  "source": "",
+  "category": "Estimation",
+  "url": "https://lessgames.com/moreless",
+  "tier": 2,
+  "pick": 177,
+  "look": {
+   "font": "'Bricolage Grotesque', sans-serif",
+   "weight": 800,
+   "color": "#ECECEC",
+   "bg": "#161819",
+   "tracking": "-0.025em"
+  }
+ },
+ {
+  "id": 179,
+  "name": "Estimadle",
+  "source": "",
+  "category": "Estimation",
+  "url": "https://estimadle.com",
+  "tier": 2,
+  "pick": 178
+ },
+ {
+  "id": 180,
+  "name": "Artle",
+  "source": "",
+  "category": "Other",
+  "url": "https://www.nga.gov/artle",
+  "tier": 2,
+  "pick": 179,
+  "look": {
+   "font": "'Source Serif 4', serif",
+   "weight": 800,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 181,
+  "name": "Guess The Logo",
+  "source": "",
+  "category": "Other",
+  "url": "https://guessthelogo.wtf",
+  "tier": 2,
+  "pick": 180,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#EEEEEE",
+   "bg": "#0F172A"
+  },
+  "icon": "https://guessthelogo.wtf/gtllogo192.png"
+ },
+ {
+  "id": 182,
+  "name": "Guess The Book",
+  "source": "",
+  "category": "Other",
+  "url": "https://guessthebook.app",
+  "tier": 2,
+  "pick": 181,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#EEEEEE",
+   "bg": "#0F172A"
+  },
+  "icon": "https://guessthebook.app/gtblogo192.png"
+ },
+ {
+  "id": 183,
+  "name": "FoodGuessr",
+  "source": "",
+  "category": "Other",
+  "url": "https://www.foodguessr.com",
+  "tier": 2,
+  "pick": 182,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#020817",
+   "tracking": "-0.025em",
+   "accent": {
+    "start": 4,
+    "end": 10,
+    "color": "#60A5FA"
+   }
+  },
+  "icon": "https://www.foodguessr.com/favicon-32x32.png"
+ },
+ {
+  "id": 184,
+  "name": "Scrandle",
+  "source": "",
+  "category": "Other",
+  "url": "https://scrandle.com",
+  "tier": 2,
+  "pick": 183,
+  "look": {
+   "font": "'Anton', sans-serif",
+   "weight": 400,
+   "color": "#D7262B",
+   "shadow": "#7A1014",
+   "upper": true
+  },
+  "icon": "https://scrandle.com/apple-touch-icon.png"
+ },
+ {
+  "id": 185,
+  "name": "Rogule",
+  "source": "",
+  "category": "Other",
+  "url": "https://rogule.com/game.html",
+  "tier": 2,
+  "pick": 184,
+  "look": {
+   "font": "'Courier New', monospace",
+   "weight": 700,
+   "color": "#31373D",
+   "bg": "#FCFBF3"
+  },
+  "icon": "https://rogule.com/icon.png"
+ },
+ {
+  "id": 186,
+  "name": "Kinda Hard Golf",
+  "source": "",
+  "category": "Other",
+  "url": "https://kindahardgolf.com",
+  "tier": 2,
+  "pick": 185,
+  "look": {
+   "font": "'Comic Neue', cursive",
+   "weight": 700,
+   "color": "#1E293B",
+   "bg": "#BFE3FF"
+  },
+  "icon": "https://kindahardgolf.com/favicons/icon-180.png"
+ },
+ {
+  "id": 187,
+  "name": "Jigsaw Explorer",
+  "source": "",
+  "category": "Shapes",
+  "url": "https://www.jigsawexplorer.com",
+  "tier": 2,
+  "pick": 186,
+  "look": {
+   "font": "Arial, Helvetica, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#5C8BB5"
+  },
+  "icon": "https://www.jigsawexplorer.com/favicon.ico"
+ },
+ {
+  "id": 188,
+  "name": "DayBrix",
+  "source": "",
+  "category": "Shapes",
+  "url": "https://vole.wtf/daybrix/",
+  "tier": 2,
+  "pick": 187,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#FFD433",
+   "bg": "#1E1E3A",
+   "upper": true,
+   "italic": true,
+   "accent": {
+    "start": 3,
+    "end": 7,
+    "color": "#3D7BFF"
+   }
+  },
+  "icon": "https://vole.wtf/apple-touch-icon.png"
+ },
+ {
+  "id": 189,
+  "name": "Triplets",
+  "source": "",
+  "category": "Shapes",
+  "url": "https://www.tripletgame.com",
+  "tier": 2,
+  "pick": 188,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#282C34",
+   "upper": true
+  },
+  "icon": "https://www.tripletgame.com/logo192.png"
+ },
+ {
+  "id": 190,
+  "name": "Colorfle",
+  "source": "",
+  "category": "Other",
+  "url": "https://colorfle.com",
+  "tier": 2,
+  "pick": 189,
+  "look": {
+   "font": "'Raleway', sans-serif",
+   "weight": 600,
+   "color": "#222425",
+   "tracking": "0.02em"
+  },
+  "icon": "https://colorfle.com/apple-touch-icon.png"
+ },
+ {
+  "id": 191,
+  "name": "Hexcodle",
+  "source": "",
+  "category": "Other",
+  "url": "https://www.hexcodle.com",
+  "tier": 2,
+  "pick": 190,
+  "look": {
+   "font": "'Lora', serif",
+   "weight": 600,
+   "color": "#FFFFFF",
+   "bg": "#1E3A8A",
+   "tracking": "-0.025em"
+  },
+  "icon": "https://www.hexcodle.com/favicon.ico"
+ },
+ {
+  "id": 192,
+  "name": "ColorGuesser",
+  "source": "",
+  "category": "Other",
+  "url": "https://colorguesser.com",
+  "tier": 2,
+  "pick": 191,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#1F2937",
+   "tracking": "-0.025em"
+  },
+  "icon": "https://colorguesser.com/apple-touch-icon.png"
+ },
+ {
+  "id": 193,
+  "name": "Rotaboxes",
+  "source": "",
+  "category": "Shapes",
+  "url": "https://rotaboxes.com",
+  "tier": 2,
+  "pick": 192,
+  "look": {
+   "font": "'Baloo 2', sans-serif",
+   "weight": 800,
+   "color": "#D200FF",
+   "bg": "#1C042D"
+  },
+  "icon": "https://rotaboxes.com/logo.png"
+ },
+ {
+  "id": 194,
+  "name": "Nodes",
+  "source": "",
+  "category": "Shapes",
+  "url": "https://www.nodes-game.com",
+  "tier": 2,
+  "pick": 193,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#D1D5DB",
+   "bg": "#171A23"
+  },
+  "icon": "https://www.nodes-game.com/favicon.ico"
+ },
+ {
+  "id": 195,
+  "name": "Daily Chess Puzzle",
+  "source": "Chess.com",
+  "category": "Board",
+  "url": "https://www.chess.com/daily-chess-puzzle",
+  "tier": 2,
+  "pick": 194,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#302E2B"
+  },
+  "icon": "https://www.chess.com/bundles/web/favicons/apple-touch-icon.png"
+ },
+ {
+  "id": 196,
+  "name": "Daily Puzzle",
+  "source": "Lichess",
+  "category": "Board",
+  "url": "https://lichess.org/training/daily",
+  "tier": 2,
+  "pick": 195,
+  "look": {
+   "font": "'Noto Sans', sans-serif",
+   "weight": 400,
+   "color": "#BABABA",
+   "bg": "#161512"
+  },
+  "icon": "https://lichess.org/assets/logo/lichess-favicon-64.png"
+ },
+ {
+  "id": 197,
+  "name": "Chessguessr",
+  "source": "",
+  "category": "Board",
+  "url": "https://www.chessguessr.com",
+  "tier": 2,
+  "pick": 196,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 600,
+   "color": "#DAE1FF",
+   "bg": "#4B6BFB"
+  },
+  "icon": "https://www.chessguessr.com/favicon.png"
+ },
+ {
+  "id": 198,
+  "name": "Really Bad Chess",
+  "source": "Puzzmo",
+  "category": "Board",
+  "url": "https://www.puzzmo.com/play/really-bad-chess",
+  "tier": 2,
+  "pick": 197,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1B1D29"
+  },
+  "icon": "https://www.puzzmo.com/favicon-32.png"
+ },
+ {
+  "id": 199,
+  "name": "Pile-Up Poker",
+  "source": "Puzzmo",
+  "category": "Board",
+  "url": "https://www.puzzmo.com/play/pile-up-poker",
+  "tier": 2,
+  "pick": 198,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1B1D29"
+  },
+  "icon": "https://www.puzzmo.com/favicon-32.png"
+ },
+ {
+  "id": 200,
+  "name": "Mahjong Handle",
+  "source": "",
+  "category": "Board",
+  "url": "https://mahjong-handle.update.sh",
+  "tier": 2,
+  "pick": 199,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#0F172A"
+  },
+  "icon": "https://mahjong-handle.update.sh/logo192.png"
+ },
+ {
+  "id": 1001,
+  "name": "Boreen",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://boreen.ie/",
+  "tier": 2,
+  "pick": 200,
+  "look": {
+   "font": "'Young Serif', serif",
+   "weight": 400,
+   "color": "#E3EAE3",
+   "bg": "#0F1713",
+   "tracking": "-0.03em"
+  },
+  "icon": "https://boreen.ie/apple-icon"
+ },
+ {
+  "id": 1002,
+  "name": "Boreen England",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://boreen.co.uk/",
+  "tier": 2,
+  "pick": 201,
+  "look": {
+   "font": "'Young Serif', serif",
+   "weight": 400,
+   "color": "#E3EAE3",
+   "bg": "#0F1713",
+   "tracking": "-0.03em"
+  },
+  "icon": "https://boreen.co.uk/icon/192"
+ },
+ {
+  "id": 1003,
+  "name": "Boreen Scotland",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://boreen.scot/",
+  "tier": 2,
+  "pick": 202,
+  "look": {
+   "font": "'Young Serif', serif",
+   "weight": 400,
+   "color": "#E3EAE3",
+   "bg": "#0F1713",
+   "tracking": "-0.03em"
+  },
+  "icon": "https://boreen.scot/icon/192"
+ },
+ {
+  "id": 1004,
+  "name": "putt.day",
+  "source": "",
+  "category": "Other",
+  "url": "https://putt.day/",
+  "tier": 2,
+  "pick": 203,
+  "look": {
+   "font": "'Manrope', sans-serif",
+   "weight": 800,
+   "color": "#1C2B29",
+   "tracking": "-0.025em",
+   "accent": {
+    "start": 4,
+    "end": 8,
+    "color": "#10A37F"
+   }
+  },
+  "icon": "https://putt.day/logo192.png"
+ },
+ {
+  "id": 1005,
+  "name": "23 Words",
+  "source": "",
+  "category": "Words",
+  "url": "https://wordnerd.co/23words/",
+  "tier": 2,
+  "pick": 204,
+  "look": {
+   "font": "'Bungee', sans-serif",
+   "weight": 400,
+   "color": "#CCCCCC",
+   "bg": "#1E1E1E",
+   "upper": true
+  },
+  "icon": "https://wordnerd.co/assets/icon-192x192.png"
+ },
+ {
+  "id": 1006,
+  "name": "Actorle Fill The Grid",
+  "source": "Actorle",
+  "category": "Movies & TV",
+  "url": "https://actorle.com/fill-the-grid/",
+  "tier": 2,
+  "pick": 205,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 400,
+   "color": "#DDDDDD",
+   "bg": "#2D2A2A"
+  },
+  "icon": "https://actorle.com/apple-touch-icon-76x76.png"
+ },
+ {
+  "id": 1007,
+  "name": "Actorle Storyboard",
+  "source": "Actorle",
+  "category": "Movies & TV",
+  "url": "https://actorle.com/storyboard/",
+  "tier": 2,
+  "pick": 206,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 400,
+   "color": "#DDDDDD",
+   "bg": "#2D2A2A"
+  },
+  "icon": "https://actorle.com/apple-touch-icon-76x76.png"
+ },
+ {
+  "id": 1008,
+  "name": "Actorle TV",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://actorle.tv/",
+  "tier": 2,
+  "pick": 207,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 400,
+   "color": "#DDDDDD",
+   "bg": "#2D2A2A"
+  },
+  "icon": "https://actorle.tv/apple-touch-icon.png"
+ },
+ {
+  "id": 1009,
+  "name": "StarWords",
+  "source": "Actorle",
+  "category": "Movies & TV",
+  "url": "https://actorle.com/starwords/",
+  "tier": 2,
+  "pick": 208,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 400,
+   "color": "#DDDDDD",
+   "bg": "#2D2A2A"
+  },
+  "icon": "https://actorle.com/apple-touch-icon-76x76.png"
+ },
+ {
+  "id": 1010,
+  "name": "Cinections",
+  "source": "Actorle",
+  "category": "Movies & TV",
+  "url": "https://actorle.com/cinections/",
+  "tier": 2,
+  "pick": 209,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 400,
+   "color": "#DDDDDD",
+   "bg": "#2D2A2A"
+  },
+  "icon": "https://actorle.com/apple-touch-icon-76x76.png"
+ },
+ {
+  "id": 1011,
+  "name": "Moviedle Fill The Grid",
+  "source": "Moviedle",
+  "category": "Movies & TV",
+  "url": "https://moviedle.xyz/fill-the-grid/",
+  "tier": 2,
+  "pick": 210,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 400,
+   "color": "#EEEEEE",
+   "bg": "#282625"
+  },
+  "icon": "https://moviedle.xyz/favicon-32x32.png"
+ },
+ {
+  "id": 1012,
+  "name": "Moviemoji",
+  "source": "Moviedle",
+  "category": "Movies & TV",
+  "url": "https://moviedle.xyz/moviemoji/",
+  "tier": 2,
+  "pick": 211,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 400,
+   "color": "#EEEEEE",
+   "bg": "#282625"
+  },
+  "icon": "https://moviedle.xyz/favicon-32x32.png"
+ },
+ {
+  "id": 1013,
+  "name": "Moviedle Classic",
+  "source": "Moviedle",
+  "category": "Movies & TV",
+  "url": "https://moviedle.xyz/classic/",
+  "tier": 2,
+  "pick": 212,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 400,
+   "color": "#EEEEEE",
+   "bg": "#282625"
+  },
+  "icon": "https://moviedle.xyz/favicon-32x32.png"
+ },
+ {
+  "id": 1014,
+  "name": "PickorPick",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://pickorpick.com/",
+  "tier": 2,
+  "pick": 213,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#FF4D5E",
+   "bg": "#16121E",
+   "display": "PICK or PICK",
+   "upper": true,
+   "accent": {
+    "start": 5,
+    "end": 7,
+    "color": "#F5C542"
+   }
+  },
+  "icon": "https://pickorpick.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1015,
+  "name": "Adoptle",
+  "source": "Try Hard Guides",
+  "category": "Words",
+  "url": "https://tryhardguides.com/adoptle/",
+  "tier": 2,
+  "pick": 214,
+  "look": {
+   "font": "'Playfair Display', serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#121212"
+  }
+ },
+ {
+  "id": 1016,
+  "name": "Airport Guessr",
+  "source": "Planespottle",
+  "category": "Other",
+  "url": "https://planespottle.net/airportguessr",
+  "tier": 2,
+  "pick": 215,
+  "look": {
+   "font": "'DM Sans', sans-serif",
+   "weight": 800,
+   "color": "#FFBA49",
+   "bg": "#333333",
+   "tracking": "-0.03em"
+  }
+ },
+ {
+  "id": 1017,
+  "name": "Alphalock",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.alphalockgame.net/",
+  "tier": 2,
+  "pick": 216,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#2F6B2F",
+   "upper": true,
+   "accent": {
+    "start": 5,
+    "end": 9,
+    "color": "#000000"
+   }
+  },
+  "icon": "https://www.alphalockgame.net/apple-touch-icon.png"
+ },
+ {
+  "id": 1018,
+  "name": "Anidle",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://anidle.net/",
+  "tier": 2,
+  "pick": 217,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#5B2A86",
+   "lower": true
+  },
+  "icon": "https://anidle.net/assets/reiayanami-c7252c0f.png"
+ },
+ {
+  "id": 1019,
+  "name": "AniGuessr",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://aniguessr.com/",
+  "tier": 2,
+  "pick": 218,
+  "look": {
+   "font": "'VT323', monospace",
+   "weight": 400,
+   "color": "#FF5C7A",
+   "bg": "#121212",
+   "size": 1.3
+  },
+  "icon": "https://aniguessr.com/images/icons/icon-192x192.png"
+ },
+ {
+  "id": 1020,
+  "name": "ArchiGuesser",
+  "source": "",
+  "category": "Other",
+  "url": "https://archiguesser.com/",
+  "tier": 2,
+  "pick": 219,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 300,
+   "color": "#D5DBE3",
+   "bg": "#16181B"
+  },
+  "icon": "https://archiguesser.com/favicon-32x32.png"
+ },
+ {
+  "id": 1021,
+  "name": "Avatardle",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://avatardle.com/",
+  "tier": 2,
+  "pick": 220,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#F5ECD9",
+   "bg": "#1A1410",
+   "upper": true
+  },
+  "icon": "https://avatardle.com/images/favicon.webp"
+ },
+ {
+  "id": 1022,
+  "name": "Basketball 5",
+  "source": "",
+  "category": "Sports",
+  "url": "https://basketball-5.com/",
+  "tier": 2,
+  "pick": 221,
+  "look": {
+   "font": "'Kanit', sans-serif",
+   "weight": 600,
+   "color": "#FFFFFF",
+   "bg": "#1E1E1E",
+   "display": "Basketball5",
+   "upper": true,
+   "accent": {
+    "start": 10,
+    "end": 11,
+    "color": "#F27507"
+   }
+  }
+ },
+ {
+  "id": 1023,
+  "name": "Batter Up!",
+  "source": "",
+  "category": "Sports",
+  "url": "https://www.batter-up.app/",
+  "tier": 2,
+  "pick": 222,
+  "look": {
+   "font": "'Shrikhand', cursive",
+   "weight": 400,
+   "color": "#005A9C",
+   "accent": {
+    "start": 9,
+    "end": 10,
+    "color": "#EF3E42"
+   }
+  },
+  "icon": "https://www.batter-up.app/assets/favicon-DxEWGcTA.ico"
+ },
+ {
+  "id": 1024,
+  "name": "Betweenle",
+  "source": "",
+  "category": "Words",
+  "url": "https://betweenle.com/",
+  "tier": 2,
+  "pick": 223,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 700,
+   "color": "#222222",
+   "upper": true
+  }
+ },
+ {
+  "id": 1025,
+  "name": "BingeWatcher",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://bingewatcher.org/",
+  "tier": 2,
+  "pick": 224,
+  "look": {
+   "font": "'Roboto Mono', monospace",
+   "weight": 700,
+   "color": "#EDAE49",
+   "bg": "#19191A"
+  },
+  "icon": "https://bingewatcher.org/icon/favicon-96x96.png"
+ },
+ {
+  "id": 1026,
+  "name": "Birdie",
+  "source": "",
+  "category": "Nature",
+  "url": "https://birdiegame.net/",
+  "tier": 2,
+  "pick": 225,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#FFFFFF",
+   "bg": "#292825",
+   "lower": true
+  },
+  "icon": "https://birdiegame.net/duckie.png"
+ },
+ {
+  "id": 1027,
+  "name": "Blockle",
+  "source": "",
+  "category": "Words",
+  "url": "https://blockle.au/",
+  "tier": 2,
+  "pick": 226,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#111827"
+  },
+  "icon": "https://blockle.au/favicon.svg"
+ },
+ {
+  "id": 1028,
+  "name": "Bells & Whistles",
+  "source": "Puzzmallow",
+  "category": "Logic",
+  "url": "https://puzzmallow.com/bells",
+  "tier": 2,
+  "pick": 227,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#222222",
+   "bg": "#FFC4D0"
+  },
+  "icon": "https://puzzmallow.com/images/mallow.png"
+ },
+ {
+  "id": 1029,
+  "name": "Buzzled",
+  "source": "Puzzmallow",
+  "category": "Logic",
+  "url": "https://puzzmallow.com/buzzled",
+  "tier": 2,
+  "pick": 228,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#222222",
+   "bg": "#FFC4D0"
+  },
+  "icon": "https://puzzmallow.com/images/mallow.png"
+ },
+ {
+  "id": 1030,
+  "name": "Collections",
+  "source": "Puzzmallow",
+  "category": "Words",
+  "url": "https://puzzmallow.com/collections",
+  "tier": 2,
+  "pick": 229,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#222222",
+   "bg": "#FFC4D0"
+  },
+  "icon": "https://puzzmallow.com/images/mallow.png"
+ },
+ {
+  "id": 1031,
+  "name": "Crossflip",
+  "source": "Puzzmallow",
+  "category": "Words",
+  "url": "https://puzzmallow.com/crossflip",
+  "tier": 2,
+  "pick": 230,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#222222",
+   "bg": "#FFC4D0"
+  },
+  "icon": "https://puzzmallow.com/images/mallow.png"
+ },
+ {
+  "id": 1032,
+  "name": "Pipcross",
+  "source": "Puzzmallow",
+  "category": "Logic",
+  "url": "https://puzzmallow.com/pipcross",
+  "tier": 2,
+  "pick": 231,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#222222",
+   "bg": "#FFC4D0"
+  },
+  "icon": "https://puzzmallow.com/images/mallow.png"
+ },
+ {
+  "id": 1033,
+  "name": "Jihanki",
+  "source": "Puzzmallow",
+  "category": "Logic",
+  "url": "https://puzzmallow.com/jihanki",
+  "tier": 2,
+  "pick": 232,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#222222",
+   "bg": "#FFC4D0"
+  },
+  "icon": "https://puzzmallow.com/images/mallow.png"
+ },
+ {
+  "id": 1034,
+  "name": "Terraformation",
+  "source": "Puzzmallow",
+  "category": "Logic",
+  "url": "https://puzzmallow.com/terraformation",
+  "tier": 2,
+  "pick": 233,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#222222",
+   "bg": "#FFC4D0"
+  },
+  "icon": "https://puzzmallow.com/images/mallow.png"
+ },
+ {
+  "id": 1035,
+  "name": "Quickflip",
+  "source": "Puzzmallow",
+  "category": "Words",
+  "url": "https://puzzmallow.com/quickflip",
+  "tier": 2,
+  "pick": 234,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#222222",
+   "bg": "#FFC4D0"
+  },
+  "icon": "https://puzzmallow.com/images/mallow.png"
+ },
+ {
+  "id": 1036,
+  "name": "Wordspan",
+  "source": "Puzzmallow",
+  "category": "Words",
+  "url": "https://puzzmallow.com/wordspan",
+  "tier": 2,
+  "pick": 235,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#222222",
+   "bg": "#FFC4D0"
+  },
+  "icon": "https://puzzmallow.com/images/mallow.png"
+ },
+ {
+  "id": 1037,
+  "name": "Blunderwall",
+  "source": "By Thomas",
+  "category": "Words",
+  "url": "https://bythomas.co.uk/blunderwall/",
+  "tier": 2,
+  "pick": 236,
+  "look": {
+   "font": "Arial, Helvetica, sans-serif",
+   "weight": 700,
+   "color": "#000000",
+   "bg": "#C4934A"
+  },
+  "icon": "https://bythomas.co.uk/assets/blunderwall/apple-touch-icon.png"
+ },
+ {
+  "id": 1038,
+  "name": "BopMatch",
+  "source": "",
+  "category": "Music",
+  "url": "https://bopmatch.com/",
+  "tier": 2,
+  "pick": 237,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#643A71",
+   "lower": true,
+   "italic": true,
+   "accent": {
+    "start": 0,
+    "end": 3,
+    "color": "#FF204D"
+   }
+  },
+  "icon": "https://bopmatch.com/assets/icon.svg"
+ },
+ {
+  "id": 1039,
+  "name": "Brickdle",
+  "source": "",
+  "category": "Estimation",
+  "url": "https://www.brickdle.com/",
+  "tier": 2,
+  "pick": 238,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#1A1A1A"
+  },
+  "icon": "https://www.brickdle.com/icons/Icon-192.png"
+ },
+ {
+  "id": 1040,
+  "name": "CancelWise",
+  "source": "",
+  "category": "Logic",
+  "url": "https://www.cancelwise.com/",
+  "tier": 2,
+  "pick": 239,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#F4F4F5",
+   "bg": "#18181B",
+   "accent": {
+    "start": 6,
+    "end": 10,
+    "color": "#E0A82E"
+   }
+  },
+  "icon": "https://www.cancelwise.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1041,
+  "name": "CarGuesser",
+  "source": "",
+  "category": "Other",
+  "url": "https://carguesser.com/",
+  "tier": 2,
+  "pick": 240,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#121212",
+   "lower": true
+  }
+ },
+ {
+  "id": 1042,
+  "name": "Categories",
+  "source": "CleverGoat",
+  "category": "Words",
+  "url": "https://categories.clevergoat.com/",
+  "tier": 2,
+  "pick": 241,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  },
+  "icon": "https://categories.clevergoat.com/assets/icons/categories-icon-192x192.png"
+ },
+ {
+  "id": 1043,
+  "name": "Cardle",
+  "source": "",
+  "category": "Other",
+  "url": "https://www.playcardle.com/",
+  "tier": 2,
+  "pick": 242,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#000000",
+   "display": "CAR·DLE",
+   "upper": true
+  },
+  "icon": "https://www.playcardle.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1044,
+  "name": "Cell Tower",
+  "source": "andrewt.net",
+  "category": "Words",
+  "url": "https://www.andrewt.net/puzzles/cell-tower/",
+  "tier": 2,
+  "pick": 243,
+  "look": {
+   "font": "'Montserrat', sans-serif",
+   "weight": 500,
+   "color": "#000000",
+   "bg": "#BBBBBB"
+  },
+  "icon": "https://www.andrewt.net/puzzles/cell-tower/192.8c449adc.png"
+ },
+ {
+  "id": 1045,
+  "name": "Chainagram",
+  "source": "Puzzle Trail",
+  "category": "Words",
+  "url": "https://puzzletrail.games/puzzles/chainagram/",
+  "tier": 2,
+  "pick": 244,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#5E1A5A",
+   "upper": true
+  },
+  "icon": "https://puzzletrail.games/apple-touch-icon.png"
+ },
+ {
+  "id": 1046,
+  "name": "Word Grid",
+  "source": "CleverGoat",
+  "category": "Words",
+  "url": "https://wordgrid.clevergoat.com/",
+  "tier": 2,
+  "pick": 245,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1047,
+  "name": "High Horns",
+  "source": "CleverGoat",
+  "category": "Words",
+  "url": "https://highhorns.clevergoat.com/",
+  "tier": 2,
+  "pick": 246,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  },
+  "icon": "https://highhorns.clevergoat.com/favicon.svg"
+ },
+ {
+  "id": 1048,
+  "name": "Stacked",
+  "source": "CleverGoat",
+  "category": "Words",
+  "url": "https://stacked.clevergoat.com/",
+  "tier": 2,
+  "pick": 247,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1049,
+  "name": "Crossherd",
+  "source": "CleverGoat",
+  "category": "Words",
+  "url": "https://crossherd.clevergoat.com/",
+  "tier": 2,
+  "pick": 248,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1050,
+  "name": "Flipple",
+  "source": "CleverGoat",
+  "category": "Words",
+  "url": "https://flipple.clevergoat.com/",
+  "tier": 2,
+  "pick": 249,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1051,
+  "name": "Single",
+  "source": "CleverGoat",
+  "category": "Words",
+  "url": "https://single.clevergoat.com/",
+  "tier": 2,
+  "pick": 250,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1052,
+  "name": "Proximity",
+  "source": "CleverGoat",
+  "category": "Words",
+  "url": "https://proximity.clevergoat.com/",
+  "tier": 2,
+  "pick": 251,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1053,
+  "name": "Flipside",
+  "source": "CleverGoat",
+  "category": "Words",
+  "url": "https://flipside.clevergoat.com/",
+  "tier": 2,
+  "pick": 252,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1054,
+  "name": "Star Battle",
+  "source": "CleverGoat",
+  "category": "Logic",
+  "url": "https://starbattle.clevergoat.com/",
+  "tier": 2,
+  "pick": 253,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1055,
+  "name": "Takes",
+  "source": "CleverGoat",
+  "category": "Board",
+  "url": "https://takes.clevergoat.com/",
+  "tier": 2,
+  "pick": 254,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1056,
+  "name": "Bridges",
+  "source": "CleverGoat",
+  "category": "Logic",
+  "url": "https://bridges.clevergoat.com/",
+  "tier": 2,
+  "pick": 255,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1057,
+  "name": "Parity",
+  "source": "CleverGoat",
+  "category": "Logic",
+  "url": "https://parity.clevergoat.com/",
+  "tier": 2,
+  "pick": 256,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1058,
+  "name": "Chartle",
+  "source": "",
+  "category": "Estimation",
+  "url": "https://chartle.cc/",
+  "tier": 2,
+  "pick": 257,
+  "look": {
+   "font": "'Open Sans', sans-serif",
+   "weight": 400,
+   "color": "#EEEEEE",
+   "bg": "#1E1E1E",
+   "tracking": "0.2em",
+   "lower": true
+  },
+  "icon": "https://chartle.cc/favicon.ico"
+ },
+ {
+  "id": 1059,
+  "name": "Chessle",
+  "source": "",
+  "category": "Board",
+  "url": "https://jackli.gg/chessle/",
+  "tier": 2,
+  "pick": 258,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#121213"
+  },
+  "icon": "https://jackli.gg/chessle/common/img/favicon.ico"
+ },
+ {
+  "id": 1060,
+  "name": "Chiddle",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.chiddle.net/",
+  "tier": 2,
+  "pick": 259,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#121212"
+  },
+  "icon": "https://www.chiddle.net/images/favicon-48x48.png"
+ },
+ {
+  "id": 1061,
+  "name": "Chrono",
+  "source": "",
+  "category": "History",
+  "url": "https://chrono.quest/",
+  "tier": 2,
+  "pick": 260,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#4F3BD1"
+  },
+  "icon": "https://chrono.quest/images/favicon.ico"
+ },
+ {
+  "id": 1062,
+  "name": "CineLine",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://www.playcineline.com/",
+  "tier": 2,
+  "pick": 261,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#EDEEF0",
+   "bg": "#111113",
+   "accent": {
+    "start": 4,
+    "end": 8,
+    "color": "#FFC53D"
+   }
+  }
+ },
+ {
+  "id": 1063,
+  "name": "Cinema Circuit",
+  "source": "WFH Games",
+  "category": "Movies & TV",
+  "url": "https://www.wfhgames.com/cinema-circuit",
+  "tier": 2,
+  "pick": 262,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#1B2A4A"
+  },
+  "icon": "https://www.wfhgames.com/favicon.ico"
+ },
+ {
+  "id": 1064,
+  "name": "TV Circuit",
+  "source": "WFH Games",
+  "category": "Movies & TV",
+  "url": "https://www.wfhgames.com/tv-circuit",
+  "tier": 2,
+  "pick": 263,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#1B2A4A"
+  },
+  "icon": "https://www.wfhgames.com/favicon.ico"
+ },
+ {
+  "id": 1065,
+  "name": "Word Zip",
+  "source": "WFH Games",
+  "category": "Words",
+  "url": "https://www.wfhgames.com/word-zip",
+  "tier": 2,
+  "pick": 264,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#1B2A4A"
+  },
+  "icon": "https://www.wfhgames.com/favicon.ico"
+ },
+ {
+  "id": 1066,
+  "name": "ClickWord",
+  "source": "",
+  "category": "Words",
+  "url": "https://clickword.org/",
+  "tier": 2,
+  "pick": 265,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1976D2"
+  },
+  "icon": "https://clickword.org/icons/favicon-128x128.png"
+ },
+ {
+  "id": 1067,
+  "name": "Cluewords",
+  "source": "Word Nerd",
+  "category": "Words",
+  "url": "https://wordnerd.co/cluewords/",
+  "tier": 2,
+  "pick": 266,
+  "look": {
+   "font": "'Bungee', sans-serif",
+   "weight": 400,
+   "color": "#CCCCCC",
+   "bg": "#1E1E1E",
+   "upper": true
+  },
+  "icon": "https://wordnerd.co/assets/icon-192x192.png"
+ },
+ {
+  "id": 1068,
+  "name": "Word Chain",
+  "source": "Word Nerd",
+  "category": "Words",
+  "url": "https://wordnerd.co/wordchain/",
+  "tier": 2,
+  "pick": 267,
+  "look": {
+   "font": "'Bungee', sans-serif",
+   "weight": 400,
+   "color": "#CCCCCC",
+   "bg": "#1E1E1E",
+   "upper": true
+  },
+  "icon": "https://wordnerd.co/assets/icon-192x192.png"
+ },
+ {
+  "id": 1069,
+  "name": "Secret Word",
+  "source": "Word Nerd",
+  "category": "Words",
+  "url": "https://wordnerd.co/secretword/",
+  "tier": 2,
+  "pick": 268,
+  "look": {
+   "font": "'Bungee', sans-serif",
+   "weight": 400,
+   "color": "#CCCCCC",
+   "bg": "#1E1E1E",
+   "upper": true
+  },
+  "icon": "https://wordnerd.co/assets/icon-192x192.png"
+ },
+ {
+  "id": 1070,
+  "name": "Secret Quote",
+  "source": "Word Nerd",
+  "category": "Words",
+  "url": "https://wordnerd.co/secretquote/",
+  "tier": 2,
+  "pick": 269,
+  "look": {
+   "font": "'Bungee', sans-serif",
+   "weight": 400,
+   "color": "#CCCCCC",
+   "bg": "#1E1E1E",
+   "upper": true
+  },
+  "icon": "https://wordnerd.co/assets/icon-192x192.png"
+ },
+ {
+  "id": 1071,
+  "name": "Mini Word Hunt",
+  "source": "Word Nerd",
+  "category": "Words",
+  "url": "https://wordnerd.co/minihunt/",
+  "tier": 2,
+  "pick": 270,
+  "look": {
+   "font": "'Bungee', sans-serif",
+   "weight": 400,
+   "color": "#CCCCCC",
+   "bg": "#1E1E1E",
+   "upper": true
+  },
+  "icon": "https://wordnerd.co/assets/icon-192x192.png"
+ },
+ {
+  "id": 1072,
+  "name": "Word Hunt",
+  "source": "Word Nerd",
+  "category": "Words",
+  "url": "https://wordnerd.co/wordhunt/",
+  "tier": 2,
+  "pick": 271,
+  "look": {
+   "font": "'Bungee', sans-serif",
+   "weight": 400,
+   "color": "#CCCCCC",
+   "bg": "#1E1E1E",
+   "upper": true
+  },
+  "icon": "https://wordnerd.co/assets/icon-192x192.png"
+ },
+ {
+  "id": 1073,
+  "name": "Cobble",
+  "source": "",
+  "category": "Words",
+  "url": "https://wilf.live/cobble/",
+  "tier": 2,
+  "pick": 272,
+  "look": {
+   "font": "'Noto Sans', monospace",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#2A88D8",
+   "lower": true
+  },
+  "icon": "https://wilf.live/static/favicon3.7f872a4fc24f.png"
+ },
+ {
+  "id": 1074,
+  "name": "Combinations",
+  "source": "",
+  "category": "Words",
+  "url": "https://combinations.org/",
+  "tier": 2,
+  "pick": 273,
+  "look": {
+   "font": "'Montserrat', sans-serif",
+   "weight": 800,
+   "color": "#121213"
+  },
+  "icon": "https://combinations.org/apple-touch-icon.png"
+ },
+ {
+  "id": 1075,
+  "name": "Couples",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.couples.game/",
+  "tier": 2,
+  "pick": 274,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#000000",
+   "bg": "#F8EDEB"
+  },
+  "icon": "https://www.couples.game/logo192.png"
+ },
+ {
+  "id": 1076,
+  "name": "Compound Your Joy",
+  "source": "OneLook",
+  "category": "Words",
+  "url": "https://onelook.com/?loc=rd&w=cyj",
+  "tier": 2,
+  "pick": 275,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#1B2733",
+   "bg": "#F2F5FC"
+  }
+ },
+ {
+  "id": 1077,
+  "name": "Concludle",
+  "source": "Try Hard Guides",
+  "category": "Trivia",
+  "url": "https://tryhardguides.com/concludle/",
+  "tier": 2,
+  "pick": 276,
+  "look": {
+   "font": "'Playfair Display', serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#121212"
+  }
+ },
+ {
+  "id": 1078,
+  "name": "CraftWord",
+  "source": "",
+  "category": "Words",
+  "url": "https://craftword.game/",
+  "tier": 2,
+  "pick": 277,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#1A202C"
+  },
+  "icon": "https://craftword.game/logo192.png"
+ },
+ {
+  "id": 1079,
+  "name": "Cropple",
+  "source": "",
+  "category": "Other",
+  "url": "https://cropple.app/",
+  "tier": 2,
+  "pick": 278,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#0B2A3F"
+  },
+  "icon": "https://cropple.app/assets/favicon.ico"
+ },
+ {
+  "id": 1080,
+  "name": "Crosslink",
+  "source": "",
+  "category": "Words",
+  "url": "https://romainpastureau.github.io/crosslink/",
+  "tier": 2,
+  "pick": 279,
+  "look": {
+   "font": "'Raleway', sans-serif",
+   "weight": 600,
+   "color": "#FFFFFF",
+   "bg": "#213036"
+  },
+  "icon": "https://romainpastureau.github.io/crosslink/favicon-96x96.png"
+ },
+ {
+  "id": 1081,
+  "name": "Crosstune",
+  "source": "",
+  "category": "Music",
+  "url": "https://crosstune.io/",
+  "tier": 2,
+  "pick": 280,
+  "look": {
+   "font": "'Arvo', serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#000000",
+   "tracking": "0.15em",
+   "upper": true
+  },
+  "icon": "https://crosstune.io/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 1082,
+  "name": "Crosswordle",
+  "source": "",
+  "category": "Words",
+  "url": "https://crosswordle.com/",
+  "tier": 2,
+  "pick": 281,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#150C09"
+  }
+ },
+ {
+  "id": 1083,
+  "name": "Cryptle",
+  "source": "",
+  "category": "Words",
+  "url": "https://cryptle.xyz/",
+  "tier": 2,
+  "pick": 282,
+  "look": {
+   "font": "'Courier New', monospace",
+   "weight": 700,
+   "color": "#222222",
+   "lower": true
+  },
+  "icon": "https://cryptle.xyz/cryptle-icon.svg"
+ },
+ {
+  "id": 1084,
+  "name": "Cyphr",
+  "source": "",
+  "category": "Words",
+  "url": "https://cyphrgame.com/",
+  "tier": 2,
+  "pick": 283,
+  "look": {
+   "font": "'Courier New', monospace",
+   "weight": 700,
+   "color": "#111418",
+   "upper": true
+  },
+  "icon": "https://cyphrgame.com/favicon.ico"
+ },
+ {
+  "id": 1085,
+  "name": "Daily Analogy",
+  "source": "",
+  "category": "Words",
+  "url": "https://dailyanalogy.com/",
+  "tier": 2,
+  "pick": 284,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 800,
+   "color": "#262219",
+   "bg": "#F6F0E0",
+   "accent": {
+    "start": 5,
+    "end": 12,
+    "color": "#B3261E"
+   }
+  },
+  "icon": "https://dailyanalogy.com/favicon.png"
+ },
+ {
+  "id": 1086,
+  "name": "Daily Jingle",
+  "source": "",
+  "category": "Music",
+  "url": "https://dailyjingle.me/",
+  "tier": 2,
+  "pick": 285,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#000000"
+  },
+  "icon": "https://dailyjingle.me/logo.png"
+ },
+ {
+  "id": 1087,
+  "name": "Daily Walkoff",
+  "source": "",
+  "category": "Sports",
+  "url": "https://www.dailywalkoff.com/",
+  "tier": 2,
+  "pick": 286,
+  "look": {
+   "font": "'Oswald', sans-serif",
+   "weight": 700,
+   "color": "#383736",
+   "upper": true
+  },
+  "icon": "https://www.dailywalkoff.com/icon.ico"
+ },
+ {
+  "id": 1088,
+  "name": "Daydoku",
+  "source": "",
+  "category": "Shapes",
+  "url": "https://www.daydoku.com/",
+  "tier": 2,
+  "pick": 287,
+  "look": {
+   "font": "'Roboto Condensed', sans-serif",
+   "weight": 700,
+   "color": "#3A3550",
+   "upper": true
+  },
+  "icon": "https://www.daydoku.com/favicon.ico"
+ },
+ {
+  "id": 1089,
+  "name": "Decipher",
+  "source": "",
+  "category": "Words",
+  "url": "https://decipher.wtf/",
+  "tier": 2,
+  "pick": 288,
+  "look": {
+   "font": "'Roboto Mono', monospace",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#171717",
+   "lower": true,
+   "accent": {
+    "start": 2,
+    "end": 8,
+    "color": "#00E8A9"
+   }
+  },
+  "icon": "https://decipher.wtf/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 1090,
+  "name": "Decodex",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.playdecodex.com/",
+  "tier": 2,
+  "pick": 289,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#E8F1F7",
+   "bg": "#C9A21F",
+   "stroke": "#1F3B57",
+   "upper": true
+  },
+  "icon": "https://www.playdecodex.com/favicon.png"
+ },
+ {
+  "id": 1091,
+  "name": "Heardle Disney",
+  "source": "Heardle Decades",
+  "category": "Music",
+  "url": "https://www.disney.heardledecades.com/",
+  "tier": 2,
+  "pick": 290,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#121212"
+  },
+  "icon": "https://heardledecades.com/assets/heardle-disney-200x200.png"
+ },
+ {
+  "id": 1092,
+  "name": "Disorderly",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://playdisorderly.com/",
+  "tier": 2,
+  "pick": 291,
+  "look": {
+   "font": "Helvetica, Arial, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#0D0F17",
+   "upper": true
+  },
+  "icon": "https://playdisorderly.com/icon.png"
+ },
+ {
+  "id": 1093,
+  "name": "Disordle",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://disordle.com/",
+  "tier": 2,
+  "pick": 292,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#DD105E"
+  },
+  "icon": "https://disordle.com/static/img/favicon.ico"
+ },
+ {
+  "id": 1094,
+  "name": "Dodeku",
+  "source": "",
+  "category": "Logic",
+  "url": "https://dodeku.com/",
+  "tier": 2,
+  "pick": 293,
+  "look": {
+   "font": "'IBM Plex Mono', monospace",
+   "weight": 700,
+   "color": "#000000"
+  },
+  "icon": "https://dodeku.com/favicons/favicon-96x96.png"
+ },
+ {
+  "id": 1095,
+  "name": "Doggle",
+  "source": "",
+  "category": "Nature",
+  "url": "https://doggle.app/",
+  "tier": 2,
+  "pick": 294,
+  "look": {
+   "font": "'Oswald', sans-serif",
+   "weight": 700,
+   "color": "#111111",
+   "upper": true,
+   "accent": {
+    "start": 1,
+    "end": 2,
+    "color": "#E53935"
+   }
+  },
+  "icon": "https://doggle.app/favicon.ico"
+ },
+ {
+  "id": 1096,
+  "name": "Domino Fit",
+  "source": "",
+  "category": "Logic",
+  "url": "https://dominofit.isotropic.us/",
+  "tier": 2,
+  "pick": 295,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#4B4C50",
+   "stroke": "#000000",
+   "upper": true
+  }
+ },
+ {
+  "id": 1097,
+  "name": "Doople",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.dooplepuzzle.com/",
+  "tier": 2,
+  "pick": 296,
+  "look": {
+   "font": "'Courier Prime', monospace",
+   "weight": 700,
+   "color": "#1F3D0C",
+   "upper": true
+  }
+ },
+ {
+  "id": 1098,
+  "name": "Dungleon",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://www.dungleon.com/",
+  "tier": 2,
+  "pick": 297,
+  "look": {
+   "font": "'Bowlby One SC', sans-serif",
+   "weight": 400,
+   "color": "#E6E6E6",
+   "bg": "#1E2122",
+   "upper": true,
+   "accent": {
+    "start": 4,
+    "end": 5,
+    "color": "#EF6FE1"
+   }
+  },
+  "icon": "https://www.dungleon.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1099,
+  "name": "Duolock",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.duolockgame.net/",
+  "tier": 2,
+  "pick": 298,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#000000",
+   "upper": true,
+   "accent": {
+    "start": 3,
+    "end": 7,
+    "color": "#2F6B2F"
+   }
+  },
+  "icon": "https://www.duolockgame.net/apple-touch-icon.png"
+ },
+ {
+  "id": 1100,
+  "name": "Echo Chess",
+  "source": "",
+  "category": "Board",
+  "url": "https://echochess.com/",
+  "tier": 2,
+  "pick": 299,
+  "look": {
+   "font": "'Sora', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#141418"
+  },
+  "icon": "https://echochess.com/img/fav/apple-touch-icon.png"
+ },
+ {
+  "id": 1101,
+  "name": "Eightile",
+  "source": "",
+  "category": "Words",
+  "url": "https://eightile.com/",
+  "tier": 2,
+  "pick": 300,
+  "look": {
+   "font": "Arial, Helvetica, sans-serif",
+   "weight": 700,
+   "color": "#000000",
+   "upper": true
+  },
+  "icon": "https://eightile.com/favicon.ico"
+ },
+ {
+  "id": 1102,
+  "name": "Elemingle",
+  "source": "",
+  "category": "Nature",
+  "url": "https://elemingle.com/",
+  "tier": 2,
+  "pick": 301,
+  "look": {
+   "font": "'Patrick Hand', cursive",
+   "weight": 400,
+   "color": "#1A1B1E"
+  },
+  "icon": "https://elemingle.com/favicon/apple-touch-icon.png"
+ },
+ {
+  "id": 1103,
+  "name": "Emoji Test",
+  "source": "",
+  "category": "Words",
+  "url": "https://emojitest.com/en",
+  "tier": 2,
+  "pick": 302,
+  "look": {
+   "font": "'Playfair Display', serif",
+   "weight": 400,
+   "color": "#EFEFEF",
+   "bg": "#030712"
+  },
+  "icon": "https://emojitest.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1104,
+  "name": "Enchant Worldle",
+  "source": "",
+  "category": "Board",
+  "url": "https://enchantworldle.com/",
+  "tier": 2,
+  "pick": 303,
+  "look": {
+   "font": "'Goudy Bookletter 1911', serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#282C34"
+  },
+  "icon": "https://enchantworldle.com/logo192.png"
+ },
+ {
+  "id": 1105,
+  "name": "Eruptle",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://eruptle.app/",
+  "tier": 2,
+  "pick": 304,
+  "look": {
+   "font": "'Lilita One', sans-serif",
+   "weight": 400,
+   "color": "#F4442E",
+   "bg": "#1A202C",
+   "stroke": "#FAEF5D"
+  },
+  "icon": "https://eruptle.app/eruption_icon.png"
+ },
+ {
+  "id": 1106,
+  "name": "Estimate Me",
+  "source": "",
+  "category": "Estimation",
+  "url": "https://estimate-me.aukspot.com/",
+  "tier": 2,
+  "pick": 305,
+  "look": {
+   "font": "'VT323', monospace",
+   "weight": 400,
+   "color": "#F4EFC1",
+   "bg": "#203659",
+   "shadow": "#000000",
+   "upper": true,
+   "size": 1.3
+  },
+  "icon": "https://estimate-me.aukspot.com/favicon.png"
+ },
+ {
+  "id": 1107,
+  "name": "Face Guesser",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://www.faceguesser.com/",
+  "tier": 2,
+  "pick": 306,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 700,
+   "color": "#2E282A"
+  },
+  "icon": "https://www.faceguesser.com/img/tRxB68eXLeoJ64.png"
+ },
+ {
+  "id": 1108,
+  "name": "Facedle",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://www.facedle.app/",
+  "tier": 2,
+  "pick": 307,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 800,
+   "color": "#F5F5F5",
+   "bg": "#0A0A0A"
+  },
+  "icon": "https://www.facedle.app/logo192.png"
+ },
+ {
+  "id": 1109,
+  "name": "Fibble",
+  "source": "",
+  "category": "Words",
+  "url": "https://fibble.xyz/",
+  "tier": 2,
+  "pick": 308,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#E0E0E0",
+   "bg": "#404040"
+  },
+  "icon": "https://fibble.xyz/favicon.png"
+ },
+ {
+  "id": 1110,
+  "name": "Fishdle",
+  "source": "Tackle Village",
+  "category": "Nature",
+  "url": "https://tacklevillage.com/fishdle-game/",
+  "tier": 2,
+  "pick": 309,
+  "look": {
+   "font": "'Montserrat', sans-serif",
+   "weight": 500,
+   "color": "#142841"
+  },
+  "icon": "https://tacklevillage.com/wp-content/uploads/2020/04/cropped-shutterstock_609435986-1-192x192.png"
+ },
+ {
+  "id": 1111,
+  "name": "Flagdle",
+  "source": "",
+  "category": "Geography",
+  "url": "https://www.flagdle.org/",
+  "tier": 2,
+  "pick": 310,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#0F172A",
+   "upper": true,
+   "accent": {
+    "start": 0,
+    "end": 1,
+    "color": "#2563EB"
+   }
+  },
+  "icon": "https://www.flagdle.org/apple-touch-icon.png"
+ },
+ {
+  "id": 1112,
+  "name": "Flagged",
+  "source": "Gamebunny",
+  "category": "Geography",
+  "url": "https://gamebunny.app/flagged",
+  "tier": 2,
+  "pick": 311,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#111111"
+  },
+  "icon": "https://gamebunny.app/favicon.ico"
+ },
+ {
+  "id": 1113,
+  "name": "Tiler",
+  "source": "Gamebunny",
+  "category": "Shapes",
+  "url": "https://gamebunny.app/tiler",
+  "tier": 2,
+  "pick": 312,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#111111"
+  },
+  "icon": "https://gamebunny.app/favicon.ico"
+ },
+ {
+  "id": 1114,
+  "name": "Wordcell",
+  "source": "Gamebunny",
+  "category": "Words",
+  "url": "https://gamebunny.app/wordcell",
+  "tier": 2,
+  "pick": 313,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#111111"
+  },
+  "icon": "https://gamebunny.app/favicon.ico"
+ },
+ {
+  "id": 1115,
+  "name": "Flagle Game",
+  "source": "",
+  "category": "Geography",
+  "url": "https://flagle-game.com/",
+  "tier": 2,
+  "pick": 314,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#0B0D12",
+   "tracking": "0.3em",
+   "upper": true
+  },
+  "icon": "https://flagle-game.com/favicon.ico"
+ },
+ {
+  "id": 1116,
+  "name": "FlashPopTiles",
+  "source": "",
+  "category": "Logic",
+  "url": "https://flashpoptiles.com/",
+  "tier": 2,
+  "pick": 315,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 700,
+   "color": "#E7F1F8",
+   "bg": "#1A2D42"
+  },
+  "icon": "https://flashpoptiles.com/images/browser-icon/apple-icon-180.png"
+ },
+ {
+  "id": 1117,
+  "name": "Forgeous",
+  "source": "",
+  "category": "Other",
+  "url": "https://forgeous.fun/",
+  "tier": 2,
+  "pick": 316,
+  "look": {
+   "font": "'Mogra', serif",
+   "weight": 400,
+   "color": "#2A2522",
+   "bg": "#FBFBF9"
+  },
+  "icon": "https://forgeous.fun/favicon.ico"
+ },
+ {
+  "id": 1118,
+  "name": "Futdoku",
+  "source": "Flagdoku",
+  "category": "Sports",
+  "url": "https://flagdoku.com/futdoku.html",
+  "tier": 2,
+  "pick": 317,
+  "look": {
+   "font": "'Fira Sans', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#020220",
+   "tracking": "0.05em",
+   "upper": true
+  },
+  "icon": "https://flagdoku.com/ffapple-touch-icon.png"
+ },
+ {
+  "id": 1119,
+  "name": "Geodle",
+  "source": "",
+  "category": "Geography",
+  "url": "https://geodle.me/",
+  "tier": 2,
+  "pick": 318,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 900,
+   "color": "#00A68A",
+   "bg": "#F2EFE6",
+   "italic": true
+  },
+  "icon": "https://geodle.me/logo192.png"
+ },
+ {
+  "id": 1120,
+  "name": "Geonections",
+  "source": "",
+  "category": "Geography",
+  "url": "https://geonections.com/",
+  "tier": 2,
+  "pick": 319,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#E7EAF0",
+   "bg": "#151A24"
+  },
+  "icon": "https://geonections.com/geonections-logo.svg"
+ },
+ {
+  "id": 1121,
+  "name": "Gisnep",
+  "source": "",
+  "category": "Words",
+  "url": "https://gisnep.com/",
+  "tier": 2,
+  "pick": 320,
+  "look": {
+   "font": "'Baloo 2', sans-serif",
+   "weight": 800,
+   "color": "#111111",
+   "bg": "#F2F2F2"
+  },
+  "icon": "https://gisnep.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1122,
+  "name": "Gram Jam",
+  "source": "",
+  "category": "Words",
+  "url": "https://gramjam.app/",
+  "tier": 2,
+  "pick": 321,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#333333",
+   "upper": true,
+   "tiles": [
+    "#D0E6E9",
+    "#D0E6E9",
+    "#D0E6E9",
+    "#B5DC8E"
+   ]
+  },
+  "icon": "https://gramjam.app/icons/apple-icon-180.png"
+ },
+ {
+  "id": 1123,
+  "name": "Griddle",
+  "source": "",
+  "category": "Words",
+  "url": "https://griddlegame.io/",
+  "tier": 2,
+  "pick": 322,
+  "look": {
+   "font": "'Roboto Mono', monospace",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#000000",
+   "upper": true,
+   "tiles": [
+    "#484848"
+   ]
+  },
+  "icon": "https://griddlegame.io/griddle_favicon.20241027.1.ico"
+ },
+ {
+  "id": 1124,
+  "name": "Guess My Word",
+  "source": "",
+  "category": "Words",
+  "url": "https://hryanjones.com/guess-my-word/",
+  "tier": 2,
+  "pick": 323,
+  "look": {
+   "font": "Arial, Helvetica, sans-serif",
+   "weight": 700,
+   "color": "#000000",
+   "underline": "#000000"
+  }
+ },
+ {
+  "id": 1125,
+  "name": "Guess The Angle",
+  "source": "",
+  "category": "Estimation",
+  "url": "https://guesstheangle.wtf/",
+  "tier": 2,
+  "pick": 324,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#EEEEEE",
+   "bg": "#0F172A"
+  },
+  "icon": "https://guesstheangle.wtf/gtangle192.png"
+ },
+ {
+  "id": 1126,
+  "name": "Guess The Movie.Name",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://guessthemovie.name/",
+  "tier": 2,
+  "pick": 325,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#EEEEEE",
+   "bg": "#0F172A"
+  },
+  "icon": "https://guessthemovie.name/gtmlogo192.png"
+ },
+ {
+  "id": 1127,
+  "name": "Guess The Phrase",
+  "source": "",
+  "category": "Words",
+  "url": "https://guessthephrase.xyz/",
+  "tier": 2,
+  "pick": 326,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#EEEEEE",
+   "bg": "#0F172A"
+  },
+  "icon": "https://guessthephrase.xyz/gtp192.png"
+ },
+ {
+  "id": 1128,
+  "name": "GuessTheMovie.me",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://guessthemovie.me/",
+  "tier": 2,
+  "pick": 327,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#F9F6EE",
+   "bg": "#24222B"
+  },
+  "icon": "https://guessthemovie.me/images/just_logo.png"
+ },
+ {
+  "id": 1129,
+  "name": "Heardle 80s",
+  "source": "Heardle Decades",
+  "category": "Music",
+  "url": "https://80s.heardledecades.com/",
+  "tier": 2,
+  "pick": 328,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#121212"
+  },
+  "icon": "https://heardledecades.com/assets/Heardle_80sno1s_150x150.png"
+ },
+ {
+  "id": 1130,
+  "name": "Heardle 90s",
+  "source": "Heardle Decades",
+  "category": "Music",
+  "url": "https://90s.heardledecades.com/",
+  "tier": 2,
+  "pick": 329,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#121212"
+  },
+  "icon": "https://heardledecades.com/assets/heardle90s_200x200.png"
+ },
+ {
+  "id": 1131,
+  "name": "Heardle 00s",
+  "source": "Heardle Decades",
+  "category": "Music",
+  "url": "https://00s.heardledecades.com/",
+  "tier": 2,
+  "pick": 330,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#121212"
+  },
+  "icon": "https://heardledecades.com/assets/heardle_00s_150x150.png"
+ },
+ {
+  "id": 1132,
+  "name": "Heardle TV Themes",
+  "source": "Heardle Decades",
+  "category": "Music",
+  "url": "https://tv.heardledecades.xyz/",
+  "tier": 2,
+  "pick": 331,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#121212"
+  },
+  "icon": "https://heardledecades.com/assets/heardle_TV_themes_200x200.png"
+ },
+ {
+  "id": 1133,
+  "name": "Hexcodle Mini",
+  "source": "",
+  "category": "Other",
+  "url": "https://www.hexcodle.com/mini",
+  "tier": 2,
+  "pick": 332,
+  "look": {
+   "font": "'Lora', serif",
+   "weight": 600,
+   "color": "#FFFFFF",
+   "bg": "#2A4590",
+   "tracking": "-0.025em"
+  },
+  "icon": "https://www.hexcodle.com/favicon.ico"
+ },
+ {
+  "id": 1134,
+  "name": "Hexle",
+  "source": "",
+  "category": "Other",
+  "url": "https://frankljin.github.io/hexle/",
+  "tier": 2,
+  "pick": 333,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 600,
+   "color": "#212529"
+  },
+  "icon": "https://frankljin.github.io/hexle/logo192.png"
+ },
+ {
+  "id": 1135,
+  "name": "Hidden Mirrors",
+  "source": "",
+  "category": "Shapes",
+  "url": "https://www.hidden-mirrors.com/",
+  "tier": 2,
+  "pick": 334,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 300,
+   "color": "#FFFFFF",
+   "bg": "#0B1636",
+   "tracking": "0.2em",
+   "upper": true
+  },
+  "icon": "https://www.hidden-mirrors.com/favicon.ico"
+ },
+ {
+  "id": 1136,
+  "name": "Hitori Conquest",
+  "source": "",
+  "category": "Logic",
+  "url": "https://hitoriconquest.com/",
+  "tier": 2,
+  "pick": 335,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#EE6A40"
+  },
+  "icon": "https://hitoriconquest.com/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 1137,
+  "name": "Huewords",
+  "source": "",
+  "category": "Words",
+  "url": "https://huewords.snellman.net/",
+  "tier": 2,
+  "pick": 336,
+  "look": {
+   "font": "'Lora', serif",
+   "weight": 700,
+   "color": "#000000",
+   "upper": true
+  },
+  "icon": "https://huewords.snellman.net/stc/favicon.png"
+ },
+ {
+  "id": 1138,
+  "name": "I Called Game",
+  "source": "HoopGrids",
+  "category": "Sports",
+  "url": "https://icalledgame.hoopgrids.com/",
+  "tier": 2,
+  "pick": 337,
+  "look": {
+   "font": "'Barlow Condensed', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#171717",
+   "tracking": "0.04em",
+   "upper": true
+  },
+  "icon": "https://icalledgame.hoopgrids.com/assets/logo192.png"
+ },
+ {
+  "id": 1139,
+  "name": "Immaculate Grid Women's Basketball",
+  "source": "",
+  "category": "Sports",
+  "url": "https://www.sports-reference.com/immaculate-grid/basketball/womens",
+  "tier": 2,
+  "pick": 338,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#111827",
+   "tracking": "0.02em",
+   "upper": true
+  },
+  "icon": "https://www.sports-reference.com/immaculate-grid/favicon.ico"
+ },
+ {
+  "id": 1140,
+  "name": "IYKYK",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://daily.iykyk.com/",
+  "tier": 2,
+  "pick": 339,
+  "look": {
+   "font": "'Oswald', sans-serif",
+   "weight": 700,
+   "color": "#231F20",
+   "upper": true
+  },
+  "icon": "https://daily.iykyk.com/assets/app-icon-image.jpg"
+ },
+ {
+  "id": 1141,
+  "name": "Jumblie",
+  "source": "",
+  "category": "Words",
+  "url": "https://jumblie.com/",
+  "tier": 2,
+  "pick": 340,
+  "look": {
+   "font": "Helvetica, Arial, sans-serif",
+   "weight": 700,
+   "color": "#000000"
+  },
+  "icon": "https://jumblie.com/assets/apple-touch-icon.png"
+ },
+ {
+  "id": 1142,
+  "name": "Karat",
+  "source": "",
+  "category": "Words",
+  "url": "https://karat.auronymous.com/",
+  "tier": 2,
+  "pick": 341,
+  "look": {
+   "font": "'Clear Sans', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#121213",
+   "upper": true
+  },
+  "icon": "https://karat.auronymous.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1143,
+  "name": "Knotilus",
+  "source": "",
+  "category": "Logic",
+  "url": "https://knotil.us/",
+  "tier": 2,
+  "pick": 342,
+  "look": {
+   "font": "'Fira Sans', sans-serif",
+   "weight": 700,
+   "color": "#333333",
+   "bg": "#FEF2EB"
+  },
+  "icon": "https://knotil.us/icon-192.png"
+ },
+ {
+  "id": 1144,
+  "name": "Jigsaw",
+  "source": "LA Times",
+  "category": "Shapes",
+  "url": "https://www.latimes.com/games/jigsaw-puzzle",
+  "tier": 2,
+  "pick": 343,
+  "look": {
+   "font": "'Libre Caslon Text', serif",
+   "weight": 700,
+   "color": "#111111",
+   "underline": "#A6E9DC"
+  },
+  "icon": "https://www.latimes.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1145,
+  "name": "Word Search",
+  "source": "LA Times",
+  "category": "Words",
+  "url": "https://www.latimes.com/games/wordsearch",
+  "tier": 2,
+  "pick": 344,
+  "look": {
+   "font": "'Libre Caslon Text', serif",
+   "weight": 700,
+   "color": "#111111",
+   "underline": "#B6A6F0"
+  },
+  "icon": "https://www.latimes.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1146,
+  "name": "Langle",
+  "source": "",
+  "category": "Geography",
+  "url": "https://langle.uk/",
+  "tier": 2,
+  "pick": 345,
+  "look": {
+   "font": "'Alegreya', serif",
+   "weight": 900,
+   "color": "#CDD9F5",
+   "bg": "#364A79"
+  },
+  "icon": "https://langle.uk/icons/icon192x192.png"
+ },
+ {
+  "id": 1147,
+  "name": "Letroso",
+  "source": "",
+  "category": "Words",
+  "url": "https://letroso.com/en/daily",
+  "tier": 2,
+  "pick": 346,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#0F172A",
+   "upper": true
+  },
+  "icon": "https://letroso.com/logo192.png"
+ },
+ {
+  "id": 1148,
+  "name": "Letteripher",
+  "source": "",
+  "category": "Words",
+  "url": "https://letteripher.com/",
+  "tier": 2,
+  "pick": 347,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 300,
+   "color": "#F2EDE4",
+   "bg": "#574A3D",
+   "tracking": "0.1em",
+   "upper": true
+  },
+  "icon": "https://letteripher.com/favicon-32x32.png"
+ },
+ {
+  "id": 1149,
+  "name": "LetterLoop",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.theletterloop.com/",
+  "tier": 2,
+  "pick": 348,
+  "look": {
+   "font": "'Playfair Display', serif",
+   "weight": 400,
+   "color": "#3D0B0B",
+   "bg": "#FFE9E9"
+  },
+  "icon": "https://www.theletterloop.com/favicon.png"
+ },
+ {
+  "id": 1150,
+  "name": "By A Vowel",
+  "source": "Lex.Games",
+  "category": "Words",
+  "url": "https://lex.games/byavowel/",
+  "tier": 2,
+  "pick": 349,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#4B2A7B"
+  },
+  "icon": "https://lex.games/apple-touch-icon.png"
+ },
+ {
+  "id": 1151,
+  "name": "Conlextions",
+  "source": "Lex.Games",
+  "category": "Words",
+  "url": "https://lex.games/connections/",
+  "tier": 2,
+  "pick": 350,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#4B2A7B"
+  },
+  "icon": "https://lex.games/apple-touch-icon.png"
+ },
+ {
+  "id": 1152,
+  "name": "Lexicogs",
+  "source": "Lex.Games",
+  "category": "Words",
+  "url": "https://lex.games/lexicogs/",
+  "tier": 2,
+  "pick": 351,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#4B2A7B"
+  },
+  "icon": "https://lex.games/apple-touch-icon.png"
+ },
+ {
+  "id": 1153,
+  "name": "Six Appeal",
+  "source": "Lex.Games",
+  "category": "Words",
+  "url": "https://lex.games/six/",
+  "tier": 2,
+  "pick": 352,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#4B2A7B"
+  },
+  "icon": "https://lex.games/apple-touch-icon.png"
+ },
+ {
+  "id": 1154,
+  "name": "Square Dance",
+  "source": "Lex.Games",
+  "category": "Words",
+  "url": "https://lex.games/squaredance",
+  "tier": 2,
+  "pick": 353,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#4B2A7B"
+  },
+  "icon": "https://lex.games/apple-touch-icon.png"
+ },
+ {
+  "id": 1155,
+  "name": "Lexicle",
+  "source": "",
+  "category": "Words",
+  "url": "https://lexicle.com/",
+  "tier": 2,
+  "pick": 354,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#1A1A1A",
+   "upper": true,
+   "tiles": [
+    "#F3E18A"
+   ]
+  },
+  "icon": "https://lexicle.com/wp-content/uploads/2025/04/apple-touch-icon-2.png"
+ },
+ {
+  "id": 1156,
+  "name": "Lingule",
+  "source": "",
+  "category": "Geography",
+  "url": "https://lingule.xyz/",
+  "tier": 2,
+  "pick": 355,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 800,
+   "color": "#F6EFFF",
+   "bg": "#150326",
+   "upper": true
+  },
+  "icon": "https://lingule.xyz/logo192.png"
+ },
+ {
+  "id": 1157,
+  "name": "LINKR",
+  "source": "",
+  "category": "Logic",
+  "url": "https://www.playlinkr.net/",
+  "tier": 2,
+  "pick": 356,
+  "look": {
+   "font": "Arial, Helvetica, sans-serif",
+   "weight": 700,
+   "color": "#8C8C8C",
+   "underline": "#8C8C8C",
+   "upper": true
+  },
+  "icon": "https://linkpuzzle.github.io/logo_192x192.png"
+ },
+ {
+  "id": 1158,
+  "name": "Linxicon",
+  "source": "",
+  "category": "Words",
+  "url": "https://linxicon.com/",
+  "tier": 2,
+  "pick": 357,
+  "look": {
+   "font": "'McLaren', sans-serif",
+   "weight": 400,
+   "color": "#000000"
+  },
+  "icon": "https://linxicon.com/favicon/apple-touch-icon.png"
+ },
+ {
+  "id": 1159,
+  "name": "Go Seek",
+  "source": "Lex.Games",
+  "category": "Words",
+  "url": "https://lex.games/goseek/",
+  "tier": 2,
+  "pick": 358,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#4B2A7B"
+  },
+  "icon": "https://lex.games/apple-touch-icon.png"
+ },
+ {
+  "id": 1160,
+  "name": "Cryptogram",
+  "source": "Lex.Games",
+  "category": "Words",
+  "url": "https://lex.games/cryptograms/",
+  "tier": 2,
+  "pick": 359,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#4B2A7B"
+  },
+  "icon": "https://lex.games/apple-touch-icon.png"
+ },
+ {
+  "id": 1161,
+  "name": "One Hit Wonder",
+  "source": "Lex.Games",
+  "category": "Music",
+  "url": "https://lex.games/onehitwonder/",
+  "tier": 2,
+  "pick": 360,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#4B2A7B"
+  },
+  "icon": "https://lex.games/apple-touch-icon.png"
+ },
+ {
+  "id": 1162,
+  "name": "Write and Rung",
+  "source": "Lex.Games",
+  "category": "Words",
+  "url": "https://lex.games/rung/",
+  "tier": 2,
+  "pick": 361,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#4B2A7B"
+  },
+  "icon": "https://lex.games/apple-touch-icon.png"
+ },
+ {
+  "id": 1163,
+  "name": "Lirdle",
+  "source": "",
+  "category": "Words",
+  "url": "https://lirdle.com/",
+  "tier": 2,
+  "pick": 362,
+  "look": {
+   "font": "Arial, Helvetica, sans-serif",
+   "weight": 700,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1164,
+  "name": "LogiQuiz",
+  "source": "",
+  "category": "Logic",
+  "url": "https://www.logiquiz.com/",
+  "tier": 2,
+  "pick": 363,
+  "look": {
+   "font": "'Roboto Mono', monospace",
+   "weight": 700,
+   "color": "#111111",
+   "upper": true
+  },
+  "icon": "https://www.logiquiz.com/favicon.ico"
+ },
+ {
+  "id": 1165,
+  "name": "MapGame",
+  "source": "",
+  "category": "Geography",
+  "url": "https://mapgame.net/",
+  "tier": 2,
+  "pick": 364,
+  "look": {
+   "font": "'Roboto Mono', monospace",
+   "weight": 400,
+   "color": "#F1F1F1",
+   "bg": "#2D2D38",
+   "tracking": "0.05em",
+   "upper": true
+  },
+  "icon": "https://mapgame.net/apple-touch-icon.png"
+ },
+ {
+  "id": 1166,
+  "name": "Mathdle",
+  "source": "",
+  "category": "Logic",
+  "url": "https://mathdle.app/",
+  "tier": 2,
+  "pick": 365,
+  "look": {
+   "font": "'Audiowide', sans-serif",
+   "weight": 400,
+   "color": "#EDEDED",
+   "bg": "#0A0A0A"
+  },
+  "icon": "https://mathdle.app/favicon.ico"
+ },
+ {
+  "id": 1167,
+  "name": "Matle",
+  "source": "",
+  "category": "Board",
+  "url": "https://www.matle.io/",
+  "tier": 2,
+  "pick": 366,
+  "look": {
+   "font": "Georgia, serif",
+   "weight": 500,
+   "color": "#D3D7D2",
+   "bg": "#242424",
+   "upper": true
+  },
+  "icon": "https://www.matle.io/logo192.png"
+ },
+ {
+  "id": 1168,
+  "name": "Mazele",
+  "source": "",
+  "category": "Logic",
+  "url": "https://mazele.io/",
+  "tier": 2,
+  "pick": 367,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 300,
+   "color": "#FFFFFF",
+   "bg": "#1976D2"
+  },
+  "icon": "https://mazele.io/apple-touch-icon.png"
+ },
+ {
+  "id": 1169,
+  "name": "McBirdle",
+  "source": "Kendisc",
+  "category": "Sports",
+  "url": "https://kendisc.com/mcbirdle",
+  "tier": 2,
+  "pick": 368,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 700,
+   "color": "#F3F4F6",
+   "bg": "#071524"
+  },
+  "icon": "https://kendisc.com/favicon.ico"
+ },
+ {
+  "id": 1170,
+  "name": "Minigolfle",
+  "source": "",
+  "category": "Shapes",
+  "url": "https://minigolfle.com/",
+  "tier": 2,
+  "pick": 369,
+  "look": {
+   "font": "'VT323', monospace",
+   "weight": 400,
+   "color": "#ED6F63",
+   "bg": "#2D2926",
+   "upper": true,
+   "size": 1.3
+  },
+  "icon": "https://minigolfle.com/m.svg"
+ },
+ {
+  "id": 1171,
+  "name": "Mislettered",
+  "source": "Try Hard Guides",
+  "category": "Words",
+  "url": "https://tryhardguides.com/mislettered/",
+  "tier": 2,
+  "pick": 370,
+  "look": {
+   "font": "'Bree Serif', serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#171617"
+  }
+ },
+ {
+  "id": 1172,
+  "name": "Morsle",
+  "source": "",
+  "category": "Words",
+  "url": "https://morsle.fun/",
+  "tier": 2,
+  "pick": 371,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 500,
+   "color": "#E5E7EB",
+   "bg": "#111827",
+   "lower": true
+  },
+  "icon": "https://morsle.fun/apple-touch-icon.png"
+ },
+ {
+  "id": 1173,
+  "name": "Movie Pyramid",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://moviepyramid.io/",
+  "tier": 2,
+  "pick": 372,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 300,
+   "color": "#013668",
+   "bg": "#F5F1C1",
+   "tracking": "-0.05em",
+   "display": "MoviePyramid.io"
+  }
+ },
+ {
+  "id": 1174,
+  "name": "Movie Reveal",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://moviereveal.io/",
+  "tier": 2,
+  "pick": 373,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 300,
+   "color": "#013668",
+   "bg": "#F5F1C1",
+   "tracking": "-0.05em",
+   "display": "MovieReveal.io"
+  },
+  "icon": "https://moviereveal.io/favicon.ico"
+ },
+ {
+  "id": 1175,
+  "name": "Movie Snake",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://moviesnake.io/",
+  "tier": 2,
+  "pick": 374,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 300,
+   "color": "#013668",
+   "bg": "#F5F1C1",
+   "tracking": "-0.05em",
+   "display": "MovieSnake.io"
+  },
+  "icon": "https://moviesnake.io/favicon.ico"
+ },
+ {
+  "id": 1176,
+  "name": "Sports Reveal",
+  "source": "",
+  "category": "Sports",
+  "url": "https://sportsreveal.io/",
+  "tier": 2,
+  "pick": 375,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 300,
+   "color": "#013668",
+   "bg": "#F5F1C1",
+   "tracking": "-0.05em",
+   "display": "SportsReveal.io"
+  },
+  "icon": "https://sportsreveal.io/favicon.ico"
+ },
+ {
+  "id": 1177,
+  "name": "Moviedle",
+  "source": "Histordle",
+  "category": "Movies & TV",
+  "url": "https://histordle.com/moviedle/",
+  "tier": 2,
+  "pick": 376,
+  "look": {
+   "font": "'Open Sans', sans-serif",
+   "weight": 400,
+   "color": "#000000"
+  },
+  "icon": "https://histordle.com/moviedle/assets/imgs/icon.png"
+ },
+ {
+  "id": 1178,
+  "name": "Musicle",
+  "source": "",
+  "category": "Music",
+  "url": "https://musicle.app/",
+  "tier": 2,
+  "pick": 377,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 700,
+   "color": "#444444",
+   "lower": true
+  },
+  "icon": "https://assets.musicle.app/img/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 1179,
+  "name": "MusicVidle",
+  "source": "",
+  "category": "Music",
+  "url": "https://www.musicvidle.com/",
+  "tier": 2,
+  "pick": 378,
+  "look": {
+   "font": "'Baloo 2', sans-serif",
+   "weight": 800,
+   "color": "#22D3C5",
+   "bg": "#2A2A2A"
+  },
+  "icon": "https://www.musicvidle.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1180,
+  "name": "Narutodle",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://narutodle.net/",
+  "tier": 2,
+  "pick": 379,
+  "look": {
+   "font": "'Bowlby One SC', sans-serif",
+   "weight": 400,
+   "color": "#FF601B",
+   "bg": "#78CED7",
+   "stroke": "#FFFFFF",
+   "upper": true
+  },
+  "icon": "https://narutodle.net/favicon.ico"
+ },
+ {
+  "id": 1181,
+  "name": "Neighborle",
+  "source": "",
+  "category": "Geography",
+  "url": "https://neighborle.com/",
+  "tier": 2,
+  "pick": 380,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#121417",
+   "tracking": "0.04em",
+   "upper": true
+  },
+  "icon": "https://neighborle.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1182,
+  "name": "Number Island",
+  "source": "Ana Puzzle",
+  "category": "Logic",
+  "url": "https://numberisland.com/",
+  "tier": 2,
+  "pick": 381,
+  "look": {
+   "font": "'Libre Baskerville', serif",
+   "weight": 700,
+   "color": "#EFEFEF",
+   "bg": "#111111"
+  },
+  "icon": "https://numberisland.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1183,
+  "name": "Numble",
+  "source": "",
+  "category": "Logic",
+  "url": "https://numble.wtf/",
+  "tier": 2,
+  "pick": 382,
+  "look": {
+   "font": "'Roboto Mono', monospace",
+   "weight": 700,
+   "color": "#000000",
+   "bg": "#E2E8F0"
+  },
+  "icon": "https://numble.wtf/favicon.ico"
+ },
+ {
+  "id": 1184,
+  "name": "Numbobulate",
+  "source": "",
+  "category": "Logic",
+  "url": "https://www.numbobulate.com/",
+  "tier": 2,
+  "pick": 383,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 400,
+   "color": "#266AD8",
+   "tracking": "0.04em",
+   "upper": true
+  },
+  "icon": "https://www.numbobulate.com/apple-touch-icon-180.png"
+ },
+ {
+  "id": 1185,
+  "name": "Connectrade",
+  "source": "OEC",
+  "category": "Geography",
+  "url": "https://oec.world/en/games/connectrade",
+  "tier": 2,
+  "pick": 384,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 300,
+   "color": "#555555",
+   "tracking": "0.3em",
+   "display": "Connectrade",
+   "upper": true,
+   "accent": {
+    "start": 6,
+    "end": 11,
+    "color": "#F5A623"
+   }
+  }
+ },
+ {
+  "id": 1186,
+  "name": "Pick 5",
+  "source": "OEC",
+  "category": "Geography",
+  "url": "https://oec.world/en/games/pick-5",
+  "tier": 2,
+  "pick": 385,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 600,
+   "color": "#5F6368",
+   "tracking": "0.1em",
+   "upper": true,
+   "accent": {
+    "start": 5,
+    "end": 6,
+    "color": "#F5A623"
+   }
+  }
+ },
+ {
+  "id": 1187,
+  "name": "Omiword",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.omiword.com/",
+  "tier": 2,
+  "pick": 386,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#2F2F3E",
+   "upper": true
+  },
+  "icon": "https://www.omiword.com/assets/images/favicon-96x96.png"
+ },
+ {
+  "id": 1188,
+  "name": "One Up",
+  "source": "",
+  "category": "Logic",
+  "url": "https://oneuppuzzle.com/",
+  "tier": 2,
+  "pick": 387,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 900,
+   "color": "#16181B"
+  },
+  "icon": "https://oneuppuzzle.com/favicon-32.png"
+ },
+ {
+  "id": 1189,
+  "name": "One Word Search",
+  "source": "Puzzlist",
+  "category": "Words",
+  "url": "https://puzzlist.com/onewordsearch/",
+  "tier": 2,
+  "pick": 388,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 300,
+   "color": "#FFFFFF",
+   "bg": "#15343E",
+   "tracking": "0.08em",
+   "upper": true
+  },
+  "icon": "https://puzzlist.com/onewordsearch/apple-touch-icon-D4x1hMG1.png"
+ },
+ {
+  "id": 1190,
+  "name": "Onepiecedle",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://onepiecedle.net/",
+  "tier": 2,
+  "pick": 389,
+  "look": {
+   "font": "'Bowlby One SC', sans-serif",
+   "weight": 400,
+   "color": "#1D4E9E",
+   "bg": "#EEECDB",
+   "stroke": "#FFFFFF",
+   "upper": true
+  },
+  "icon": "https://onepiecedle.net/favicon.ico"
+ },
+ {
+  "id": 1191,
+  "name": "Orbits",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.playorbits.com/",
+  "tier": 2,
+  "pick": 390,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 600,
+   "color": "#FFFFFF",
+   "bg": "#000000"
+  }
+ },
+ {
+  "id": 1192,
+  "name": "Parlor Box",
+  "source": "",
+  "category": "Logic",
+  "url": "https://parlorbox.com/",
+  "tier": 2,
+  "pick": 391,
+  "look": {
+   "font": "'Playwrite PL', cursive",
+   "weight": 400,
+   "color": "#EDEDED",
+   "bg": "#0A0A0A"
+  },
+  "icon": "https://parlorbox.com/icon.png"
+ },
+ {
+  "id": 1193,
+  "name": "Pedantle",
+  "source": "",
+  "category": "Words",
+  "url": "https://pedantle.certitudes.org/",
+  "tier": 2,
+  "pick": 392,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFD700",
+   "bg": "#6F8C6F",
+   "lower": true
+  },
+  "icon": "https://static.certitudes.org/images/cemantle-32x32.png"
+ },
+ {
+  "id": 1194,
+  "name": "Perfect Pitch Puzzle",
+  "source": "",
+  "category": "Music",
+  "url": "https://www.perfectpitchpuzzle.com/",
+  "tier": 2,
+  "pick": 393,
+  "look": {
+   "font": "'Barlow Condensed', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#573DEE",
+   "upper": true
+  },
+  "icon": "https://www.perfectpitchpuzzle.com/musical_notes_favicon.ico"
+ },
+ {
+  "id": 1195,
+  "name": "Phrasicle",
+  "source": "",
+  "category": "Words",
+  "url": "https://phrasicle.com/",
+  "tier": 2,
+  "pick": 394,
+  "look": {
+   "font": "'Gloria Hallelujah', cursive",
+   "weight": 400,
+   "color": "#CDEFE8",
+   "bg": "#12242A"
+  },
+  "icon": "https://phrasicle.com/icons/icon-32.png"
+ },
+ {
+  "id": 1196,
+  "name": "Phrasle",
+  "source": "",
+  "category": "Words",
+  "url": "https://phrasle.com/",
+  "tier": 2,
+  "pick": 395,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "upper": true,
+   "tiles": [
+    "#1A8F1A"
+   ]
+  },
+  "icon": "https://phrasle.com/favicon.ico"
+ },
+ {
+  "id": 1197,
+  "name": "Picsey",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://picsey.io/",
+  "tier": 2,
+  "pick": 396,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 300,
+   "color": "#4B5563",
+   "lower": true
+  },
+  "icon": "https://picsey.io/favicon.ico"
+ },
+ {
+  "id": 1198,
+  "name": "Pivots",
+  "source": "",
+  "category": "Shapes",
+  "url": "https://playpivots.com/",
+  "tier": 2,
+  "pick": 397,
+  "look": {
+   "font": "'Press Start 2P', monospace",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "upper": true,
+   "tiles": [
+    "#FF2325",
+    "#2F7FD8",
+    "#E3B505",
+    "#2DA44E",
+    "#F08A24"
+   ]
+  },
+  "icon": "https://playpivots.com/img/icon.png"
+ },
+ {
+  "id": 1199,
+  "name": "Pixletters",
+  "source": "",
+  "category": "Words",
+  "url": "https://pixletters.com/",
+  "tier": 2,
+  "pick": 398,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 700,
+   "color": "#222222",
+   "bg": "#EEEEEE",
+   "upper": true
+  }
+ },
+ {
+  "id": 1200,
+  "name": "Pocket Puzzles",
+  "source": "",
+  "category": "Words",
+  "url": "https://playpocketpuzzles.com/",
+  "tier": 2,
+  "pick": 399,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#2563EB",
+   "lower": true
+  },
+  "icon": "https://playpocketpuzzles.com/favicon.png"
+ },
+ {
+  "id": 1201,
+  "name": "Pokle",
+  "source": "",
+  "category": "Board",
+  "url": "https://poklegame.com/",
+  "tier": 2,
+  "pick": 400,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#191A1C"
+  },
+  "icon": "https://poklegame.com/favicon.ico"
+ },
+ {
+  "id": 1202,
+  "name": "Planespottle",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://planespottle.net/",
+  "tier": 2,
+  "pick": 401,
+  "look": {
+   "font": "'DM Sans', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#242429",
+   "lower": true
+  },
+  "icon": "https://planespottle.net/assets/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 1203,
+  "name": "Polygonle",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.polygonle.com/",
+  "tier": 2,
+  "pick": 402,
+  "look": {
+   "font": "'Roboto Mono', monospace",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1F2937"
+  },
+  "icon": "https://www.polygonle.com/logo192.png"
+ },
+ {
+  "id": 1204,
+  "name": "Poople",
+  "source": "",
+  "category": "Words",
+  "url": "https://poople.io/",
+  "tier": 2,
+  "pick": 403,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#D3D3D3",
+   "bg": "#202020"
+  },
+  "icon": "https://poople.io/PoopleStroke.png"
+ },
+ {
+  "id": 1205,
+  "name": "PopCultured",
+  "source": "Histordle",
+  "category": "Trivia",
+  "url": "https://histordle.com/popcultured/",
+  "tier": 2,
+  "pick": 404,
+  "look": {
+   "font": "'Open Sans', sans-serif",
+   "weight": 400,
+   "color": "#000000"
+  }
+ },
+ {
+  "id": 1206,
+  "name": "Primel",
+  "source": "",
+  "category": "Logic",
+  "url": "https://converged.yt/primel/",
+  "tier": 2,
+  "pick": 405,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#000000"
+  },
+  "icon": "https://converged.yt/primel/logo192.png"
+ },
+ {
+  "id": 1207,
+  "name": "Puckdoku",
+  "source": "",
+  "category": "Sports",
+  "url": "https://www.puckdoku.com/",
+  "tier": 2,
+  "pick": 406,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#F8FAFC",
+   "bg": "#030712"
+  },
+  "icon": "https://www.puckdoku.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1208,
+  "name": "Circuits",
+  "source": "Puzzmo",
+  "category": "Words",
+  "url": "https://www.puzzmo.com/play/circuits",
+  "tier": 2,
+  "pick": 407,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1B1D29"
+  },
+  "icon": "https://www.puzzmo.com/favicon-32.png"
+ },
+ {
+  "id": 1209,
+  "name": "Flipart",
+  "source": "Puzzmo",
+  "category": "Shapes",
+  "url": "https://www.puzzmo.com/play/flip-art",
+  "tier": 2,
+  "pick": 408,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#1B1D29"
+  },
+  "icon": "https://www.puzzmo.com/favicon-32.png"
+ },
+ {
+  "id": 1210,
+  "name": "Quintalist",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://www.quintalist.com/",
+  "tier": 2,
+  "pick": 409,
+  "look": {
+   "font": "'Libre Caslon Text', serif",
+   "weight": 400,
+   "color": "#111111"
+  },
+  "icon": "https://www.quintalist.com/favicon.ico"
+ },
+ {
+  "id": 1211,
+  "name": "Quintessential",
+  "source": "",
+  "category": "Words",
+  "url": "https://quintessential.fun/",
+  "tier": 2,
+  "pick": 410,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#000000",
+   "upper": true
+  },
+  "icon": "https://quintessential.fun/favicon.png"
+ },
+ {
+  "id": 1212,
+  "name": "Quizl",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://quizl.io/",
+  "tier": 2,
+  "pick": 411,
+  "look": {
+   "font": "'Playfair Display', serif",
+   "weight": 400,
+   "color": "#E8EAED",
+   "bg": "#121213"
+  },
+  "icon": "https://quizl.io/icon-192x192.png"
+ },
+ {
+  "id": 1213,
+  "name": "Quizmoji",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://quizmoji.com/",
+  "tier": 2,
+  "pick": 412,
+  "look": {
+   "font": "'Montserrat', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#212121"
+  },
+  "icon": "https://quizmoji.com/favicons/favicon-96x96.png"
+ },
+ {
+  "id": 1214,
+  "name": "Quolture",
+  "source": "",
+  "category": "Movies & TV",
+  "url": "https://www.quolture.com/",
+  "tier": 2,
+  "pick": 413,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 400,
+   "color": "#2B4C6F",
+   "bg": "#E6F0FA"
+  },
+  "icon": "https://www.quolture.com/icons/Icon-192.png"
+ },
+ {
+  "id": 1215,
+  "name": "Redividers",
+  "source": "",
+  "category": "Words",
+  "url": "https://redividers.netlify.app/",
+  "tier": 2,
+  "pick": 414,
+  "look": {
+   "font": "'Barlow Condensed', sans-serif",
+   "weight": 700,
+   "color": "#1E90D0",
+   "bg": "#000000",
+   "upper": true,
+   "accent": {
+    "start": 0,
+    "end": 2,
+    "color": "#E8336D"
+   }
+  },
+  "icon": "https://res.cloudinary.com/duegqfsru/image/upload/imgur/zQOQAZ5.png"
+ },
+ {
+  "id": 1216,
+  "name": "Regexle",
+  "source": "",
+  "category": "Logic",
+  "url": "https://regexle.com/",
+  "tier": 2,
+  "pick": 415,
+  "look": {
+   "font": "'Roboto Mono', monospace",
+   "weight": 400,
+   "color": "#7F7F7F"
+  },
+  "icon": "https://regexle.com/icons/apple-touch-icon.png"
+ },
+ {
+  "id": 1217,
+  "name": "ReHeardle Video Games",
+  "source": "",
+  "category": "Video Games",
+  "url": "https://reheardle.com/videogames/",
+  "tier": 2,
+  "pick": 416,
+  "look": {
+   "font": "'Noto Serif Display', serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#121212"
+  },
+  "icon": "https://reheardle.com/videogames/icon.png"
+ },
+ {
+  "id": 1218,
+  "name": "Relatle",
+  "source": "",
+  "category": "Music",
+  "url": "https://relatle.io/",
+  "tier": 2,
+  "pick": 417,
+  "look": {
+   "font": "'Baloo 2', sans-serif",
+   "weight": 800,
+   "color": "#D4D4D4",
+   "bg": "#1E1F23",
+   "lower": true
+  }
+ },
+ {
+  "id": 1219,
+  "name": "Reversle",
+  "source": "",
+  "category": "Words",
+  "url": "https://reversle.net/",
+  "tier": 2,
+  "pick": 418,
+  "look": {
+   "font": "'Clear Sans', sans-serif",
+   "weight": 700,
+   "color": "#1E40AF"
+  },
+  "icon": "https://reversle.net/favicon.ico"
+ },
+ {
+  "id": 1220,
+  "name": "Rhyme Time",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.rhymetime.co/",
+  "tier": 2,
+  "pick": 419,
+  "look": {
+   "font": "'Contrail One', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#1E293B",
+   "upper": true
+  },
+  "icon": "https://www.rhymetime.co/apple-touch-icon.png"
+ },
+ {
+  "id": 1221,
+  "name": "riddl.ing",
+  "source": "",
+  "category": "Words",
+  "url": "https://riddl.ing/",
+  "tier": 2,
+  "pick": 420,
+  "look": {
+   "font": "'Darumadrop One', sans-serif",
+   "weight": 400,
+   "color": "#DBDBDB",
+   "bg": "#2D2D2D"
+  },
+  "icon": "https://riddl.ing/icon.svg"
+ },
+ {
+  "id": 1222,
+  "name": "Scramble",
+  "source": "",
+  "category": "Words",
+  "url": "https://playscramble.vercel.app/?daily=1",
+  "tier": 2,
+  "pick": 421,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#1A1A1B",
+   "upper": true
+  },
+  "icon": "https://playscramble.vercel.app/logo.png"
+ },
+ {
+  "id": 1223,
+  "name": "Searchle",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://searchle.net/",
+  "tier": 2,
+  "pick": 422,
+  "look": {
+   "font": "'Poppins', sans-serif",
+   "weight": 700,
+   "color": "#4285F4",
+   "bg": "#0F172A",
+   "accent": {
+    "start": 1,
+    "end": 2,
+    "color": "#DB4437"
+   }
+  },
+  "icon": "https://searchle.net/logo192.png"
+ },
+ {
+  "id": 1224,
+  "name": "Sedecordle",
+  "source": "",
+  "category": "Words",
+  "url": "https://sedecordle.com/",
+  "tier": 2,
+  "pick": 423,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 800,
+   "color": "#1A1A1B",
+   "upper": true,
+   "tiles": [
+    "#A6A6A6",
+    "#F2C500",
+    "#14A86B"
+   ]
+  },
+  "icon": "https://sedecordle.com/favicon-128.png"
+ },
+ {
+  "id": 1225,
+  "name": "Sequences",
+  "source": "Daily Fast Games",
+  "category": "Logic",
+  "url": "https://www.dailyfastgames.com/sequences",
+  "tier": 2,
+  "pick": 424,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#E2E8F0",
+   "bg": "#1A1A1A"
+  },
+  "icon": "https://www.dailyfastgames.com/favicon.ico"
+ },
+ {
+  "id": 1226,
+  "name": "Sexaginta-quattuordle",
+  "source": "",
+  "category": "Words",
+  "url": "https://64ordle.au/?mode=daily",
+  "tier": 2,
+  "pick": 425,
+  "look": {
+   "font": "'Outfit', sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#222222",
+   "lower": true
+  },
+  "icon": "https://64ordle.au/favicon-128.png"
+ },
+ {
+  "id": 1227,
+  "name": "Shaple",
+  "source": "",
+  "category": "Shapes",
+  "url": "https://swag.github.io/shaple/",
+  "tier": 2,
+  "pick": 426,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 700,
+   "color": "#222222"
+  },
+  "icon": "https://swag.github.io/shaple/icon.png"
+ },
+ {
+  "id": 1228,
+  "name": "Silly Little Codes",
+  "source": "Silly Little Games",
+  "category": "Logic",
+  "url": "https://www.playsillylittlegames.com/codes",
+  "tier": 2,
+  "pick": 427,
+  "look": {
+   "font": "'Outfit', sans-serif",
+   "weight": 400,
+   "color": "#154C2E",
+   "bg": "#6CC58A"
+  },
+  "icon": "https://www.playsillylittlegames.com/favicon.ico"
+ },
+ {
+  "id": 1229,
+  "name": "Smixed",
+  "source": "",
+  "category": "Words",
+  "url": "https://smixed.com/",
+  "tier": 2,
+  "pick": 428,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 300,
+   "color": "#FFFFFF",
+   "upper": true,
+   "tiles": [
+    "#E06666",
+    "#F0973C",
+    "#F4C430",
+    "#5CAD4A",
+    "#5E84D1",
+    "#9B7BD3"
+   ]
+  },
+  "icon": "https://smixed.com/images/webp/Smix-Icon.webp"
+ },
+ {
+  "id": 1230,
+  "name": "Songle",
+  "source": "Histordle",
+  "category": "Music",
+  "url": "https://histordle.com/songle/",
+  "tier": 2,
+  "pick": 429,
+  "look": {
+   "font": "'Open Sans', sans-serif",
+   "weight": 400,
+   "color": "#000000"
+  },
+  "icon": "https://histordle.com/songle/assets/imgs/icon.png"
+ },
+ {
+  "id": 1231,
+  "name": "Sortdle",
+  "source": "Ana Puzzle",
+  "category": "Words",
+  "url": "https://sortdle.com/",
+  "tier": 2,
+  "pick": 430,
+  "look": {
+   "font": "'Libre Baskerville', serif",
+   "weight": 700,
+   "color": "#EFEFEF",
+   "bg": "#111111"
+  },
+  "icon": "https://sortdle.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1232,
+  "name": "Who Farted?",
+  "source": "Ana Puzzle",
+  "category": "Logic",
+  "url": "https://whofartedgame.com/",
+  "tier": 2,
+  "pick": 431,
+  "look": {
+   "font": "'Libre Baskerville', serif",
+   "weight": 700,
+   "color": "#EFEFEF",
+   "bg": "#111111"
+  },
+  "icon": "https://whofartedgame.com/favicon-32x32.png"
+ },
+ {
+  "id": 1233,
+  "name": "Aura Clue",
+  "source": "Ana Puzzle",
+  "category": "Words",
+  "url": "https://auraclue.com/",
+  "tier": 2,
+  "pick": 432,
+  "look": {
+   "font": "'Libre Baskerville', serif",
+   "weight": 700,
+   "color": "#EFEFEF",
+   "bg": "#111111"
+  },
+  "icon": "https://auraclue.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1234,
+  "name": "ClueBy",
+  "source": "Ana Puzzle",
+  "category": "Words",
+  "url": "https://clueby.com/",
+  "tier": 2,
+  "pick": 433,
+  "look": {
+   "font": "'Libre Baskerville', serif",
+   "weight": 700,
+   "color": "#EFEFEF",
+   "bg": "#111111"
+  },
+  "icon": "https://clueby.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1235,
+  "name": "Daily Minesweeper",
+  "source": "Ana Puzzle",
+  "category": "Logic",
+  "url": "https://dailyminesweeper.com/",
+  "tier": 2,
+  "pick": 434,
+  "look": {
+   "font": "'Libre Baskerville', serif",
+   "weight": 700,
+   "color": "#EFEFEF",
+   "bg": "#111111"
+  },
+  "icon": "https://dailyminesweeper.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1236,
+  "name": "Kakuro",
+  "source": "Ana Puzzle",
+  "category": "Logic",
+  "url": "https://playkakuro.com/",
+  "tier": 2,
+  "pick": 435,
+  "look": {
+   "font": "'Libre Baskerville', serif",
+   "weight": 700,
+   "color": "#EFEFEF",
+   "bg": "#111111"
+  },
+  "icon": "https://playkakuro.com/favicon-32x32.png"
+ },
+ {
+  "id": 1237,
+  "name": "SortWise",
+  "source": "",
+  "category": "Trivia",
+  "url": "https://sortwise.fun/",
+  "tier": 2,
+  "pick": 436,
+  "look": {
+   "font": "'Merriweather', serif",
+   "weight": 700,
+   "color": "#E5E5E5",
+   "bg": "#121212"
+  },
+  "icon": "https://sortwise.fun/icon.png"
+ },
+ {
+  "id": 1238,
+  "name": "SpaceWord",
+  "source": "",
+  "category": "Words",
+  "url": "https://spaceword.org/",
+  "tier": 2,
+  "pick": 437,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 400,
+   "color": "#FFFFFF",
+   "bg": "#6366F1"
+  },
+  "icon": "https://spaceword.org/icons/apple-touch-icon-180x180.png"
+ },
+ {
+  "id": 1239,
+  "name": "Spell Bee",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.spell-bee.com/game-daily.html",
+  "tier": 2,
+  "pick": 438,
+  "look": {
+   "font": "'Trebuchet MS', sans-serif",
+   "weight": 700,
+   "color": "#3C3C3C",
+   "bg": "#FFD924"
+  },
+  "icon": "https://www.spell-bee.com/static/img/ico/apple-icon-60x60.png"
+ },
+ {
+  "id": 1240,
+  "name": "Spellie",
+  "source": "",
+  "category": "Words",
+  "url": "https://spelliegame.com/",
+  "tier": 2,
+  "pick": 439,
+  "look": {
+   "font": "'Comic Neue', cursive",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#004B84"
+  },
+  "icon": "https://spelliegame.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1241,
+  "name": "Spindle",
+  "source": "",
+  "category": "Words",
+  "url": "https://playspindle.com/",
+  "tier": 2,
+  "pick": 440,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 800,
+   "color": "#FFFFFF",
+   "bg": "#09090B"
+  }
+ },
+ {
+  "id": 1242,
+  "name": "Daily Acrostic",
+  "source": "Sporcle",
+  "category": "Trivia",
+  "url": "https://www.sporcle.com/acrostic/todays-acrostic",
+  "tier": 2,
+  "pick": 441,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 700,
+   "color": "#000000"
+  },
+  "icon": "https://www.sporcle.com/images/favicon-32x32.png"
+ },
+ {
+  "id": 1243,
+  "name": "Spot the Differences",
+  "source": "",
+  "category": "Shapes",
+  "url": "https://www.spot-differences.com/",
+  "tier": 2,
+  "pick": 442,
+  "look": {
+   "font": "'Baloo 2', sans-serif",
+   "weight": 800,
+   "color": "#8E24AA",
+   "bg": "#D9CCFF"
+  },
+  "icon": "https://www.spot-differences.com/apple-touch-icon.png"
+ },
+ {
+  "id": 1244,
+  "name": "Squardle",
+  "source": "Fubar Games",
+  "category": "Words",
+  "url": "https://fubargames.se/squardle/",
+  "tier": 2,
+  "pick": 443,
+  "look": {
+   "font": "Arial, Helvetica, sans-serif",
+   "weight": 700,
+   "color": "#000000",
+   "upper": true,
+   "tiles": [
+    "#F3A43E",
+    "#6AAA64",
+    "#DADADA"
+   ]
+  },
+  "icon": "https://fubargames.se/squardle/favicon-32x32.png"
+ },
+ {
+  "id": 1245,
+  "name": "Squares",
+  "source": "",
+  "category": "Words",
+  "url": "https://squares.org/",
+  "tier": 2,
+  "pick": 444,
+  "look": {
+   "font": "'Inter', sans-serif",
+   "weight": 700,
+   "color": "#1A1A1B"
+  },
+  "icon": "https://squares.org/apple-touch-icon.png"
+ },
+ {
+  "id": 1246,
+  "name": "Squareword",
+  "source": "",
+  "category": "Words",
+  "url": "https://squareword.org/",
+  "tier": 2,
+  "pick": 445,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 400,
+   "color": "#E0E0E0",
+   "bg": "#235BB5",
+   "tracking": "0.3em",
+   "upper": true
+  },
+  "icon": "https://squareword.org/icons/favicon-128x128.png"
+ },
+ {
+  "id": 1247,
+  "name": "Squeezy",
+  "source": "",
+  "category": "Words",
+  "url": "https://imsqueezy.com/",
+  "tier": 2,
+  "pick": 446,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 900,
+   "color": "#FFFFFF",
+   "bg": "#150C09",
+   "upper": true
+  },
+  "icon": "https://imsqueezy.com/lemon.svg"
+ },
+ {
+  "id": 1248,
+  "name": "Stackdown",
+  "source": "Puzzlist",
+  "category": "Words",
+  "url": "https://puzzlist.com/stackdown/",
+  "tier": 2,
+  "pick": 447,
+  "look": {
+   "font": "'Nunito', sans-serif",
+   "weight": 800,
+   "color": "#F2EEDC",
+   "bg": "#0D1C15",
+   "tracking": "0.1em",
+   "upper": true
+  },
+  "icon": "https://puzzlist.com/stackdown/favicon_32.png"
+ },
+ {
+  "id": 1249,
+  "name": "Stackle",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.stackle.fun/",
+  "tier": 2,
+  "pick": 448,
+  "look": {
+   "font": "'Bricolage Grotesque', sans-serif",
+   "weight": 800,
+   "color": "#111111",
+   "bg": "#FFE066",
+   "lower": true
+  },
+  "icon": "https://www.stackle.fun/favicon.ico"
+ },
+ {
+  "id": 1250,
+  "name": "Summit",
+  "source": "",
+  "category": "Words",
+  "url": "https://summit-puzzle.me/",
+  "tier": 2,
+  "pick": 449,
+  "look": {
+   "font": "system-ui, -apple-system, sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#0A0F1F"
+  },
+  "icon": "https://summit-puzzle.me/apple-touch-icon.png"
+ },
+ {
+  "id": 1251,
+  "name": "Survivle",
+  "source": "",
+  "category": "Words",
+  "url": "https://lazyguyy.github.io/survivle/",
+  "tier": 2,
+  "pick": 450,
+  "look": {
+   "font": "Verdana, sans-serif",
+   "weight": 700,
+   "color": "#000000"
+  },
+  "icon": "https://lazyguyy.github.io/survivle/assets/fav/apple-touch-icon.png"
+ },
+ {
+  "id": 1252,
+  "name": "Swapple",
+  "source": "",
+  "category": "Words",
+  "url": "https://swapple.gg/",
+  "tier": 2,
+  "pick": 451,
+  "look": {
+   "font": "'Fredoka', sans-serif",
+   "weight": 600,
+   "color": "#B23A2F",
+   "lower": true
+  },
+  "icon": "https://swapple.gg/assets/icon.png"
+ },
+ {
+  "id": 1253,
+  "name": "Symble",
+  "source": "",
+  "category": "Logic",
+  "url": "https://www.symble.app/",
+  "tier": 2,
+  "pick": 452,
+  "look": {
+   "font": "'Roboto', sans-serif",
+   "weight": 700,
+   "color": "#FFFFFF",
+   "bg": "#121213",
+   "upper": true
+  },
+  "icon": "https://www.symble.app/assets/favicon.png"
+ },
+ {
+  "id": 1254,
+  "name": "Talldle",
+  "source": "",
+  "category": "Estimation",
+  "url": "https://www.talldle.com/",
+  "tier": 2,
+  "pick": 453,
+  "look": {
+   "font": "'Limelight', serif",
+   "weight": 400,
+   "color": "#F00D1E",
+   "bg": "#242424"
+  },
+  "icon": "https://www.talldle.com/favicon.ico"
+ },
+ {
+  "id": 1255,
+  "name": "Tally",
+  "source": "",
+  "category": "Logic",
+  "url": "https://tally-game.com/",
+  "tier": 2,
+  "pick": 454,
+  "look": {
+   "font": "Arial, Helvetica, sans-serif",
+   "weight": 700,
+   "color": "#E0E0E0",
+   "bg": "#2D2D2D"
+  },
+  "icon": "https://tally-game.com/Favicon.ico"
+ },
+ {
+  "id": 1256,
+  "name": "The Daily Burgle",
+  "source": "",
+  "category": "Words",
+  "url": "https://www.thedailyburgle.app/",
+  "tier": 2,
+  "pick": 455,
+  "look": {
+   "font": "'Oswald', sans-serif",
+   "weight": 700,
+   "color": "#3B3B3B",
+   "bg": "#FFFCF9",
+   "upper": true
+  },
+  "icon": "https://www.thedailyburgle.app/burgle-icon.svg"
+ }
+]

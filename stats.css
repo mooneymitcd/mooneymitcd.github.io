@@ -1,0 +1,52 @@
+/* Brain Bru (full version): the "see stats" link and the stats view */
+.see-stats {
+  position: absolute; right: 10px; bottom: 3px; z-index: 3; padding: 16px 10px 8px; /* click area reaches up into the sun's edge and sits above it; text stays put */
+  color: var(--date); font: 500 11.5px/1 "Libre Franklin", Helvetica, Arial, sans-serif;
+  text-transform: lowercase; text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px;
+}
+.see-stats:hover { opacity: .8; }
+body.in-stats .see-stats, body.in-stats #undo, body.in-stats #wand { visibility: hidden; }
+body.in-stats .slots, body.in-stats .more { display: none; }
+.stats { display: none; padding: 0 20px 8px; max-height: 300px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--faint) transparent; }
+body.in-stats .stats { display: block; }
+.st-sec + .st-sec { margin-top: 14px; }
+.st-h { margin: 0 0 2px; font: 600 11px/1.6 "Libre Franklin", sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.st-list { list-style: none; margin: 0; padding: 0; }
+.st-item { border-top: 1px solid var(--rule); }
+.st-item:last-child { border-bottom: 1px solid var(--rule); }
+.st-row { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 40px; padding: 0; text-align: left; color: var(--ink); }
+.st-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 15px; }
+.st-row:hover .st-name, .st-row[aria-expanded="true"] .st-name { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.st-num { font-size: 14px; font-weight: 600; color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.st-more { padding: 2px 0 12px; }
+.st-dl { display: grid; grid-template-columns: 1fr auto; gap: 5px 12px; margin: 0; font-size: 12.5px; }
+.st-dl dt { color: var(--muted); font-weight: 400; }
+.st-dl dd { margin: 0; color: var(--ink); font-weight: 500; text-align: right; font-variant-numeric: tabular-nums; }
+.st-dh { margin: 12px 0 5px; font: 600 10.5px/1.4 "Libre Franklin", sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.st-showmore { display: block; margin: 8px 0 0; font-size: 12px; }
+.st-lead { margin: 10px 0 12px; font-size: 14px; font-weight: 400; line-height: 1.45; color: var(--ink); }
+.st-btn { font: 600 14px "Libre Franklin", sans-serif; padding: 9px 16px; border-radius: 6px; background: var(--ink); color: var(--bg); }
+.st-since { margin: 10px 0 0; font-size: 11px; font-weight: 400; color: var(--muted); }
+.st-settings { display: flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 11px; color: var(--muted); }
+.st-link { font: 400 11px "Libre Franklin", sans-serif; color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+.st-link:hover { color: var(--ink); }
+
+/* 1.23.0: Today headline, score tiles, a page per game */
+.st-today { padding: 4px 0 10px; margin-bottom: 12px; border-bottom: 2px solid var(--ink); }
+.st-kicker { margin: 0; font-size: 11px; font-weight: 400; color: var(--muted); }
+.st-headline { margin: 3px 0 2px; font: 700 22px/1.15 "Arvo", Georgia, serif; color: var(--ink); }
+.st-deck { margin: 0; font-size: 12.5px; font-weight: 400; color: var(--ink); }
+.st-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 4px; }
+.st-tile { display: flex; flex-direction: column; align-items: flex-start; min-height: 68px; padding: 8px 10px 7px; border: 1px solid var(--rule); border-radius: 8px; text-align: left; color: var(--ink); transition: border-color .12s; }
+.st-tile:hover { border-color: var(--faint); }
+.st-tile .st-name { flex: none; max-width: 100%; font-size: 12px; font-weight: 500; }
+.st-big { margin-top: 5px; font: 700 19px/1.15 "Arvo", Georgia, serif; font-variant-numeric: tabular-nums; }
+.st-big.none { color: var(--faint); font-weight: 400; }
+.st-big.word { font: 500 14px/1.4 "Libre Franklin", sans-serif; }
+.st-sub { margin-top: 2px; font-size: 11px; font-weight: 400; color: var(--muted); }
+.st-pagehead { display: flex; align-items: center; gap: 4px; margin: 2px 0 10px; }
+.st-back { display: flex; padding: 5px; margin-left: -6px; color: var(--icon); border-radius: 4px; }
+.st-back:hover { color: var(--ink); }
+.st-back svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.st-title { margin: 0; font: 700 20px/1.15 "Arvo", Georgia, serif; color: var(--ink); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.st-page .st-more { padding: 0 0 6px; }

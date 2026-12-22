@@ -1,0 +1,86 @@
+/* brainbru.me: the extension's home and stats pages, sized for a full window. */
+html { zoom: 1; overflow-x: clip; }
+body { width: auto; min-height: 100vh; overflow-x: clip; }
+
+.banner { height: 176px; padding: 0 max(24px, calc(50% - 384px)) 24px; }
+.logo { font-size: 50px; -webkit-text-stroke-width: 3px; }
+.masthead { gap: 10px; }
+.date { font-size: 16px; }
+.sky { width: 190px; height: 190px; top: -76px; right: -76px; }
+.see-stats { right: max(14px, calc(50% - 392px)); bottom: 12px; font-size: 15px; padding: 16px 10px 10px; }
+
+main { width: min(816px, 100%); margin: 0 auto; padding: 0 0 12px; }
+.tools { padding: 14px 18px 6px 22px; }
+.tool svg { width: 20px; height: 20px; }
+.tool { padding: 8px; }
+
+.slots.grid { grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 26px 10px; padding: 10px 24px 12px; }
+.slots.grid.scroll, .slots.favs-list { max-height: none; overflow: visible; }
+.mk { width: 76px; height: 76px; border-radius: 19px; font-size: 27px; }
+.mk.small img { width: 44px; height: 44px; }
+.tn { font-size: 14px; }
+.grid .tl, .grid .add { gap: 9px; padding-top: 8px; }
+.grid .add .mk { font-size: 30px; }
+.grid .fav { left: calc(50% - 46px); }
+.grid .remove { right: calc(50% - 46px); }
+.grid .fav svg { width: 14px; height: 14px; }
+.grid .remove svg { width: 12px; height: 12px; }
+.grid .more { width: 76px; height: 76px; border-radius: 19px; }
+.grid .more svg { width: 22px; height: 22px; }
+
+.finder input { height: 40px; font-size: 20px; }
+.results button { font-size: 17px; padding: 10px 8px; }
+.results .meta { font-size: 13px; }
+.hint { font-size: 13px; }
+
+.pick { padding-top: 22px; gap: 12px; }
+.pick-label { font-size: 14px; }
+.pick a { font-size: 18px; }
+.pick a.chip { font-size: 16px; padding: 5px 10px 4px; }
+.pick a .tile { font-size: 15px; }
+
+/* Stats: same views, more room. */
+.stats { max-height: none; overflow: visible; padding: 4px 24px 12px; }
+.st-today { padding: 8px 0 14px; margin-bottom: 18px; }
+.st-kicker { font-size: 13px; }
+.st-headline { font-size: 34px; }
+.st-deck { font-size: 16px; }
+.st-h { font-size: 12px; }
+.st-tiles { grid-template-columns: repeat(auto-fill, minmax(176px, 1fr)); gap: 12px; }
+.st-tile { min-height: 92px; padding: 12px 14px 10px; border-radius: 10px; }
+.st-tile .st-name { font-size: 14px; }
+.st-big { font-size: 26px; }
+.st-big.word { font-size: 17px; }
+.st-sub { font-size: 13px; }
+.st-sec + .st-sec { margin-top: 24px; }
+.st-title { font-size: 30px; }
+.st-back svg { width: 20px; height: 20px; }
+.st-dl { font-size: 15px; gap: 8px 16px; max-width: 520px; }
+.st-dh { font-size: 12px; margin-top: 18px; }
+.st-lead { font-size: 17px; max-width: 520px; }
+.st-btn { display: inline-block; font-size: 16px; padding: 11px 20px; text-decoration: none; }
+.st-since, .st-settings, .st-link { font-size: 13px; }
+.st-showmore { font-size: 14px; }
+
+.foot { font-size: 12px; padding: 28px 20px 20px; gap: 8px; }
+.bar { font-size: 14px; }
+.coffee svg { width: 18px; height: 18px; }
+.coffee::after { font-size: 12px; }
+
+@media (max-width: 560px) {
+  .banner { height: 132px; padding: 0 20px 16px; }
+  .logo { font-size: 38px; -webkit-text-stroke-width: 2.5px; }
+  .date { font-size: 14px; }
+  .sky { width: 150px; height: 150px; top: -60px; right: -60px; }
+  .see-stats { right: 8px; bottom: 6px; font-size: 13px; }
+  .slots.grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 4px; padding: 8px 12px 10px; }
+  .mk { width: 62px; height: 62px; border-radius: 16px; font-size: 22px; }
+  .mk.small img { width: 36px; height: 36px; }
+  .tn { font-size: 12px; }
+  .grid .fav { left: calc(50% - 38px); }
+  .grid .remove { right: calc(50% - 38px); }
+  .grid .more { width: 62px; height: 62px; }
+  .stats { padding: 4px 16px 12px; }
+  .st-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st-headline { font-size: 28px; }
+}

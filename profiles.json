@@ -1,0 +1,3736 @@
+{
+"1": {
+"name": "Wordle",
+"src": "checked",
+"sample": "Wordle 1,234 3/6\nStatistics\n167\nPlayed\n97\nWin %\n12\nCurrent\nStreak\n61\nMax\nStreak\nGuess Distribution\nSkill\n92\nNYT average 88\nLuck\n41\nNYT average 55\nSteps\n3\nNYT average 3.9",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"extras": [
+"vs"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "published",
+"seen": "stats panel",
+"head": "guess distribution"
+},
+{
+"id": "vs",
+"type": "rank",
+"label": "You vs average",
+"src": "published",
+"seen": "result screen"
+}
+],
+"num": "wordle\\s+([\\d,]{3,6})"
+},
+"2": {
+"name": "Connections",
+"src": "checked",
+"sample": "Connections\nPuzzle #567\n🟦🟩🟦🟦\n🟨🟨🟨🟨\n🟩🟩🟩🟩\n🟦🟦🟦🟦\n🟪🟪🟪🟪\nStatistics\n88\nCompleted\n96\nWin %\n12\nCurrent Streak\n40\nMax Streak\nSkill\n88\nNYT average 71\nUniqueness\n34\nNYT average 50",
+"family": "mistakes",
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"extras": [
+"vs"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Mistakes",
+"how": "score",
+"lo": 0,
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4"
+],
+"src": "published",
+"seen": "stats panel",
+"head": "mistake (?:distribution|histogram)"
+},
+{
+"id": "pp",
+"type": "rec",
+"label": "Perfect puzzles",
+"src": "published",
+"seen": "stats panel",
+"panel": "perfect puzzles",
+"count": {
+"score": 0
+}
+},
+{
+"id": "vs",
+"type": "rank",
+"label": "You vs average",
+"src": "published",
+"seen": "result screen"
+}
+],
+"num": "puzzle\\s*#\\s*(\\d+)"
+},
+"3": {
+"name": "Strands",
+"src": "checked",
+"sample": "Strands #345\n“Fly me to the moon”\n💡🔵🔵🟡\n🔵🔵🔵\nStatistics\n88\nCompleted\n96\nSolve %\n12\nCurrent Streak\n40\nMax Streak",
+"family": "hints",
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "sf",
+"type": "rec",
+"label": "Spangram first",
+"src": "published",
+"seen": "stats panel",
+"panel": "spangram first"
+},
+{
+"id": "nh",
+"type": "rec",
+"label": "Solved without hints",
+"src": "published",
+"seen": "stats panel",
+"panel": "solved without hints",
+"count": {
+"score": 0
+}
+}
+],
+"num": "strands\\s*#\\s*(\\d+)"
+},
+"4": {
+"name": "The Mini",
+"src": "checked",
+"sample": "Congratulations! You solved The Mini in 0:42",
+"family": "time",
+"better": "low"
+},
+"5": {
+"name": "MapTap",
+"src": "checked",
+"sample": "MdogMV\n🔥 48-day streak\nAvg 900\n75\nTOTAL GAMES\n48\nCURRENT STREAK\n900\nAVERAGE SCORE\n985\nBEST SCORE\n700\nELO · TOURIST\n22\nEXPLORER LEVEL\nTODAY\nYou did better than\n93%\nof players today!\nAvg 793\nScore 940    ~#10,137 of 156,426 players",
+"family": "points",
+"better": "high",
+"site": true,
+"pct": "players today",
+"panel": [
+"avg",
+"best",
+"current",
+"played"
+],
+"extras": [
+"elo",
+"level",
+"vs",
+"rank"
+],
+"metrics": [
+{
+"id": "q",
+"type": "round",
+"label": "Rounds",
+"labels": [
+"Round 1",
+"Round 2",
+"Round 3",
+"Round 4",
+"Round 5"
+],
+"src": "published",
+"seen": "share text",
+"line": "maptap\\.gg[^\\n]*\\n([^\\n]+)\\n\\s*final score"
+},
+{
+"id": "elo",
+"type": "life",
+"label": "Elo",
+"src": "published",
+"seen": "profile page"
+},
+{
+"id": "lv",
+"type": "life",
+"label": "Explorer level",
+"src": "published",
+"seen": "profile page"
+},
+{
+"id": "bd",
+"type": "coll",
+"label": "Badges",
+"src": "published",
+"seen": "badges page",
+"panel": "badges"
+},
+{
+"id": "pct",
+"type": "rank",
+"label": "Percentile · players today",
+"src": "published",
+"seen": "result screen"
+},
+{
+"id": "lb",
+"type": "rank",
+"label": "Leaderboard place",
+"src": "published",
+"seen": "leaderboard"
+},
+{
+"id": "vs",
+"type": "rank",
+"label": "You vs average",
+"src": "published",
+"seen": "result screen"
+}
+]
+},
+"6": {
+"name": "Krillion",
+"src": "checked",
+"sample": "Daily dive #142\n346 pts\n3,460 m\nSTREAK 12 · PLAYED 48 · AVG 346 · BEST 495",
+"family": "points",
+"better": "high",
+"max": 700,
+"site": true,
+"panel": [
+"avg",
+"best",
+"current",
+"played"
+],
+"metrics": [
+{
+"id": "k",
+"type": "dist",
+"label": "Catches",
+"how": "count",
+"buckets": [
+"Plankton",
+"Too Clever",
+"Schooler",
+"Rare",
+"Deep Cut",
+"One in a Krillion"
+],
+"src": "published",
+"seen": "result screen"
+},
+{
+"id": "q",
+"type": "round",
+"label": "Prompts",
+"labels": [
+"Prompt 1",
+"Prompt 2",
+"Prompt 3",
+"Prompt 4",
+"Prompt 5",
+"Prompt 6",
+"Prompt 7"
+],
+"src": "assumed",
+"seen": "result screen",
+"re": "(?:plankton|too clever|schooler|rare|deep cut|one in a krillion)\\s*[·:+]?\\s*\\+?(\\d{1,3})\\b"
+}
+],
+"num": "dive\\s*#\\s*(\\d+)"
+},
+"7": {
+"name": "1 to 100",
+"src": "checked",
+"sample": "Your score\n8\nLower is better.\nGLOBAL RANK TODAY\n#8\nYour stats\nGames played\n31\nAverage\n14.2\nBest\n3\nToday's Questions\nGuess\nAnswer\nScore\n1\nBig Bird\n8\n8\n0\n2\nBowling spare\n17\n17\n0\n3\nWingstop\n8\n12\n4\n4\nI-95\n12\n15\n3\n5\nMonopoly Chance\n2\n3\n1\nGlobal Leaderboard\n(43 today) (71,181 all time)",
+"family": "points",
+"better": "low",
+"site": true,
+"pct": "players today",
+"panel": [
+"avg",
+"best",
+"played"
+],
+"extras": [
+"q",
+"rank"
+],
+"metrics": [
+{
+"id": "q",
+"type": "round",
+"label": "By question",
+"labels": [
+"Question 1",
+"Question 2",
+"Question 3",
+"Question 4",
+"Question 5"
+],
+"src": "published",
+"seen": "result screen"
+},
+{
+"id": "pct",
+"type": "rank",
+"label": "Percentile · players today",
+"src": "published",
+"seen": "result screen"
+},
+{
+"id": "lb",
+"type": "rank",
+"label": "Leaderboard place",
+"src": "published",
+"seen": "leaderboard"
+},
+{
+"id": "all",
+"type": "rank",
+"label": "All-time place",
+"src": "published",
+"seen": "leaderboard"
+}
+]
+},
+"8": {
+"name": "Spelling Bee",
+"src": "assumed",
+"sample": "Spelling Bee\nYour rank: Genius\n182 points\nYou have found 41 words",
+"family": "points",
+"better": "high",
+"re": "(\\d[\\d,]*)\\s+points",
+"metrics": [
+{
+"id": "r",
+"type": "dist",
+"label": "Rank reached",
+"how": "word",
+"buckets": [
+"Beginner",
+"Good Start",
+"Moving Up",
+"Good",
+"Solid",
+"Nice",
+"Great",
+"Amazing",
+"Genius",
+"Queen Bee"
+],
+"src": "published",
+"seen": "result screen",
+"re": "(?:rank|you(?:\\u2019|\\')?re at)[:\\s]{0,3}(queen bee|genius|amazing|great|nice|solid|good start|moving up|good|beginner)\\b"
+},
+{
+"id": "gn",
+"type": "rec",
+"label": "Genius",
+"src": "published",
+"seen": "stats panel",
+"panel": "(?:times )?(?:reached )?genius",
+"count": {
+"bucket": [
+"r",
+8,
+9
+]
+}
+},
+{
+"id": "qb",
+"type": "rec",
+"label": "Queen Bee",
+"src": "published",
+"seen": "badges page",
+"panel": "queen bee",
+"count": {
+"bucket": [
+"r",
+9,
+9
+]
+}
+},
+{
+"id": "hr",
+"type": "rec",
+"label": "Highest rank",
+"src": "published",
+"seen": "stats panel",
+"panel": "highest rank",
+"text": true
+},
+{
+"id": "lw",
+"type": "rec",
+"label": "Longest word",
+"src": "published",
+"seen": "stats panel",
+"panel": "longest word",
+"text": true
+},
+{
+"id": "wf",
+"type": "life",
+"label": "Words found",
+"src": "published",
+"seen": "stats panel",
+"panel": "words found"
+},
+{
+"id": "pg",
+"type": "life",
+"label": "Pangrams found",
+"src": "published",
+"seen": "stats panel",
+"panel": "pangrams(?: found)?"
+},
+{
+"id": "bd",
+"type": "coll",
+"label": "Badges",
+"src": "published",
+"seen": "badges page",
+"panel": "badges"
+}
+]
+},
+"9": {
+"name": "Worldle",
+"src": "checked",
+"sample": "#Worldle #1650 (29.07.2026) 3/6 (100%)\n🔥 Current Win Streak: 12 days\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "published",
+"seen": "stats panel",
+"head": "guess distribution"
+}
+],
+"num": "#worldle\\s*#(\\d+)"
+},
+"10": {
+"name": "Globle",
+"src": "assumed",
+"sample": "I guessed today's Globle in 5 tries\nGames won\n61\nCurrent streak\n12\nMax streak\n30\nAvg. guesses\n6.2",
+"family": "guesses",
+"better": "low",
+"panel": [
+"avg",
+"current",
+"max",
+"won"
+],
+"metrics": [
+{
+"id": "won",
+"type": "life",
+"label": "Games won",
+"src": "assumed",
+"seen": "stats panel",
+"panel": "games won"
+}
+]
+},
+"11": {
+"name": "Pips",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Pips in 4:12",
+"family": "time",
+"better": "low",
+"metrics": [
+{
+"id": "q",
+"type": "round",
+"label": "Puzzles",
+"labels": [
+"Easy",
+"Medium",
+"Hard"
+],
+"src": "assumed",
+"seen": "result screen",
+"time": true,
+"re": "(?:easy|medium|hard)[^\\d\\n]{0,12}(\\d{1,2}:\\d{2})"
+}
+]
+},
+"12": {
+"name": "Queens",
+"src": "checked",
+"sample": "You solved it in 1:24\nSmarter than 72% of CEOs\n12 day streak",
+"family": "time",
+"better": "low",
+"site": true,
+"pct": "CEOs",
+"panel": [
+"current"
+],
+"metrics": [
+{
+"id": "ceo",
+"type": "rank",
+"label": "Smarter than CEOs",
+"src": "published",
+"seen": "result screen"
+}
+]
+},
+"13": {
+"name": "Tango",
+"src": "checked",
+"sample": "You solved it in 0:58\nSmarter than 64% of CEOs\n12 day streak",
+"family": "time",
+"better": "low",
+"site": true,
+"pct": "CEOs",
+"panel": [
+"current"
+],
+"metrics": [
+{
+"id": "ceo",
+"type": "rank",
+"label": "Smarter than CEOs",
+"src": "published",
+"seen": "result screen"
+}
+]
+},
+"14": {
+"name": "Zip",
+"src": "checked",
+"sample": "You solved it in 0:31\nSmarter than 81% of CEOs\n12 day streak",
+"family": "time",
+"better": "low",
+"site": true,
+"pct": "CEOs",
+"panel": [
+"current"
+],
+"metrics": [
+{
+"id": "ceo",
+"type": "rank",
+"label": "Smarter than CEOs",
+"src": "published",
+"seen": "result screen"
+}
+]
+},
+"15": {
+"name": "The Crossword",
+"src": "assumed",
+"sample": "Congratulations! You solved today's The Crossword in 4:12",
+"family": "time",
+"better": "low"
+},
+"16": {
+"name": "Letter Boxed",
+"src": "assumed",
+"sample": "Letter Boxed\nSolved in 3 words!\nNYT solution: 2 words",
+"family": "words",
+"better": "low",
+"re": "solved\\s+in\\s+(\\d+)\\s+words?"
+},
+"17": {
+"name": "TimeGuessr",
+"src": "checked",
+"sample": "TimeGuessr #512 44,231/50,000",
+"family": "outof",
+"better": "high",
+"max": 50000,
+"site": true,
+"metrics": [
+{
+"id": "q",
+"type": "round",
+"label": "Rounds",
+"labels": [
+"Round 1",
+"Round 2",
+"Round 3",
+"Round 4",
+"Round 5"
+],
+"src": "published",
+"seen": "result screen",
+"re": "([\\d,]{1,6})\\s*/\\s*10,?000\\b"
+}
+],
+"num": "timeguessr\\s*#(\\d+)"
+},
+"18": {
+"name": "Clues By Sam",
+"src": "checked",
+"sample": "I solved the daily #CluesBySam, May 26th 2026 (Medium), in 02:01",
+"family": "time",
+"better": "low",
+"site": true
+},
+"19": {
+"name": "Catfishing",
+"src": "checked",
+"sample": "#775 - 7/10\n🐟🐱🐟🐱🐱",
+"family": "outof",
+"better": "high",
+"max": 10,
+"site": true,
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Scores",
+"how": "score",
+"lo": 0,
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10"
+],
+"src": "published",
+"seen": "result screen"
+}
+],
+"num": "^#(\\d+)\\s*-"
+},
+"20": {
+"name": "Waffle",
+"src": "checked",
+"sample": "#waffle1632 5/5\n🔥 streak: 547\n👑 #waffleroyalty",
+"family": "stars",
+"better": "high",
+"site": true,
+"panel": [
+"current"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Stars",
+"how": "score",
+"lo": 0,
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"src": "assumed",
+"seen": "stats panel",
+"head": "stars"
+}
+]
+},
+"21": {
+"name": "Quordle",
+"src": "checked",
+"sample": "Daily Quordle 1234\n4️⃣6️⃣\n7️⃣5️⃣\nm-w.com/games/quordle/",
+"family": "keycaps",
+"better": "low",
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Win distribution",
+"how": "roundsMax",
+"lo": 4,
+"buckets": [
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"X"
+],
+"src": "published",
+"seen": "stats panel",
+"head": "win distribution"
+},
+{
+"id": "q",
+"type": "round",
+"label": "Boards",
+"labels": [
+"Board 1",
+"Board 2",
+"Board 3",
+"Board 4"
+],
+"src": "published",
+"seen": "share text",
+"how": "keycaps"
+},
+{
+"id": "ac",
+"type": "coll",
+"label": "Achievements",
+"src": "published",
+"seen": "badges page",
+"panel": "achievements"
+}
+],
+"num": "daily quordle\\s*#?(\\d+)"
+},
+"22": {
+"name": "Octordle",
+"src": "checked",
+"sample": "Daily Octordle #1234\n8️⃣4️⃣\n🔟6️⃣\n9️⃣5️⃣\n7️⃣🕛\nScore: 60",
+"family": "points",
+"better": "low",
+"re": "score:\\s*(\\d+)",
+"metrics": [
+{
+"id": "q",
+"type": "round",
+"label": "Boards",
+"labels": [
+"Board 1",
+"Board 2",
+"Board 3",
+"Board 4",
+"Board 5",
+"Board 6",
+"Board 7",
+"Board 8"
+],
+"src": "published",
+"seen": "share text",
+"how": "keycaps"
+}
+],
+"num": "daily octordle\\s*#?(\\d+)"
+},
+"23": {
+"name": "Tiles",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Tiles in 4:12",
+"family": "time",
+"better": "low"
+},
+"24": {
+"name": "Sudoku",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Sudoku in 4:12",
+"family": "time",
+"better": "low"
+},
+"25": {
+"name": "Bracket City",
+"src": "assumed",
+"sample": "Bracket City\nI solved today's puzzle!\nScore: 85",
+"family": "points",
+"better": "high",
+"metrics": [
+{
+"id": "km",
+"type": "rec",
+"label": "Kingmaker",
+"src": "published",
+"seen": "result screen",
+"count": {
+"word": "kingmaker"
+}
+}
+]
+},
+"26": {
+"name": "Contexto",
+"src": "checked",
+"sample": "I played contexto.me #1234 and got it in 25 guesses.",
+"family": "guesses",
+"better": "low"
+},
+"27": {
+"name": "Semantle",
+"src": "checked",
+"sample": "I solved Semantle #93 in 43 guesses. My first guess had a similarity of 3.77.",
+"family": "guesses",
+"better": "low"
+},
+"28": {
+"name": "Nerdle",
+"src": "checked",
+"sample": "nerdlegame 57 4/6\n⬛🟪🟩🟪⬛🟩⬛⬛\n🟩🟩🟩🟩🟩🟩🟩🟩\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "published",
+"seen": "stats panel",
+"head": "guess distribution"
+}
+],
+"num": "nerdlegame\\s+(\\d+)"
+},
+"29": {
+"name": "Framed",
+"src": "checked",
+"sample": "Framed #1380\n🎥 🟥 🟥 🟩 ⬛ ⬛ ⬛\nhttps://framed.wtf",
+"family": "firstgreen",
+"max": 6,
+"better": "low",
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "published",
+"seen": "share text"
+}
+],
+"num": "framed\\s*#(\\d+)"
+},
+"30": {
+"name": "Bandle",
+"src": "assumed",
+"sample": "Bandle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"31": {
+"name": "Tradle",
+"src": "assumed",
+"sample": "Tradle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"32": {
+"name": "Travle",
+"src": "assumed",
+"sample": "#travle #1234 +2\n✅✅🟧✅",
+"family": "extra",
+"better": "low",
+"re": "#travle\\s+#?\\d+\\s+\\+(\\d+)"
+},
+"33": {
+"name": "Pinpoint",
+"src": "assumed",
+"sample": "Pinpoint #123 | 2 guesses\n📌 ⬜ ⬜ ⬜ ⬜",
+"family": "guesses",
+"better": "low",
+"re": "\\|\\s*(\\d+)\\s+guess(?:es)?",
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"X"
+],
+"src": "published",
+"seen": "result screen"
+}
+]
+},
+"34": {
+"name": "Crossclimb",
+"src": "checked",
+"sample": "You solved it in 1:47\nSmarter than 58% of CEOs",
+"family": "time",
+"better": "low",
+"site": true,
+"pct": "CEOs",
+"metrics": [
+{
+"id": "ceo",
+"type": "rank",
+"label": "Smarter than CEOs",
+"src": "published",
+"seen": "result screen"
+}
+]
+},
+"35": {
+"name": "Mini Sudoku",
+"src": "checked",
+"sample": "You solved it in 1:05\nSmarter than 70% of CEOs",
+"family": "time",
+"better": "low",
+"site": true,
+"pct": "CEOs",
+"metrics": [
+{
+"id": "ceo",
+"type": "rank",
+"label": "Smarter than CEOs",
+"src": "published",
+"seen": "result screen"
+}
+]
+},
+"36": {
+"name": "Box Office Game",
+"src": "assumed",
+"sample": "🎬 Box Office Game\nScore: 1,240",
+"family": "points",
+"better": "high"
+},
+"37": {
+"name": "Actorle",
+"src": "assumed",
+"sample": "Actorle #1234 3/8\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 8,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"38": {
+"name": "Guess The Game",
+"src": "assumed",
+"sample": "Guess The Game #1234\n🟥 🟥 🟩 ⬛ ⬛ ⬛",
+"family": "firstgreen",
+"max": 6,
+"better": "low",
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "share text"
+}
+]
+},
+"39": {
+"name": "Poeltl",
+"src": "assumed",
+"sample": "Poeltl #1234 3/8\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 8,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"40": {
+"name": "Immaculate Grid Baseball",
+"src": "checked",
+"sample": "Immaculate Grid 504 9/9:\nRarity: 150",
+"family": "rarity",
+"better": "low",
+"site": true,
+"metrics": [
+{
+"id": "c",
+"type": "dist",
+"label": "Correct",
+"how": "re",
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9"
+],
+"re": "\\b([0-9])\\s*/\\s*9\\b",
+"src": "published",
+"seen": "share text"
+}
+]
+},
+"41": {
+"name": "WhenTaken",
+"src": "assumed",
+"sample": "WhenTaken #123\nTotal score: 812/1000",
+"family": "outof",
+"better": "high",
+"max": 1000
+},
+"42": {
+"name": "Murdle",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Murdle in 4:12",
+"family": "time",
+"better": "low"
+},
+"43": {
+"name": "Daily Akari",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Daily Akari in 4:12",
+"family": "time",
+"better": "low"
+},
+"44": {
+"name": "Squaredle",
+"src": "checked",
+"sample": "I played https://squaredle.com 06/23: 34/34 words (+9 bonus words) In the top 3% by bonus words Solve streak: 101",
+"family": "words",
+"better": "high",
+"site": true,
+"pct": "bonus words",
+"panel": [
+"current"
+],
+"metrics": [
+{
+"id": "pa",
+"type": "rec",
+"label": "Perfect accuracy",
+"src": "published",
+"seen": "share text",
+"count": {
+"word": "perfect accuracy"
+}
+},
+{
+"id": "pct",
+"type": "rank",
+"label": "Percentile · bonus words",
+"src": "published",
+"seen": "result screen"
+}
+]
+},
+"45": {
+"name": "Wordiply",
+"src": "assumed",
+"sample": "Wordiply #123\nYour longest word was 78% of the longest possible",
+"family": "percent",
+"better": "high",
+"re": "(\\d{1,3})\\s*%\\s+of\\s+the\\s+longest"
+},
+"46": {
+"name": "Weaver",
+"src": "assumed",
+"sample": "Weaver 1234\nSolved in 5 moves (par 4)",
+"family": "moves",
+"better": "low",
+"re": "in\\s+(\\d+)\\s+moves"
+},
+"47": {
+"name": "Blossom",
+"src": "assumed",
+"sample": "Blossom 1234\nTotal score: 312 points",
+"family": "points",
+"better": "high",
+"re": "total\\s+score:?\\s*([\\d,]+)"
+},
+"48": {
+"name": "Tightrope",
+"src": "checked",
+"sample": "T I G H T R O P E\nMy Score: 2190",
+"family": "points",
+"better": "high",
+"site": true
+},
+"49": {
+"name": "Thrice",
+"src": "checked",
+"sample": "Thrice Game #310 → 12 points!",
+"family": "outof",
+"better": "high",
+"max": 15,
+"site": true,
+"num": "thrice game\\s*#(\\d+)"
+},
+"50": {
+"name": "Costcodle",
+"src": "assumed",
+"sample": "Costcodle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"51": {
+"name": "Metazooa",
+"src": "assumed",
+"sample": "Metazooa #123\nI figured out the animal in 6 guesses!",
+"family": "guesses",
+"better": "low"
+},
+"52": {
+"name": "Daily SET Puzzle",
+"src": "assumed",
+"sample": "Daily SET Puzzle\nYou found all 6 Sets in 1:12",
+"family": "time",
+"better": "low"
+},
+"53": {
+"name": "Absurdle",
+"src": "assumed",
+"sample": "Absurdle\nSolved in 5 guesses",
+"family": "guesses",
+"better": "low"
+},
+"54": {
+"name": "Dordle",
+"src": "checked",
+"sample": "Daily Dordle #0130 5&7/7\nzaratustra.itch.io/dordle",
+"family": "dordle",
+"better": "low",
+"metrics": [
+{
+"id": "q",
+"type": "round",
+"label": "Boards",
+"labels": [
+"Board 1",
+"Board 2"
+],
+"src": "published",
+"seen": "share text",
+"re": "(\\d+|X)\\s*&\\s*(\\d+|X)\\s*/\\s*7",
+"pair": true
+}
+],
+"num": "daily dordle\\s*#?(\\d+)"
+},
+"55": {
+"name": "Mathler",
+"src": "assumed",
+"sample": "Mathler #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"56": {
+"name": "Redactle",
+"src": "checked",
+"sample": "I solved today's Redactle (#44) in 27 guesses with an accuracy of 59.26%.\nGlobal Median: 24.00 Guesses; 73.08% Accuracy\nGlobal Average: 43.72 Guesses; 73.51% Accuracy",
+"family": "guesses",
+"better": "low",
+"site": true,
+"extras": [
+"vs"
+],
+"metrics": [
+{
+"id": "vs",
+"type": "rank",
+"label": "You vs average",
+"src": "published",
+"seen": "result screen"
+}
+]
+},
+"57": {
+"name": "Quick Crossword",
+"src": "assumed",
+"sample": "Quick crossword No 17,123\nCheck all\nReveal all",
+"family": "none"
+},
+"58": {
+"name": "Cryptic Crossword",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Cryptic Crossword in 4:12",
+"family": "time",
+"better": "low"
+},
+"59": {
+"name": "Crossword",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Crossword in 4:12",
+"family": "time",
+"better": "low"
+},
+"60": {
+"name": "GeoGuessr",
+"src": "assumed",
+"sample": "GeoGuessr Daily Challenge\nTotal score\n21,350\npoints",
+"family": "points",
+"better": "high",
+"metrics": [
+{
+"id": "q",
+"type": "round",
+"label": "Rounds",
+"labels": [
+"Round 1",
+"Round 2",
+"Round 3",
+"Round 4",
+"Round 5"
+],
+"src": "assumed",
+"seen": "result screen",
+"re": "round\\s*\\d\\D{0,12}?([\\d,]{1,5})\\s*(?:pts|points)\\b"
+}
+]
+},
+"61": {
+"name": "PuzzGrid",
+"src": "assumed",
+"sample": "PuzzGrid #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"62": {
+"name": "Codenames Daily",
+"src": "assumed",
+"sample": "Codenames Daily #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"63": {
+"name": "Conexo",
+"src": "assumed",
+"sample": "Conexo #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"64": {
+"name": "Fluxis",
+"src": "assumed",
+"sample": "Fluxis #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"65": {
+"name": "Hello Wordl",
+"src": "assumed",
+"sample": "Hello Wordl #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"66": {
+"name": "Keyword",
+"src": "assumed",
+"sample": "Keyword #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"67": {
+"name": "Crossword",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Crossword in 4:12",
+"family": "time",
+"better": "low"
+},
+"68": {
+"name": "Mini Crossword",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Mini Crossword in 4:12",
+"family": "time",
+"better": "low"
+},
+"69": {
+"name": "Wordflower",
+"src": "assumed",
+"sample": "Wordflower #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"70": {
+"name": "Mini Crossword",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Mini Crossword in 4:12",
+"family": "time",
+"better": "low"
+},
+"71": {
+"name": "Minute Cryptic",
+"src": "assumed",
+"sample": "Minute Cryptic #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"72": {
+"name": "PlusWord",
+"src": "assumed",
+"sample": "Congratulations! You solved today's PlusWord in 4:12",
+"family": "time",
+"better": "low"
+},
+"73": {
+"name": "Pimantle",
+"src": "assumed",
+"sample": "I solved Pimantle #1234 in 12 guesses",
+"family": "guesses",
+"better": "low"
+},
+"74": {
+"name": "Bongo",
+"src": "assumed",
+"sample": "Bongo #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"75": {
+"name": "Crossword",
+"src": "assumed",
+"sample": "Crossword #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"76": {
+"name": "Spelltower",
+"src": "assumed",
+"sample": "Spelltower #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"77": {
+"name": "Typeshift",
+"src": "assumed",
+"sample": "Typeshift #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"78": {
+"name": "Raddle",
+"src": "assumed",
+"sample": "I solved Raddle #1234 in 12 guesses",
+"family": "guesses",
+"better": "low"
+},
+"79": {
+"name": "Stacks",
+"src": "assumed",
+"sample": "Stacks #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"80": {
+"name": "Crossword",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Crossword in 4:12",
+"family": "time",
+"better": "low"
+},
+"81": {
+"name": "Wridges",
+"src": "assumed",
+"sample": "I solved Wridges #1234 in 12 guesses",
+"family": "guesses",
+"better": "low"
+},
+"82": {
+"name": "Jumble Daily",
+"src": "assumed",
+"sample": "Jumble Daily #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"83": {
+"name": "7 Little Words",
+"src": "assumed",
+"sample": "7 Little Words #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"84": {
+"name": "Word Ladder",
+"src": "assumed",
+"sample": "I solved Word Ladder #1234 in 12 guesses",
+"family": "guesses",
+"better": "low"
+},
+"85": {
+"name": "Duotrigordle",
+"src": "assumed",
+"sample": "Daily Duotrigordle #123\nGuesses: 36/37",
+"family": "outof",
+"better": "low",
+"re": "guesses:?\\s*(\\d+)\\s*/\\s*37",
+"max": 37
+},
+"86": {
+"name": "Daily Puzzle",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Daily Puzzle in 4:12",
+"family": "time",
+"better": "low"
+},
+"87": {
+"name": "Calcle",
+"src": "assumed",
+"sample": "I solved Calcle #1234 in 12 guesses",
+"family": "guesses",
+"better": "low"
+},
+"88": {
+"name": "Summle",
+"src": "assumed",
+"sample": "I solved Summle #1234 in 12 guesses",
+"family": "guesses",
+"better": "low"
+},
+"89": {
+"name": "Sumplete",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Sumplete in 4:12",
+"family": "time",
+"better": "low"
+},
+"90": {
+"name": "Fields",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Fields in 4:12",
+"family": "time",
+"better": "low"
+},
+"91": {
+"name": "Stars",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Stars in 4:12",
+"family": "time",
+"better": "low"
+},
+"92": {
+"name": "Figure",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Figure in 4:12",
+"family": "time",
+"better": "low"
+},
+"93": {
+"name": "Sudoku",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Sudoku in 4:12",
+"family": "time",
+"better": "low"
+},
+"94": {
+"name": "Zebra Puzzles",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Zebra Puzzles in 4:12",
+"family": "time",
+"better": "low"
+},
+"95": {
+"name": "Equations",
+"src": "assumed",
+"sample": "Equations #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"96": {
+"name": "Shikaku of the day",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Shikaku of the day in 4:12",
+"family": "time",
+"better": "low"
+},
+"97": {
+"name": "Noggle",
+"src": "assumed",
+"sample": "Noggle #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"98": {
+"name": "Padlock",
+"src": "assumed",
+"sample": "Padlock #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"99": {
+"name": "Memoku",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Memoku in 4:12",
+"family": "time",
+"better": "low"
+},
+"100": {
+"name": "Globle Capitals",
+"src": "assumed",
+"sample": "Globle Capitals #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"101": {
+"name": "Countryle",
+"src": "assumed",
+"sample": "I guessed today's Countryle in 5 tries",
+"family": "guesses",
+"better": "low"
+},
+"102": {
+"name": "Flagle",
+"src": "assumed",
+"sample": "Flagle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"103": {
+"name": "GeoGrid",
+"src": "assumed",
+"sample": "GeoGrid #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"104": {
+"name": "Statele",
+"src": "assumed",
+"sample": "Statele #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"105": {
+"name": "WhereTaken",
+"src": "assumed",
+"sample": "WhereTaken #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"106": {
+"name": "WhereTaken USA",
+"src": "assumed",
+"sample": "WhereTaken USA #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"107": {
+"name": "Satle",
+"src": "assumed",
+"sample": "Satle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"108": {
+"name": "Mapster",
+"src": "assumed",
+"sample": "Mapster #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"109": {
+"name": "Juxtastat",
+"src": "assumed",
+"sample": "Juxtastat 512 3/5\nYou did better than 64% of players today",
+"family": "outof",
+"better": "high",
+"max": 5,
+"pct": "players",
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Scores",
+"how": "score",
+"lo": 0,
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"src": "assumed",
+"seen": "result screen"
+},
+{
+"id": "pct",
+"type": "rank",
+"label": "Percentile · players",
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"110": {
+"name": "GeoConnections",
+"src": "assumed",
+"sample": "GeoConnections #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"111": {
+"name": "Flagdoku",
+"src": "assumed",
+"sample": "Flagdoku #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"112": {
+"name": "Locatle",
+"src": "assumed",
+"sample": "Locatle #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"113": {
+"name": "Daily Dozen Trivia",
+"src": "assumed",
+"sample": "Daily Dozen Trivia #123\nScore: 9/12\nAverage score today: 7.2",
+"family": "outof",
+"better": "high",
+"max": 12,
+"extras": [
+"vs"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Scores",
+"how": "score",
+"lo": 0,
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12"
+],
+"src": "assumed",
+"seen": "result screen"
+},
+{
+"id": "vs",
+"type": "rank",
+"label": "You vs average",
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"114": {
+"name": "Factle",
+"src": "assumed",
+"sample": "Factle #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"115": {
+"name": "List Them All!",
+"src": "assumed",
+"sample": "List Them All! #1234\n81/100",
+"family": "outof",
+"max": 100,
+"better": "high"
+},
+"116": {
+"name": "On the Record",
+"src": "assumed",
+"sample": "On the Record #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"117": {
+"name": "Top 5",
+"src": "assumed",
+"sample": "Top 5 #1234\n5/5",
+"family": "outof",
+"max": 5,
+"better": "high",
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Scores",
+"how": "score",
+"lo": 0,
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"118": {
+"name": "The Wiki Game Daily",
+"src": "assumed",
+"sample": "I solved The Wiki Game Daily #1234 in 12 guesses",
+"family": "guesses",
+"better": "low"
+},
+"119": {
+"name": "Jeopardy 6",
+"src": "assumed",
+"sample": "Jeopardy 6\nYou scored $4,200",
+"family": "money",
+"better": "high",
+"re": "\\$\\s*([\\d,]+)"
+},
+"120": {
+"name": "Trivial Pursuit Daily",
+"src": "assumed",
+"sample": "Trivial Pursuit Daily #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"121": {
+"name": "Rankle",
+"src": "assumed",
+"sample": "Rankle #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"122": {
+"name": "GuessTen",
+"src": "assumed",
+"sample": "GuessTen #1234\n7/10",
+"family": "outof",
+"max": 10,
+"better": "high",
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Scores",
+"how": "score",
+"lo": 0,
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"123": {
+"name": "Daily Tens",
+"src": "assumed",
+"sample": "Daily Tens #1234\n7/10",
+"family": "outof",
+"max": 10,
+"better": "high",
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Scores",
+"how": "score",
+"lo": 0,
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"124": {
+"name": "Daily Fact or Fiction",
+"src": "assumed",
+"sample": "Daily Fact or Fiction #1234\n7/10",
+"family": "outof",
+"max": 10,
+"better": "high",
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Scores",
+"how": "score",
+"lo": 0,
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"125": {
+"name": "Chronle",
+"src": "assumed",
+"sample": "Chronle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"126": {
+"name": "Chronophoto",
+"src": "assumed",
+"sample": "Chronophoto #1234\n3870/5,000",
+"family": "outof",
+"max": 5000,
+"better": "high"
+},
+"127": {
+"name": "TimeLine Game",
+"src": "assumed",
+"sample": "TimeLine Game #1234\n3870/5,000",
+"family": "outof",
+"max": 5000,
+"better": "high"
+},
+"128": {
+"name": "Timdle",
+"src": "assumed",
+"sample": "Timdle #1234 3/5\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 5,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"129": {
+"name": "Yeardle",
+"src": "assumed",
+"sample": "Yeardle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"130": {
+"name": "Daydle",
+"src": "assumed",
+"sample": "Daydle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"131": {
+"name": "Cine2Nerdle",
+"src": "assumed",
+"sample": "Cine2Nerdle #1234\n812/1,000",
+"family": "outof",
+"max": 1000,
+"better": "high"
+},
+"132": {
+"name": "Cinematrix",
+"src": "assumed",
+"sample": "Cinematrix #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"133": {
+"name": "Flickle",
+"src": "assumed",
+"sample": "Flickle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"134": {
+"name": "Moviedle",
+"src": "assumed",
+"sample": "Moviedle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"135": {
+"name": "Gaps",
+"src": "assumed",
+"sample": "Gaps #1234\n🟥 🟥 🟩 ⬛ ⬛ ⬛",
+"family": "firstgreen",
+"max": 6,
+"better": "low",
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "share text"
+}
+]
+},
+"136": {
+"name": "Faces",
+"src": "assumed",
+"sample": "Faces #1234\n🟥 🟥 🟩 ⬛ ⬛ ⬛",
+"family": "firstgreen",
+"max": 6,
+"better": "low",
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "share text"
+}
+]
+},
+"137": {
+"name": "Movie Grid",
+"src": "assumed",
+"sample": "Movie Grid #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"138": {
+"name": "Movie to Movie",
+"src": "assumed",
+"sample": "I solved Movie to Movie #1234 in 12 guesses",
+"family": "guesses",
+"better": "low"
+},
+"139": {
+"name": "Posterdle",
+"src": "assumed",
+"sample": "Posterdle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"140": {
+"name": "Plotwords",
+"src": "assumed",
+"sample": "Plotwords #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"141": {
+"name": "Quotesed",
+"src": "assumed",
+"sample": "Quotesed #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"142": {
+"name": "WhenTaken Movies",
+"src": "assumed",
+"sample": "WhenTaken Movies #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"143": {
+"name": "Spotle",
+"src": "assumed",
+"sample": "Spotle #1234 3/10\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 10,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"144": {
+"name": "Songless",
+"src": "assumed",
+"sample": "Songless #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"145": {
+"name": "Harmonies: Music Connections",
+"src": "assumed",
+"sample": "Harmonies: Music Connections #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"146": {
+"name": "Heardle Daily",
+"src": "assumed",
+"sample": "Heardle Daily #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"147": {
+"name": "Lyricle",
+"src": "assumed",
+"sample": "Lyricle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"148": {
+"name": "ReHeardle",
+"src": "assumed",
+"sample": "ReHeardle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"149": {
+"name": "Guess The Audio",
+"src": "assumed",
+"sample": "Guess The Audio #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"150": {
+"name": "Immaculate Grid Pro Football",
+"src": "checked",
+"sample": "Immaculate Grid Football 210 8/9:\nRarity: 233",
+"family": "rarity",
+"better": "low",
+"site": true,
+"metrics": [
+{
+"id": "c",
+"type": "dist",
+"label": "Correct",
+"how": "re",
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9"
+],
+"re": "\\b([0-9])\\s*/\\s*9\\b",
+"src": "published",
+"seen": "share text"
+}
+]
+},
+"151": {
+"name": "Immaculate Grid Men's Basketball",
+"src": "checked",
+"sample": "Immaculate Grid Basketball 210 7/9:\nRarity: 301",
+"family": "rarity",
+"better": "low",
+"site": true,
+"metrics": [
+{
+"id": "c",
+"type": "dist",
+"label": "Correct",
+"how": "re",
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9"
+],
+"re": "\\b([0-9])\\s*/\\s*9\\b",
+"src": "published",
+"seen": "share text"
+}
+]
+},
+"152": {
+"name": "Immaculate Grid Hockey",
+"src": "checked",
+"sample": "Immaculate Grid Hockey 210 9/9:\nRarity: 144",
+"family": "rarity",
+"better": "low",
+"site": true,
+"metrics": [
+{
+"id": "c",
+"type": "dist",
+"label": "Correct",
+"how": "re",
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9"
+],
+"re": "\\b([0-9])\\s*/\\s*9\\b",
+"src": "published",
+"seen": "share text"
+}
+]
+},
+"153": {
+"name": "Immaculate Footy",
+"src": "checked",
+"sample": "Immaculate Footy 210 8/9:\nRarity: 260",
+"family": "rarity",
+"better": "low",
+"site": true,
+"metrics": [
+{
+"id": "c",
+"type": "dist",
+"label": "Correct",
+"how": "re",
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9"
+],
+"re": "\\b([0-9])\\s*/\\s*9\\b",
+"src": "published",
+"seen": "share text"
+}
+]
+},
+"154": {
+"name": "Weddle",
+"src": "assumed",
+"sample": "Weddle #1234 3/8\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 8,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"155": {
+"name": "Connections: Sports Edition",
+"src": "assumed",
+"sample": "Connections: Sports Edition\nPuzzle #123\n🟨🟨🟨🟨\nStatistics\n88\nCompleted\n96\nWin %\n12\nCurrent Streak\n40\nMax Streak",
+"family": "mistakes",
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Mistakes",
+"how": "score",
+"lo": 0,
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4"
+],
+"src": "assumed",
+"seen": "stats panel",
+"head": "mistake (?:distribution|histogram)"
+},
+{
+"id": "pp",
+"type": "rec",
+"label": "Perfect puzzles",
+"src": "assumed",
+"seen": "stats panel",
+"panel": "perfect puzzles",
+"count": {
+"score": 0
+}
+}
+]
+},
+"156": {
+"name": "Hoopgrids",
+"src": "assumed",
+"sample": "Hoopgrids #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"157": {
+"name": "Factle Sports",
+"src": "assumed",
+"sample": "Factle Sports #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"158": {
+"name": "Futbol 11",
+"src": "assumed",
+"sample": "Futbol 11 #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"159": {
+"name": "NBAGrid",
+"src": "assumed",
+"sample": "NBAGrid #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"160": {
+"name": "Gamedle",
+"src": "assumed",
+"sample": "Gamedle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"161": {
+"name": "LoLdle",
+"src": "assumed",
+"sample": "I guessed today's LoLdle in 5 tries",
+"family": "guesses",
+"better": "low"
+},
+"162": {
+"name": "Pokédle",
+"src": "assumed",
+"sample": "I guessed today's Pokédle in 5 tries",
+"family": "guesses",
+"better": "low"
+},
+"163": {
+"name": "Pokedoku",
+"src": "assumed",
+"sample": "Pokedoku #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"164": {
+"name": "Squirdle",
+"src": "assumed",
+"sample": "Squirdle #1234 3/8\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 8,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"165": {
+"name": "MinecraftDle",
+"src": "assumed",
+"sample": "I guessed today's MinecraftDle in 5 tries",
+"family": "guesses",
+"better": "low"
+},
+"166": {
+"name": "Dotadle",
+"src": "assumed",
+"sample": "I guessed today's Dotadle in 5 tries",
+"family": "guesses",
+"better": "low"
+},
+"167": {
+"name": "Zeldadle",
+"src": "assumed",
+"sample": "I guessed today's Zeldadle in 5 tries",
+"family": "guesses",
+"better": "low"
+},
+"168": {
+"name": "HowLongToBeat Daily Challenge",
+"src": "assumed",
+"sample": "HowLongToBeat Daily Challenge #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"169": {
+"name": "Balatrodle",
+"src": "assumed",
+"sample": "I guessed today's Balatrodle in 5 tries",
+"family": "guesses",
+"better": "low"
+},
+"170": {
+"name": "Stardewdle",
+"src": "assumed",
+"sample": "I guessed today's Stardewdle in 5 tries",
+"family": "guesses",
+"better": "low"
+},
+"171": {
+"name": "Metaflora",
+"src": "assumed",
+"sample": "Metaflora #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"172": {
+"name": "Birdle",
+"src": "assumed",
+"sample": "Birdle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"173": {
+"name": "Chemdle",
+"src": "assumed",
+"sample": "Chemdle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"174": {
+"name": "Real Bird Fake Bird",
+"src": "assumed",
+"sample": "Real Bird Fake Bird #1234\n7/10",
+"family": "outof",
+"max": 10,
+"better": "high",
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Scores",
+"how": "score",
+"lo": 0,
+"buckets": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"175": {
+"name": "Guess The House",
+"src": "assumed",
+"sample": "Guess The House #1234\n3870/5,000",
+"family": "outof",
+"max": 5000,
+"better": "high"
+},
+"176": {
+"name": "Housle",
+"src": "assumed",
+"sample": "Housle #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"177": {
+"name": "Angle",
+"src": "assumed",
+"sample": "Angle #1234\n412/500",
+"family": "outof",
+"max": 500,
+"better": "high"
+},
+"178": {
+"name": "More/Less",
+"src": "assumed",
+"sample": "More/Less #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"179": {
+"name": "Estimadle",
+"src": "assumed",
+"sample": "Estimadle #1234\n812/1,000",
+"family": "outof",
+"max": 1000,
+"better": "high"
+},
+"180": {
+"name": "Artle",
+"src": "assumed",
+"sample": "Artle #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"181": {
+"name": "Guess The Logo",
+"src": "assumed",
+"sample": "Guess The Logo #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"182": {
+"name": "Guess The Book",
+"src": "assumed",
+"sample": "Guess The Book #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"183": {
+"name": "FoodGuessr",
+"src": "assumed",
+"sample": "FoodGuessr #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"184": {
+"name": "Scrandle",
+"src": "assumed",
+"sample": "Scrandle #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"185": {
+"name": "Rogule",
+"src": "assumed",
+"sample": "I solved Rogule #1234 in 12 guesses",
+"family": "guesses",
+"better": "low"
+},
+"186": {
+"name": "Kinda Hard Golf",
+"src": "assumed",
+"sample": "Kinda Hard Golf #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"187": {
+"name": "Jigsaw Explorer",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Jigsaw Explorer in 4:12",
+"family": "time",
+"better": "low"
+},
+"188": {
+"name": "DayBrix",
+"src": "assumed",
+"sample": "Congratulations! You solved today's DayBrix in 4:12",
+"family": "time",
+"better": "low"
+},
+"189": {
+"name": "Triplets",
+"src": "assumed",
+"sample": "Triplets #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"190": {
+"name": "Colorfle",
+"src": "assumed",
+"sample": "Colorfle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"191": {
+"name": "Hexcodle",
+"src": "assumed",
+"sample": "Hexcodle #1234 3/5\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 5,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"192": {
+"name": "ColorGuesser",
+"src": "assumed",
+"sample": "ColorGuesser #1234\n81/100",
+"family": "outof",
+"max": 100,
+"better": "high"
+},
+"193": {
+"name": "Rotaboxes",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Rotaboxes in 4:12",
+"family": "time",
+"better": "low"
+},
+"194": {
+"name": "Nodes",
+"src": "assumed",
+"sample": "Congratulations! You solved today's Nodes in 4:12",
+"family": "time",
+"better": "low"
+},
+"195": {
+"name": "Daily Chess Puzzle",
+"src": "assumed",
+"sample": "Daily Puzzle\nSolved!\nYour time: 1:34",
+"family": "time",
+"better": "low"
+},
+"196": {
+"name": "Daily Puzzle",
+"src": "assumed",
+"sample": "Puzzle of the day\nSuccess!\nRating 1834",
+"family": "rating",
+"better": "high",
+"re": "rating\\s+(\\d{3,4})"
+},
+"197": {
+"name": "Chessguessr",
+"src": "assumed",
+"sample": "Chessguessr #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+},
+"198": {
+"name": "Really Bad Chess",
+"src": "assumed",
+"sample": "Really Bad Chess #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"199": {
+"name": "Pile-Up Poker",
+"src": "assumed",
+"sample": "Pile-Up Poker #1234\nScore: 812",
+"family": "points",
+"better": "high"
+},
+"200": {
+"name": "Mahjong Handle",
+"src": "assumed",
+"sample": "Mahjong Handle #1234 3/6\nStatistics\n142\nPlayed\n94\nWin %\n12\nCurrent streak\n37\nMax streak",
+"family": "xN",
+"max": 6,
+"better": "low",
+"panel": [
+"current",
+"max",
+"played",
+"win"
+],
+"metrics": [
+{
+"id": "g",
+"type": "dist",
+"label": "Guesses",
+"how": "score",
+"lo": 1,
+"buckets": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"X"
+],
+"src": "assumed",
+"seen": "result screen"
+}
+]
+}
+}
